@@ -1,0 +1,3017 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+FNGCNKCM_00001	gene	948	pyrC			
+FNGCNKCM_00001	CDS	948	pyrC	3.5.2.3		Dihydroorotase
+FNGCNKCM_00002	gene	696	rnt			
+FNGCNKCM_00002	CDS	696	rnt	3.1.13.-		Ribonuclease T
+FNGCNKCM_00003	gene	1485	gsiA			
+FNGCNKCM_00003	CDS	1485	gsiA	3.6.3.-		Glutathione import ATP-binding protein GsiA
+FNGCNKCM_00004	gene	1470	hsrA			
+FNGCNKCM_00004	CDS	1470	hsrA			putative transport protein HsrA
+FNGCNKCM_00005	gene	1773				
+FNGCNKCM_00005	CDS	1773				hypothetical protein
+FNGCNKCM_00006	gene	87				
+FNGCNKCM_00006	tRNA	87				tRNA-Leu(taa)
+FNGCNKCM_00007	gene	74				
+FNGCNKCM_00007	tRNA	74				tRNA-Cys(gca)
+FNGCNKCM_00008	gene	870	folD			
+FNGCNKCM_00008	CDS	870	folD			Bifunctional protein FolD protein
+FNGCNKCM_00009	gene	780	prmA			
+FNGCNKCM_00009	CDS	780	prmA			Ribosomal protein L11 methyltransferase
+FNGCNKCM_00010	gene	450				
+FNGCNKCM_00010	CDS	450				hypothetical protein
+FNGCNKCM_00011	gene	510				
+FNGCNKCM_00011	CDS	510		5.2.1.8		Peptidyl-prolyl cis-trans isomerase cyp18
+FNGCNKCM_00012	gene	678	groL			
+FNGCNKCM_00012	CDS	678	groL			60 kDa chaperonin
+FNGCNKCM_00013	gene	807				
+FNGCNKCM_00013	CDS	807				hypothetical protein
+FNGCNKCM_00014	gene	732	argF			
+FNGCNKCM_00014	CDS	732	argF	2.1.3.3		Ornithine carbamoyltransferase
+FNGCNKCM_00015	gene	351	sdhD			
+FNGCNKCM_00015	CDS	351	sdhD			Succinate dehydrogenase hydrophobic membrane anchor subunit
+FNGCNKCM_00016	gene	390	sdhC			
+FNGCNKCM_00016	CDS	390	sdhC			Succinate dehydrogenase cytochrome b556 subunit
+FNGCNKCM_00017	gene	354	proC			
+FNGCNKCM_00017	CDS	354	proC	1.5.1.2		Pyrroline-5-carboxylate reductase
+FNGCNKCM_00018	gene	633				
+FNGCNKCM_00018	CDS	633				hypothetical protein
+FNGCNKCM_00019	gene	273	cls_1			
+FNGCNKCM_00019	CDS	273	cls_1	2.7.8.-		Cardiolipin synthase
+FNGCNKCM_00020	gene	1905				
+FNGCNKCM_00020	CDS	1905				hypothetical protein
+FNGCNKCM_00021	gene	702	engB			
+FNGCNKCM_00021	CDS	702	engB			putative GTP-binding protein EngB
+FNGCNKCM_00022	gene	519				
+FNGCNKCM_00022	CDS	519				hypothetical protein
+FNGCNKCM_00023	gene	147				
+FNGCNKCM_00023	CDS	147				hypothetical protein
+FNGCNKCM_00024	gene	624				
+FNGCNKCM_00024	CDS	624				hypothetical protein
+FNGCNKCM_00025	gene	609				
+FNGCNKCM_00025	CDS	609				hypothetical protein
+FNGCNKCM_00026	gene	474	clpS			
+FNGCNKCM_00026	CDS	474	clpS			ATP-dependent Clp protease adapter protein ClpS
+FNGCNKCM_00027	gene	597				
+FNGCNKCM_00027	CDS	597				hypothetical protein
+FNGCNKCM_00028	gene	531	rsmA			
+FNGCNKCM_00028	CDS	531	rsmA	2.1.1.182		Ribosomal RNA small subunit methyltransferase A
+FNGCNKCM_00029	gene	831	apaH			
+FNGCNKCM_00029	CDS	831	apaH	3.6.1.41		Bis(5'-nucleosyl)-tetraphosphatase, symmetrical
+FNGCNKCM_00030	gene	522	ybgC			
+FNGCNKCM_00030	CDS	522	ybgC	3.1.2.-		Acyl-CoA thioester hydrolase YbgC
+FNGCNKCM_00031	gene	846	mltF_1			
+FNGCNKCM_00031	CDS	846	mltF_1			Membrane-bound lytic murein transglycosylase F
+FNGCNKCM_00032	gene	1281	glnD			
+FNGCNKCM_00032	CDS	1281	glnD			Bifunctional uridylyltransferase/uridylyl-removing enzyme
+FNGCNKCM_00033	gene	255	sotB			
+FNGCNKCM_00033	CDS	255	sotB			Sugar efflux transporter
+FNGCNKCM_00034	gene	468	metG			
+FNGCNKCM_00034	CDS	468	metG	6.1.1.10		Methionine--tRNA ligase
+FNGCNKCM_00035	gene	210				
+FNGCNKCM_00035	CDS	210				hypothetical protein
+FNGCNKCM_00036	gene	1062				
+FNGCNKCM_00036	CDS	1062				hypothetical protein
+FNGCNKCM_00037	gene	675				
+FNGCNKCM_00037	CDS	675				hypothetical protein
+FNGCNKCM_00038	gene	858	serC			
+FNGCNKCM_00038	CDS	858	serC	2.6.1.52		Phosphoserine aminotransferase
+FNGCNKCM_00039	gene	819				
+FNGCNKCM_00039	CDS	819				Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+FNGCNKCM_00040	gene	927	mmsB			
+FNGCNKCM_00040	CDS	927	mmsB	1.1.1.31		3-hydroxyisobutyrate dehydrogenase
+FNGCNKCM_00041	gene	2649	valS			
+FNGCNKCM_00041	CDS	2649	valS	6.1.1.9		Valine--tRNA ligase
+FNGCNKCM_00042	gene	984	cas1			
+FNGCNKCM_00042	CDS	984	cas1	3.1.-.-		CRISPR-associated endonuclease Cas1
+FNGCNKCM_00043	gene	252				
+FNGCNKCM_00043	CDS	252				hypothetical protein
+FNGCNKCM_00044	gene	165				
+FNGCNKCM_00044	CDS	165				hypothetical protein
+FNGCNKCM_00045	gene	327				
+FNGCNKCM_00045	CDS	327				hypothetical protein
+FNGCNKCM_00046	gene	231				
+FNGCNKCM_00046	CDS	231				hypothetical protein
+FNGCNKCM_00047	gene	321	pspE			
+FNGCNKCM_00047	CDS	321	pspE	2.8.1.1		Thiosulfate sulfurtransferase PspE precursor
+FNGCNKCM_00048	gene	678				
+FNGCNKCM_00048	CDS	678				hypothetical protein
+FNGCNKCM_00049	gene	1110	murB			
+FNGCNKCM_00049	CDS	1110	murB	1.3.1.98		UDP-N-acetylenolpyruvoylglucosamine reductase
+FNGCNKCM_00050	gene	429	hslR			
+FNGCNKCM_00050	CDS	429	hslR			Heat shock protein 15
+FNGCNKCM_00051	gene	1077	pepA			
+FNGCNKCM_00051	CDS	1077	pepA	3.4.11.1		Cytosol aminopeptidase
+FNGCNKCM_00052	gene	468				
+FNGCNKCM_00052	CDS	468				hypothetical protein
+FNGCNKCM_00053	gene	198				
+FNGCNKCM_00053	CDS	198				hypothetical protein
+FNGCNKCM_00054	gene	354				
+FNGCNKCM_00054	CDS	354				hypothetical protein
+FNGCNKCM_00055	gene	1830	slt			
+FNGCNKCM_00055	CDS	1830	slt	4.2.2.-		Soluble lytic murein transglycosylase precursor
+FNGCNKCM_00056	gene	76				
+FNGCNKCM_00056	tRNA	76				tRNA-Gln(ttg)
+FNGCNKCM_00057	gene	76				
+FNGCNKCM_00057	tRNA	76				tRNA-Gln(ttg)
+FNGCNKCM_00058	gene	906	ispE			
+FNGCNKCM_00058	CDS	906	ispE	2.7.1.148		4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+FNGCNKCM_00059	gene	807	ansA			
+FNGCNKCM_00059	CDS	807	ansA	3.5.1.1		L-asparaginase 1
+FNGCNKCM_00060	gene	1254	nhaP_1			
+FNGCNKCM_00060	CDS	1254	nhaP_1			Na(+)/H(+) antiporter NhaP
+FNGCNKCM_00061	gene	963				
+FNGCNKCM_00061	CDS	963				hypothetical protein
+FNGCNKCM_00062	gene	1569				
+FNGCNKCM_00062	CDS	1569				hypothetical protein
+FNGCNKCM_00063	gene	207				
+FNGCNKCM_00063	CDS	207				hypothetical protein
+FNGCNKCM_00064	gene	1923				
+FNGCNKCM_00064	CDS	1923				hypothetical protein
+FNGCNKCM_00065	gene	567				
+FNGCNKCM_00065	CDS	567				hypothetical protein
+FNGCNKCM_00066	gene	1032	recN			
+FNGCNKCM_00066	CDS	1032	recN			DNA repair protein RecN
+FNGCNKCM_00067	gene	792	lon_1			
+FNGCNKCM_00067	CDS	792	lon_1	3.4.21.53		Lon protease
+FNGCNKCM_00068	gene	549				
+FNGCNKCM_00068	CDS	549				hypothetical protein
+FNGCNKCM_00069	gene	243				
+FNGCNKCM_00069	CDS	243				hypothetical protein
+FNGCNKCM_00070	gene	534	pyrH_1			
+FNGCNKCM_00070	CDS	534	pyrH_1	2.7.4.22		Uridylate kinase
+FNGCNKCM_00071	gene	345	emrE			
+FNGCNKCM_00071	CDS	345	emrE			Multidrug transporter EmrE
+FNGCNKCM_00072	gene	711	rimO			
+FNGCNKCM_00072	CDS	711	rimO	2.-.-.-		Ribosomal protein S12 methylthiotransferase RimO
+FNGCNKCM_00073	gene	132	tufA			
+FNGCNKCM_00073	CDS	132	tufA			Elongation factor Tu
+FNGCNKCM_00074	gene	669	cc4			
+FNGCNKCM_00074	CDS	669	cc4			Cytochrome c4 precursor
+FNGCNKCM_00075	gene	1092	trpS			
+FNGCNKCM_00075	CDS	1092	trpS	6.1.1.2		Tryptophan--tRNA ligase
+FNGCNKCM_00076	gene	408	htrB			
+FNGCNKCM_00076	CDS	408	htrB	2.3.1.-		Lipid A biosynthesis lauroyl acyltransferase
+FNGCNKCM_00077	gene	753				
+FNGCNKCM_00077	CDS	753				hypothetical protein
+FNGCNKCM_00078	gene	570				
+FNGCNKCM_00078	CDS	570				hypothetical protein
+FNGCNKCM_00079	gene	675				
+FNGCNKCM_00079	CDS	675				hypothetical protein
+FNGCNKCM_00080	gene	1098	aroF			
+FNGCNKCM_00080	CDS	1098	aroF	2.5.1.54		Phospho-2-dehydro-3-deoxyheptonate aldolase, Tyr-sensitive
+FNGCNKCM_00081	gene	171				
+FNGCNKCM_00081	CDS	171				hypothetical protein
+FNGCNKCM_00082	gene	399				
+FNGCNKCM_00082	CDS	399				hypothetical protein
+FNGCNKCM_00083	gene	222	slyX			
+FNGCNKCM_00083	CDS	222	slyX			Protein SlyX
+FNGCNKCM_00084	gene	774				
+FNGCNKCM_00084	CDS	774				hypothetical protein
+FNGCNKCM_00085	gene	1062				
+FNGCNKCM_00085	CDS	1062				hypothetical protein
+FNGCNKCM_00086	gene	291				
+FNGCNKCM_00086	CDS	291				hypothetical protein
+FNGCNKCM_00087	gene	594				
+FNGCNKCM_00087	CDS	594				hypothetical protein
+FNGCNKCM_00088	gene	1581	dsbD_1			
+FNGCNKCM_00088	CDS	1581	dsbD_1	1.8.1.8		Thiol:disulfide interchange protein DsbD
+FNGCNKCM_00089	gene	249	rppH_1			
+FNGCNKCM_00089	CDS	249	rppH_1	3.6.1.-		RNA pyrophosphohydrolase
+FNGCNKCM_00090	gene	279	rpmE2			
+FNGCNKCM_00090	CDS	279	rpmE2			50S ribosomal protein L31 type B
+FNGCNKCM_00091	gene	1797				
+FNGCNKCM_00091	CDS	1797				hypothetical protein
+FNGCNKCM_00092	gene	366				
+FNGCNKCM_00092	CDS	366				hypothetical protein
+FNGCNKCM_00093	gene	720				
+FNGCNKCM_00093	CDS	720				hypothetical protein
+FNGCNKCM_00094	gene	624				
+FNGCNKCM_00094	CDS	624				hypothetical protein
+FNGCNKCM_00095	gene	255				
+FNGCNKCM_00095	CDS	255				hypothetical protein
+FNGCNKCM_00096	gene	1119				
+FNGCNKCM_00096	CDS	1119				hypothetical protein
+FNGCNKCM_00097	gene	420				
+FNGCNKCM_00097	CDS	420				hypothetical protein
+FNGCNKCM_00098	gene	720				
+FNGCNKCM_00098	CDS	720				hypothetical protein
+FNGCNKCM_00099	gene	1779	recJ			
+FNGCNKCM_00099	CDS	1779	recJ	3.1.-.-		Single-stranded-DNA-specific exonuclease RecJ
+FNGCNKCM_00100	gene	1086				
+FNGCNKCM_00100	CDS	1086				hypothetical protein
+FNGCNKCM_00101	gene	465	mmgB_1			
+FNGCNKCM_00101	CDS	465	mmgB_1	1.1.1.157		putative 3-hydroxybutyryl-CoA dehydrogenase
+FNGCNKCM_00102	gene	1353	fadB_1			
+FNGCNKCM_00102	CDS	1353	fadB_1	1.1.1.35		Fatty acid oxidation complex subunit alpha
+FNGCNKCM_00103	gene	642	aaeA			
+FNGCNKCM_00103	CDS	642	aaeA			p-hydroxybenzoic acid efflux pump subunit AaeA
+FNGCNKCM_00104	gene	1101				
+FNGCNKCM_00104	CDS	1101				hypothetical protein
+FNGCNKCM_00105	gene	684	calB			
+FNGCNKCM_00105	CDS	684	calB	1.2.1.68		Coniferyl aldehyde dehydrogenase
+FNGCNKCM_00106	gene	468	lrp_1			
+FNGCNKCM_00106	CDS	468	lrp_1			Leucine-responsive regulatory protein
+FNGCNKCM_00107	gene	468				
+FNGCNKCM_00107	CDS	468				hypothetical protein
+FNGCNKCM_00108	gene	858	murJ			
+FNGCNKCM_00108	CDS	858	murJ			putative peptidoglycan biosynthesis protein MurJ
+FNGCNKCM_00109	gene	438	fur			
+FNGCNKCM_00109	CDS	438	fur			Ferric uptake regulation protein
+FNGCNKCM_00110	gene	384	bamE			
+FNGCNKCM_00110	CDS	384	bamE			Outer membrane protein assembly factor BamE precursor
+FNGCNKCM_00111	gene	276	pasI			
+FNGCNKCM_00111	CDS	276	pasI			Persistence and stress-resistance antitoxin PasI
+FNGCNKCM_00112	gene	249				
+FNGCNKCM_00112	CDS	249				hypothetical protein
+FNGCNKCM_00113	gene	459				
+FNGCNKCM_00113	CDS	459				hypothetical protein
+FNGCNKCM_00114	gene	1074	nadR			
+FNGCNKCM_00114	CDS	1074	nadR			Trifunctional NAD biosynthesis/regulator protein NadR
+FNGCNKCM_00115	gene	222				
+FNGCNKCM_00115	CDS	222				hypothetical protein
+FNGCNKCM_00116	gene	378				
+FNGCNKCM_00116	CDS	378				hypothetical protein
+FNGCNKCM_00117	gene	225				
+FNGCNKCM_00117	CDS	225				hypothetical protein
+FNGCNKCM_00118	gene	1353	amiC			
+FNGCNKCM_00118	CDS	1353	amiC			Aliphatic amidase expression-regulating protein
+FNGCNKCM_00119	gene	1719				
+FNGCNKCM_00119	CDS	1719				hypothetical protein
+FNGCNKCM_00120	gene	1173				
+FNGCNKCM_00120	CDS	1173				putative binding protein component of ABC iron transporter precursor
+FNGCNKCM_00121	gene	390				
+FNGCNKCM_00121	CDS	390				hypothetical protein
+FNGCNKCM_00122	gene	417	ohrB			
+FNGCNKCM_00122	CDS	417	ohrB			Organic hydroperoxide resistance protein OhrB
+FNGCNKCM_00123	gene	240				
+FNGCNKCM_00123	CDS	240				hypothetical protein
+FNGCNKCM_00124	gene	204				
+FNGCNKCM_00124	CDS	204				hypothetical protein
+FNGCNKCM_00125	gene	1134	lptF			
+FNGCNKCM_00125	CDS	1134	lptF			Lipopolysaccharide export system permease protein LptF
+FNGCNKCM_00126	gene	1056	recA			
+FNGCNKCM_00126	CDS	1056	recA			Protein RecA
+FNGCNKCM_00127	gene	633	recX			
+FNGCNKCM_00127	CDS	633	recX			Regulatory protein RecX
+FNGCNKCM_00128	gene	1116	sbp_1			
+FNGCNKCM_00128	CDS	1116	sbp_1			Sulfate-binding protein precursor
+FNGCNKCM_00129	gene	1467	ffh			
+FNGCNKCM_00129	CDS	1467	ffh			Signal recognition particle protein
+FNGCNKCM_00130	gene	861	ypjD			
+FNGCNKCM_00130	CDS	861	ypjD			Inner membrane protein YpjD
+FNGCNKCM_00131	gene	243	acpP			
+FNGCNKCM_00131	CDS	243	acpP			Acyl carrier protein
+FNGCNKCM_00132	gene	447	fabG_1			
+FNGCNKCM_00132	CDS	447	fabG_1	1.1.1.100		3-oxoacyl-[acyl-carrier-protein] reductase FabG
+FNGCNKCM_00133	gene	321				
+FNGCNKCM_00133	CDS	321				hypothetical protein
+FNGCNKCM_00134	gene	309				
+FNGCNKCM_00134	CDS	309				hypothetical protein
+FNGCNKCM_00135	gene	753	rpe			
+FNGCNKCM_00135	CDS	753	rpe	5.1.3.1		Ribulose-phosphate 3-epimerase
+FNGCNKCM_00136	gene	222				
+FNGCNKCM_00136	CDS	222				hypothetical protein
+FNGCNKCM_00137	gene	1077				
+FNGCNKCM_00137	CDS	1077				hypothetical protein
+FNGCNKCM_00138	gene	279				
+FNGCNKCM_00138	CDS	279				hypothetical protein
+FNGCNKCM_00139	gene	897				
+FNGCNKCM_00139	CDS	897				hypothetical protein
+FNGCNKCM_00140	gene	663	thiE			
+FNGCNKCM_00140	CDS	663	thiE	2.5.1.3		Thiamine-phosphate synthase
+FNGCNKCM_00141	gene	462				
+FNGCNKCM_00141	CDS	462				hypothetical protein
+FNGCNKCM_00142	gene	534				
+FNGCNKCM_00142	CDS	534				hypothetical protein
+FNGCNKCM_00143	gene	564	yciB			
+FNGCNKCM_00143	CDS	564	yciB			Intracellular septation protein
+FNGCNKCM_00144	gene	303				
+FNGCNKCM_00144	CDS	303				hypothetical protein
+FNGCNKCM_00145	gene	429				
+FNGCNKCM_00145	CDS	429				hypothetical protein
+FNGCNKCM_00146	gene	798	ftsZ			
+FNGCNKCM_00146	CDS	798	ftsZ			Cell division protein FtsZ
+FNGCNKCM_00147	gene	945	ilvE			
+FNGCNKCM_00147	CDS	945	ilvE	2.6.1.42		Branched-chain-amino-acid aminotransferase
+FNGCNKCM_00148	gene	387	trpR			
+FNGCNKCM_00148	CDS	387	trpR			Trp operon repressor
+FNGCNKCM_00149	gene	1413	pabB_1			
+FNGCNKCM_00149	CDS	1413	pabB_1	2.6.1.85		Aminodeoxychorismate synthase component 1
+FNGCNKCM_00150	gene	150				
+FNGCNKCM_00150	CDS	150				hypothetical protein
+FNGCNKCM_00151	gene	954	cbl_1			
+FNGCNKCM_00151	CDS	954	cbl_1			HTH-type transcriptional regulator cbl
+FNGCNKCM_00152	gene	219				
+FNGCNKCM_00152	CDS	219				hypothetical protein
+FNGCNKCM_00153	gene	636				
+FNGCNKCM_00153	CDS	636				hypothetical protein
+FNGCNKCM_00154	gene	444				
+FNGCNKCM_00154	CDS	444				hypothetical protein
+FNGCNKCM_00155	gene	360	bioF			
+FNGCNKCM_00155	CDS	360	bioF	2.3.1.47		8-amino-7-oxononanoate synthase
+FNGCNKCM_00156	gene	525	lst			
+FNGCNKCM_00156	CDS	525	lst	2.4.99.-		CMP-N-acetylneuraminate-beta-galactosamide-alpha-2,3-sialyltransferase
+FNGCNKCM_00157	gene	825				
+FNGCNKCM_00157	CDS	825				hypothetical protein
+FNGCNKCM_00158	gene	810	wbbD			
+FNGCNKCM_00158	CDS	810	wbbD	2.4.1.303		UDP-Gal:alpha-D-GlcNAc-diphosphoundecaprenol beta-1,3-galactosyltransferase
+FNGCNKCM_00159	gene	363	mnmC			
+FNGCNKCM_00159	CDS	363	mnmC	2.1.1.61		tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+FNGCNKCM_00160	gene	750				
+FNGCNKCM_00160	CDS	750				hypothetical protein
+FNGCNKCM_00161	gene	915				
+FNGCNKCM_00161	CDS	915				hypothetical protein
+FNGCNKCM_00162	gene	444	purE			
+FNGCNKCM_00162	CDS	444	purE	5.4.99.18		N5-carboxyaminoimidazole ribonucleotide mutase
+FNGCNKCM_00163	gene	648				
+FNGCNKCM_00163	CDS	648				hypothetical protein
+FNGCNKCM_00164	gene	1167				
+FNGCNKCM_00164	CDS	1167		3.6.1.-		ATP/GTP phosphatase
+FNGCNKCM_00165	gene	1401	dgt			
+FNGCNKCM_00165	CDS	1401	dgt	3.1.5.1		Deoxyguanosinetriphosphate triphosphohydrolase
+FNGCNKCM_00166	gene	624	fabR			
+FNGCNKCM_00166	CDS	624	fabR			HTH-type transcriptional repressor FabR
+FNGCNKCM_00167	gene	618	tamB			
+FNGCNKCM_00167	CDS	618	tamB			Translocation and assembly module TamB
+FNGCNKCM_00168	gene	576	dcd			
+FNGCNKCM_00168	CDS	576	dcd	3.5.4.13		Deoxycytidine triphosphate deaminase
+FNGCNKCM_00169	gene	1581	clpB			
+FNGCNKCM_00169	CDS	1581	clpB			Chaperone protein ClpB
+FNGCNKCM_00170	gene	1365	argG			
+FNGCNKCM_00170	CDS	1365	argG	6.3.4.5		Argininosuccinate synthase
+FNGCNKCM_00171	gene	477	greA			
+FNGCNKCM_00171	CDS	477	greA			Transcription elongation factor GreA
+FNGCNKCM_00172	gene	552				
+FNGCNKCM_00172	CDS	552				hypothetical protein
+FNGCNKCM_00173	gene	516				
+FNGCNKCM_00173	CDS	516				hypothetical protein
+FNGCNKCM_00174	gene	867				
+FNGCNKCM_00174	CDS	867				hypothetical protein
+FNGCNKCM_00175	gene	915	pta_1			
+FNGCNKCM_00175	CDS	915	pta_1	2.3.1.8		Phosphate acetyltransferase
+FNGCNKCM_00176	gene	1197	tyrB			
+FNGCNKCM_00176	CDS	1197	tyrB	2.6.1.57		Aromatic-amino-acid aminotransferase
+FNGCNKCM_00177	gene	1098				
+FNGCNKCM_00177	CDS	1098				hypothetical protein
+FNGCNKCM_00178	gene	792	rhaR_1			
+FNGCNKCM_00178	CDS	792	rhaR_1			HTH-type transcriptional activator RhaR
+FNGCNKCM_00179	gene	618				
+FNGCNKCM_00179	CDS	618				hypothetical protein
+FNGCNKCM_00180	gene	804	fabI_1			
+FNGCNKCM_00180	CDS	804	fabI_1	1.3.1.9		Enoyl-[acyl-carrier-protein] reductase [NADH] FabI
+FNGCNKCM_00181	gene	405				
+FNGCNKCM_00181	CDS	405				hypothetical protein
+FNGCNKCM_00182	gene	822	dapD			
+FNGCNKCM_00182	CDS	822	dapD	2.3.1.117		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase
+FNGCNKCM_00183	gene	77				
+FNGCNKCM_00183	tRNA	77				tRNA-Arg(acg)
+FNGCNKCM_00184	gene	90				
+FNGCNKCM_00184	tRNA	90				tRNA-Ser(gct)
+FNGCNKCM_00185	gene	858	thiD			
+FNGCNKCM_00185	CDS	858	thiD	2.7.1.49		Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+FNGCNKCM_00186	gene	438	mdeA_1			
+FNGCNKCM_00186	CDS	438	mdeA_1	4.4.1.11		Methionine gamma-lyase
+FNGCNKCM_00187	gene	912	glyS			
+FNGCNKCM_00187	CDS	912	glyS	6.1.1.14		Glycine--tRNA ligase beta subunit
+FNGCNKCM_00188	gene	474	rpsG			
+FNGCNKCM_00188	CDS	474	rpsG			30S ribosomal protein S7
+FNGCNKCM_00189	gene	375	rpsL			
+FNGCNKCM_00189	CDS	375	rpsL			30S ribosomal protein S12
+FNGCNKCM_00190	gene	918				
+FNGCNKCM_00190	CDS	918				hypothetical protein
+FNGCNKCM_00191	gene	1425				
+FNGCNKCM_00191	CDS	1425				hypothetical protein
+FNGCNKCM_00192	gene	705				
+FNGCNKCM_00192	CDS	705				hypothetical protein
+FNGCNKCM_00193	gene	813				
+FNGCNKCM_00193	CDS	813				hypothetical protein
+FNGCNKCM_00194	gene	1308	lysA			
+FNGCNKCM_00194	CDS	1308	lysA	4.1.1.20		Diaminopimelate decarboxylase
+FNGCNKCM_00195	gene	312				
+FNGCNKCM_00195	CDS	312				hypothetical protein
+FNGCNKCM_00196	gene	162				
+FNGCNKCM_00196	CDS	162				hypothetical protein
+FNGCNKCM_00197	gene	507				
+FNGCNKCM_00197	CDS	507				hypothetical protein
+FNGCNKCM_00198	gene	231	tatA			
+FNGCNKCM_00198	CDS	231	tatA			Sec-independent protein translocase protein TatA
+FNGCNKCM_00199	gene	858	hisI			
+FNGCNKCM_00199	CDS	858	hisI	3.6.1.31		Histidine biosynthesis bifunctional protein HisIE
+FNGCNKCM_00200	gene	459				
+FNGCNKCM_00200	CDS	459				hypothetical protein
+FNGCNKCM_00201	gene	357				
+FNGCNKCM_00201	CDS	357				hypothetical protein
+FNGCNKCM_00202	gene	1980	spoVD			
+FNGCNKCM_00202	CDS	1980	spoVD			Stage V sporulation protein D
+FNGCNKCM_00203	gene	249				
+FNGCNKCM_00203	CDS	249				hypothetical protein
+FNGCNKCM_00204	gene	351				
+FNGCNKCM_00204	CDS	351				hypothetical protein
+FNGCNKCM_00205	gene	387				
+FNGCNKCM_00205	CDS	387				hypothetical protein
+FNGCNKCM_00206	gene	2235	deaD			
+FNGCNKCM_00206	CDS	2235	deaD	3.6.4.13		ATP-dependent RNA helicase DeaD
+FNGCNKCM_00207	gene	360				
+FNGCNKCM_00207	CDS	360				hypothetical protein
+FNGCNKCM_00208	gene	510				
+FNGCNKCM_00208	CDS	510				hypothetical protein
+FNGCNKCM_00209	gene	876				
+FNGCNKCM_00209	CDS	876				hypothetical protein
+FNGCNKCM_00210	gene	510	panC			
+FNGCNKCM_00210	CDS	510	panC	6.3.2.1		Pantothenate synthetase
+FNGCNKCM_00211	gene	1125	hisC			
+FNGCNKCM_00211	CDS	1125	hisC	2.6.1.9		Histidinol-phosphate aminotransferase
+FNGCNKCM_00212	gene	192				
+FNGCNKCM_00212	CDS	192				hypothetical protein
+FNGCNKCM_00213	gene	912	pabB_2			
+FNGCNKCM_00213	CDS	912	pabB_2	2.6.1.85		Aminodeoxychorismate synthase component 1
+FNGCNKCM_00214	gene	870				
+FNGCNKCM_00214	CDS	870				hypothetical protein
+FNGCNKCM_00215	gene	1974				
+FNGCNKCM_00215	CDS	1974				hypothetical protein
+FNGCNKCM_00216	gene	963	gshB_1			
+FNGCNKCM_00216	CDS	963	gshB_1	6.3.2.3		Glutathione synthetase
+FNGCNKCM_00217	gene	507	kup_1			
+FNGCNKCM_00217	CDS	507	kup_1			Low affinity potassium transport system protein kup
+FNGCNKCM_00218	gene	1527	kup_2			
+FNGCNKCM_00218	CDS	1527	kup_2			Low affinity potassium transport system protein kup
+FNGCNKCM_00219	gene	195				
+FNGCNKCM_00219	CDS	195				hypothetical protein
+FNGCNKCM_00220	gene	402	xseA			
+FNGCNKCM_00220	CDS	402	xseA	3.1.11.6		Exodeoxyribonuclease 7 large subunit
+FNGCNKCM_00221	gene	702	lolA			
+FNGCNKCM_00221	CDS	702	lolA			Outer-membrane lipoprotein carrier protein precursor
+FNGCNKCM_00222	gene	528	ndhC			
+FNGCNKCM_00222	CDS	528	ndhC	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit 3, chloroplastic
+FNGCNKCM_00223	gene	1443	qseC			
+FNGCNKCM_00223	CDS	1443	qseC	2.7.13.3		Sensor protein QseC
+FNGCNKCM_00224	gene	315				
+FNGCNKCM_00224	CDS	315				hypothetical protein
+FNGCNKCM_00225	gene	1218	murF			
+FNGCNKCM_00225	CDS	1218	murF	6.3.2.10		UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+FNGCNKCM_00226	gene	1293	arsB_1			
+FNGCNKCM_00226	CDS	1293	arsB_1			Arsenical pump membrane protein
+FNGCNKCM_00227	gene	294				
+FNGCNKCM_00227	CDS	294				hypothetical protein
+FNGCNKCM_00228	gene	348				
+FNGCNKCM_00228	CDS	348				hypothetical protein
+FNGCNKCM_00229	gene	681				
+FNGCNKCM_00229	CDS	681				hypothetical protein
+FNGCNKCM_00230	gene	780				
+FNGCNKCM_00230	CDS	780				hypothetical protein
+FNGCNKCM_00231	gene	1692	yidC			
+FNGCNKCM_00231	CDS	1692	yidC			Membrane protein insertase YidC
+FNGCNKCM_00232	gene	300	yidD			
+FNGCNKCM_00232	CDS	300	yidD			Putative membrane protein insertion efficiency factor
+FNGCNKCM_00233	gene	438	rnpA			
+FNGCNKCM_00233	CDS	438	rnpA	3.1.26.5		Ribonuclease P protein component
+FNGCNKCM_00234	gene	135	rpmH			
+FNGCNKCM_00234	CDS	135	rpmH			50S ribosomal protein L34
+FNGCNKCM_00235	gene	1341	dnaA			
+FNGCNKCM_00235	CDS	1341	dnaA			Chromosomal replication initiator protein DnaA
+FNGCNKCM_00236	gene	1176	dnaN			
+FNGCNKCM_00236	CDS	1176	dnaN	2.7.7.7		DNA polymerase III subunit beta
+FNGCNKCM_00237	gene	213				
+FNGCNKCM_00237	CDS	213				hypothetical protein
+FNGCNKCM_00238	gene	1047	purM			
+FNGCNKCM_00238	CDS	1047	purM	6.3.3.1		Phosphoribosylformylglycinamidine cyclo-ligase
+FNGCNKCM_00239	gene	213				
+FNGCNKCM_00239	CDS	213				hypothetical protein
+FNGCNKCM_00240	gene	1467	guaB			
+FNGCNKCM_00240	CDS	1467	guaB	1.1.1.205		Inosine-5'-monophosphate dehydrogenase
+FNGCNKCM_00241	gene	537	aroK			
+FNGCNKCM_00241	CDS	537	aroK	2.7.1.71		Shikimate kinase 1
+FNGCNKCM_00242	gene	2331	pilQ			
+FNGCNKCM_00242	CDS	2331	pilQ			Type IV pilus biogenesis and competence protein PilQ precursor
+FNGCNKCM_00243	gene	534				
+FNGCNKCM_00243	CDS	534				hypothetical protein
+FNGCNKCM_00244	gene	759				
+FNGCNKCM_00244	CDS	759				hypothetical protein
+FNGCNKCM_00245	gene	672				
+FNGCNKCM_00245	CDS	672				hypothetical protein
+FNGCNKCM_00246	gene	1053				
+FNGCNKCM_00246	CDS	1053				hypothetical protein
+FNGCNKCM_00247	gene	288	secB			
+FNGCNKCM_00247	CDS	288	secB			Protein-export protein SecB
+FNGCNKCM_00248	gene	801	gdhIV			
+FNGCNKCM_00248	CDS	801	gdhIV	1.1.1.47		Glucose 1-dehydrogenase 4
+FNGCNKCM_00249	gene	1353				
+FNGCNKCM_00249	CDS	1353				hypothetical protein
+FNGCNKCM_00250	gene	1533	lysS			
+FNGCNKCM_00250	CDS	1533	lysS	6.1.1.6		Lysine--tRNA ligase
+FNGCNKCM_00251	gene	789				
+FNGCNKCM_00251	CDS	789				hypothetical protein
+FNGCNKCM_00252	gene	1095	prfA			
+FNGCNKCM_00252	CDS	1095	prfA			Peptide chain release factor 1
+FNGCNKCM_00253	gene	303				
+FNGCNKCM_00253	CDS	303				hypothetical protein
+FNGCNKCM_00254	gene	831				
+FNGCNKCM_00254	CDS	831		3.5.4.16		Putative GTP cyclohydrolase 1 type 2
+FNGCNKCM_00255	gene	126				
+FNGCNKCM_00255	CDS	126				hypothetical protein
+FNGCNKCM_00256	gene	273				
+FNGCNKCM_00256	CDS	273				hypothetical protein
+FNGCNKCM_00257	gene	579				
+FNGCNKCM_00257	CDS	579				hypothetical protein
+FNGCNKCM_00258	gene	1386	acrA			
+FNGCNKCM_00258	CDS	1386	acrA			Multidrug efflux pump subunit AcrA precursor
+FNGCNKCM_00259	gene	174				
+FNGCNKCM_00259	CDS	174				hypothetical protein
+FNGCNKCM_00260	gene	1029	epsF_1			
+FNGCNKCM_00260	CDS	1029	epsF_1			Type II secretion system protein F
+FNGCNKCM_00261	gene	438	xcpT			
+FNGCNKCM_00261	CDS	438	xcpT			Type II secretion system protein G precursor
+FNGCNKCM_00262	gene	1179	yicO			
+FNGCNKCM_00262	CDS	1179	yicO			Putative permease YicO
+FNGCNKCM_00263	gene	339	adc			
+FNGCNKCM_00263	CDS	339	adc	4.1.1.4		putative acetoacetate decarboxylase
+FNGCNKCM_00264	gene	801	bdhA			
+FNGCNKCM_00264	CDS	801	bdhA	1.1.1.30		D-beta-hydroxybutyrate dehydrogenase
+FNGCNKCM_00265	gene	663	waaA			
+FNGCNKCM_00265	CDS	663	waaA	2.4.99.12		3-deoxy-D-manno-octulosonic acid transferase
+FNGCNKCM_00266	gene	699				
+FNGCNKCM_00266	CDS	699				hypothetical protein
+FNGCNKCM_00267	gene	870	yrpC			
+FNGCNKCM_00267	CDS	870	yrpC	5.1.1.3		Glutamate racemase 2
+FNGCNKCM_00268	gene	1008				
+FNGCNKCM_00268	CDS	1008				hypothetical protein
+FNGCNKCM_00269	gene	261				
+FNGCNKCM_00269	CDS	261				hypothetical protein
+FNGCNKCM_00270	gene	573	ydjA			
+FNGCNKCM_00270	CDS	573	ydjA	1.-.-.-		Putative NAD(P)H nitroreductase YdjA
+FNGCNKCM_00271	gene	480	paiB			
+FNGCNKCM_00271	CDS	480	paiB			Protease synthase and sporulation protein PAI 2
+FNGCNKCM_00272	gene	906	lepB			
+FNGCNKCM_00272	CDS	906	lepB	3.4.21.89		Signal peptidase I
+FNGCNKCM_00273	gene	393				
+FNGCNKCM_00273	CDS	393				hypothetical protein
+FNGCNKCM_00274	gene	786	rnc			
+FNGCNKCM_00274	CDS	786	rnc	3.1.26.3		Ribonuclease 3
+FNGCNKCM_00275	gene	1821	aspS			
+FNGCNKCM_00275	CDS	1821	aspS	6.1.1.12		Aspartate--tRNA ligase
+FNGCNKCM_00276	gene	120				
+FNGCNKCM_00276	CDS	120				hypothetical protein
+FNGCNKCM_00277	gene	1326	eno			
+FNGCNKCM_00277	CDS	1326	eno	4.2.1.11		Enolase
+FNGCNKCM_00278	gene	351	ftsB			
+FNGCNKCM_00278	CDS	351	ftsB			Cell division protein FtsB
+FNGCNKCM_00279	gene	831	ispD			
+FNGCNKCM_00279	CDS	831	ispD	2.7.7.60		2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+FNGCNKCM_00280	gene	76				
+FNGCNKCM_00280	tRNA	76				tRNA-Glu(ttc)
+FNGCNKCM_00281	gene	186				
+FNGCNKCM_00281	CDS	186				hypothetical protein
+FNGCNKCM_00282	gene	189				
+FNGCNKCM_00282	CDS	189				hypothetical protein
+FNGCNKCM_00283	gene	849				
+FNGCNKCM_00283	CDS	849				hypothetical protein
+FNGCNKCM_00284	gene	918	era			
+FNGCNKCM_00284	CDS	918	era			GTPase Era
+FNGCNKCM_00285	gene	600				
+FNGCNKCM_00285	CDS	600				hypothetical protein
+FNGCNKCM_00286	gene	699				
+FNGCNKCM_00286	CDS	699				hypothetical protein
+FNGCNKCM_00287	gene	1494	alsT_1			
+FNGCNKCM_00287	CDS	1494	alsT_1			Amino-acid carrier protein AlsT
+FNGCNKCM_00288	gene	396				
+FNGCNKCM_00288	CDS	396				hypothetical protein
+FNGCNKCM_00289	gene	738	metN			
+FNGCNKCM_00289	CDS	738	metN	3.6.3.-		Methionine import ATP-binding protein MetN
+FNGCNKCM_00290	gene	690	metP			
+FNGCNKCM_00290	CDS	690	metP			Methionine import system permease protein MetP
+FNGCNKCM_00291	gene	978				
+FNGCNKCM_00291	CDS	978				hypothetical protein
+FNGCNKCM_00292	gene	201				
+FNGCNKCM_00292	CDS	201				hypothetical protein
+FNGCNKCM_00293	gene	1893	mfd			
+FNGCNKCM_00293	CDS	1893	mfd	3.6.4.-		Transcription-repair-coupling factor
+FNGCNKCM_00294	gene	1053	miaA			
+FNGCNKCM_00294	CDS	1053	miaA	2.5.1.75		tRNA dimethylallyltransferase
+FNGCNKCM_00295	gene	543	hfq			
+FNGCNKCM_00295	CDS	543	hfq			RNA-binding protein Hfq
+FNGCNKCM_00296	gene	222	yciK_1			
+FNGCNKCM_00296	CDS	222	yciK_1	1.-.-.-		putative oxidoreductase YciK
+FNGCNKCM_00297	gene	267				
+FNGCNKCM_00297	CDS	267				hypothetical protein
+FNGCNKCM_00298	gene	1659	cls_2			
+FNGCNKCM_00298	CDS	1659	cls_2			Cardiolipin synthase
+FNGCNKCM_00299	gene	489	caiD_1			
+FNGCNKCM_00299	CDS	489	caiD_1			Carnitinyl-CoA dehydratase
+FNGCNKCM_00300	gene	339				
+FNGCNKCM_00300	CDS	339				hypothetical protein
+FNGCNKCM_00301	gene	378				
+FNGCNKCM_00301	CDS	378				hypothetical protein
+FNGCNKCM_00302	gene	1113				
+FNGCNKCM_00302	CDS	1113		1.-.-.-		putative FAD-linked oxidoreductase
+FNGCNKCM_00303	gene	468	fas6			
+FNGCNKCM_00303	CDS	468	fas6			LOG family protein ORF6 in fasciation locus
+FNGCNKCM_00304	gene	1443	luxQ			
+FNGCNKCM_00304	CDS	1443	luxQ	2.7.13.3		Autoinducer 2 sensor kinase/phosphatase LuxQ
+FNGCNKCM_00305	gene	1509	nhaP_2			
+FNGCNKCM_00305	CDS	1509	nhaP_2			Na(+)/H(+) antiporter NhaP
+FNGCNKCM_00306	gene	1179	yqhD			
+FNGCNKCM_00306	CDS	1179	yqhD	1.1.1.-		Alcohol dehydrogenase YqhD
+FNGCNKCM_00307	gene	1125	nemA			
+FNGCNKCM_00307	CDS	1125	nemA	1.-.-.-		N-ethylmaleimide reductase
+FNGCNKCM_00308	gene	114				
+FNGCNKCM_00308	CDS	114				hypothetical protein
+FNGCNKCM_00309	gene	1017	fmt			
+FNGCNKCM_00309	CDS	1017	fmt	2.1.2.9		Methionyl-tRNA formyltransferase
+FNGCNKCM_00310	gene	846				
+FNGCNKCM_00310	CDS	846				hypothetical protein
+FNGCNKCM_00311	gene	480				
+FNGCNKCM_00311	CDS	480				hypothetical protein
+FNGCNKCM_00312	gene	810				
+FNGCNKCM_00312	CDS	810				hypothetical protein
+FNGCNKCM_00313	gene	261				
+FNGCNKCM_00313	CDS	261				hypothetical protein
+FNGCNKCM_00314	gene	675	trpD			
+FNGCNKCM_00314	CDS	675	trpD	2.4.2.18		Anthranilate phosphoribosyltransferase
+FNGCNKCM_00315	gene	822	trpC			
+FNGCNKCM_00315	CDS	822	trpC	4.1.1.48		Indole-3-glycerol phosphate synthase
+FNGCNKCM_00316	gene	726	mutS2			
+FNGCNKCM_00316	CDS	726	mutS2			Endonuclease MutS2
+FNGCNKCM_00317	gene	795				
+FNGCNKCM_00317	CDS	795		6.2.1.3		Long-chain-fatty-acid--CoA ligase
+FNGCNKCM_00318	gene	768				
+FNGCNKCM_00318	CDS	768				hypothetical protein
+FNGCNKCM_00319	gene	693	sdsA			
+FNGCNKCM_00319	CDS	693	sdsA	2.5.1.84		All-trans-nonaprenyl-diphosphate synthase (geranyl-diphosphate specific)
+FNGCNKCM_00320	gene	573	efp			
+FNGCNKCM_00320	CDS	573	efp			Elongation factor P
+FNGCNKCM_00321	gene	1002	epmB			
+FNGCNKCM_00321	CDS	1002	epmB	5.4.3.-		L-lysine 2,3-aminomutase
+FNGCNKCM_00322	gene	1086	rarA			
+FNGCNKCM_00322	CDS	1086	rarA			Replication-associated recombination protein A
+FNGCNKCM_00323	gene	372				
+FNGCNKCM_00323	CDS	372				hypothetical protein
+FNGCNKCM_00324	gene	1086	alr			
+FNGCNKCM_00324	CDS	1086	alr	5.1.1.1		Alanine racemase
+FNGCNKCM_00325	gene	1236	petB			
+FNGCNKCM_00325	CDS	1236	petB			Cytochrome b
+FNGCNKCM_00326	gene	585	petA			
+FNGCNKCM_00326	CDS	585	petA	1.10.2.2		Ubiquinol-cytochrome c reductase iron-sulfur subunit
+FNGCNKCM_00327	gene	387	rpsI			
+FNGCNKCM_00327	CDS	387	rpsI			30S ribosomal protein S9
+FNGCNKCM_00328	gene	429	rplM			
+FNGCNKCM_00328	CDS	429	rplM			50S ribosomal protein L13
+FNGCNKCM_00329	gene	318	ychF			
+FNGCNKCM_00329	CDS	318	ychF			Ribosome-binding ATPase YchF
+FNGCNKCM_00330	gene	630				
+FNGCNKCM_00330	CDS	630				hypothetical protein
+FNGCNKCM_00331	gene	279				
+FNGCNKCM_00331	CDS	279				hypothetical protein
+FNGCNKCM_00332	gene	987	ybhN			
+FNGCNKCM_00332	CDS	987	ybhN			Inner membrane protein YbhN
+FNGCNKCM_00333	gene	957				
+FNGCNKCM_00333	CDS	957				hypothetical protein
+FNGCNKCM_00334	gene	213				
+FNGCNKCM_00334	CDS	213				Cytochrome c2 precursor
+FNGCNKCM_00335	gene	438				
+FNGCNKCM_00335	CDS	438				hypothetical protein
+FNGCNKCM_00336	gene	126				
+FNGCNKCM_00336	CDS	126				hypothetical protein
+FNGCNKCM_00337	gene	951	pstC			
+FNGCNKCM_00337	CDS	951	pstC			Phosphate transport system permease protein PstC
+FNGCNKCM_00338	gene	1158	pstS			
+FNGCNKCM_00338	CDS	1158	pstS			Phosphate-binding protein PstS precursor
+FNGCNKCM_00339	gene	360	crcB			
+FNGCNKCM_00339	CDS	360	crcB			Putative fluoride ion transporter CrcB
+FNGCNKCM_00340	gene	1332	nasD_1			
+FNGCNKCM_00340	CDS	1332	nasD_1	1.7.1.4		Nitrite reductase [NAD(P)H]
+FNGCNKCM_00341	gene	312	hemF			
+FNGCNKCM_00341	CDS	312	hemF	1.3.3.3		Coproporphyrinogen-III oxidase, aerobic
+FNGCNKCM_00342	gene	495	gloA			
+FNGCNKCM_00342	CDS	495	gloA	4.4.1.5		Lactoylglutathione lyase
+FNGCNKCM_00343	gene	642	mtcA2			
+FNGCNKCM_00343	CDS	642	mtcA2	4.2.1.1		Carbonic anhydrase 2
+FNGCNKCM_00344	gene	495				
+FNGCNKCM_00344	CDS	495				hypothetical protein
+FNGCNKCM_00345	gene	345				
+FNGCNKCM_00345	CDS	345				hypothetical protein
+FNGCNKCM_00346	gene	576	dsbE			
+FNGCNKCM_00346	CDS	576	dsbE			Thiol:disulfide interchange protein DsbE
+FNGCNKCM_00347	gene	564				
+FNGCNKCM_00347	CDS	564				hypothetical protein
+FNGCNKCM_00348	gene	399				
+FNGCNKCM_00348	CDS	399				hypothetical protein
+FNGCNKCM_00349	gene	1485				
+FNGCNKCM_00349	CDS	1485				hypothetical protein
+FNGCNKCM_00350	gene	417				
+FNGCNKCM_00350	CDS	417				hypothetical protein
+FNGCNKCM_00351	gene	732				
+FNGCNKCM_00351	CDS	732				hypothetical protein
+FNGCNKCM_00352	gene	444				
+FNGCNKCM_00352	CDS	444				hypothetical protein
+FNGCNKCM_00353	gene	276				
+FNGCNKCM_00353	CDS	276				hypothetical protein
+FNGCNKCM_00354	gene	426				
+FNGCNKCM_00354	CDS	426				hypothetical protein
+FNGCNKCM_00355	gene	1641	secA_1			
+FNGCNKCM_00355	CDS	1641	secA_1			Protein translocase subunit SecA
+FNGCNKCM_00356	gene	312	secA_2			
+FNGCNKCM_00356	CDS	312	secA_2			Protein translocase subunit SecA
+FNGCNKCM_00357	gene	1101	plaP			
+FNGCNKCM_00357	CDS	1101	plaP			Low-affinity putrescine importer PlaP
+FNGCNKCM_00358	gene	411	glnS			
+FNGCNKCM_00358	CDS	411	glnS	6.1.1.18		Glutamine--tRNA ligase
+FNGCNKCM_00359	gene	1134				
+FNGCNKCM_00359	CDS	1134				hypothetical protein
+FNGCNKCM_00360	gene	327	dksA			
+FNGCNKCM_00360	CDS	327	dksA			RNA polymerase-binding transcription factor DksA
+FNGCNKCM_00361	gene	1191	pgk			
+FNGCNKCM_00361	CDS	1191	pgk	2.7.2.3		Phosphoglycerate kinase
+FNGCNKCM_00362	gene	405				
+FNGCNKCM_00362	CDS	405				hypothetical protein
+FNGCNKCM_00363	gene	198	mdh			
+FNGCNKCM_00363	CDS	198	mdh	1.1.1.37		Malate dehydrogenase
+FNGCNKCM_00364	gene	264				
+FNGCNKCM_00364	CDS	264				hypothetical protein
+FNGCNKCM_00365	gene	891	htpX			
+FNGCNKCM_00365	CDS	891	htpX	3.4.24.-		Protease HtpX
+FNGCNKCM_00366	gene	765	mltF_2			
+FNGCNKCM_00366	CDS	765	mltF_2			Membrane-bound lytic murein transglycosylase F
+FNGCNKCM_00367	gene	354				
+FNGCNKCM_00367	CDS	354				hypothetical protein
+FNGCNKCM_00368	gene	525				
+FNGCNKCM_00368	CDS	525				hypothetical protein
+FNGCNKCM_00369	gene	972	der			
+FNGCNKCM_00369	CDS	972	der			GTPase Der
+FNGCNKCM_00370	gene	714	astD			
+FNGCNKCM_00370	CDS	714	astD	1.2.1.71		N-succinylglutamate 5-semialdehyde dehydrogenase
+FNGCNKCM_00371	gene	1347	astB			
+FNGCNKCM_00371	CDS	1347	astB	3.5.3.23		N-succinylarginine dihydrolase
+FNGCNKCM_00372	gene	987	astE			
+FNGCNKCM_00372	CDS	987	astE	3.5.1.96		Succinylglutamate desuccinylase
+FNGCNKCM_00373	gene	567	yhdG_1			
+FNGCNKCM_00373	CDS	567	yhdG_1			putative amino acid permease YhdG
+FNGCNKCM_00374	gene	552	yhdG_2			
+FNGCNKCM_00374	CDS	552	yhdG_2			putative amino acid permease YhdG
+FNGCNKCM_00375	gene	2100				
+FNGCNKCM_00375	CDS	2100				hypothetical protein
+FNGCNKCM_00376	gene	957				
+FNGCNKCM_00376	CDS	957				hypothetical protein
+FNGCNKCM_00377	gene	453	lexA			
+FNGCNKCM_00377	CDS	453	lexA	3.4.21.88		LexA repressor
+FNGCNKCM_00378	gene	1320	dinB			
+FNGCNKCM_00378	CDS	1320	dinB	2.7.7.7		DNA polymerase IV
+FNGCNKCM_00379	gene	681				
+FNGCNKCM_00379	CDS	681				hypothetical protein
+FNGCNKCM_00380	gene	654	polC_1			
+FNGCNKCM_00380	CDS	654	polC_1	2.7.7.7		DNA polymerase III PolC-type
+FNGCNKCM_00381	gene	225				
+FNGCNKCM_00381	CDS	225				hypothetical protein
+FNGCNKCM_00382	gene	285				
+FNGCNKCM_00382	CDS	285				hypothetical protein
+FNGCNKCM_00383	gene	366				
+FNGCNKCM_00383	CDS	366				hypothetical protein
+FNGCNKCM_00384	gene	1221	obg			
+FNGCNKCM_00384	CDS	1221	obg			GTPase Obg
+FNGCNKCM_00385	gene	1110	gapA			
+FNGCNKCM_00385	CDS	1110	gapA	1.2.1.12		Glyceraldehyde-3-phosphate dehydrogenase 1
+FNGCNKCM_00386	gene	492				
+FNGCNKCM_00386	CDS	492				hypothetical protein
+FNGCNKCM_00387	gene	771	phoU			
+FNGCNKCM_00387	CDS	771	phoU			Phosphate-specific transport system accessory protein PhoU
+FNGCNKCM_00388	gene	735	gph			
+FNGCNKCM_00388	CDS	735	gph	3.1.3.18		Phosphoglycolate phosphatase
+FNGCNKCM_00389	gene	561				
+FNGCNKCM_00389	CDS	561				hypothetical protein
+FNGCNKCM_00390	gene	342	comM			
+FNGCNKCM_00390	CDS	342	comM			Competence protein ComM
+FNGCNKCM_00391	gene	561	nusB			
+FNGCNKCM_00391	CDS	561	nusB			N utilization substance protein B 
+FNGCNKCM_00392	gene	516	ribE_1			
+FNGCNKCM_00392	CDS	516	ribE_1	2.5.1.78		6,7-dimethyl-8-ribityllumazine synthase
+FNGCNKCM_00393	gene	882	gltX			
+FNGCNKCM_00393	CDS	882	gltX	6.1.1.17		Glutamate--tRNA ligase
+FNGCNKCM_00394	gene	978	epsE			
+FNGCNKCM_00394	CDS	978	epsE			Type II secretion system protein E
+FNGCNKCM_00395	gene	267				
+FNGCNKCM_00395	CDS	267				hypothetical protein
+FNGCNKCM_00396	gene	201				
+FNGCNKCM_00396	CDS	201				hypothetical protein
+FNGCNKCM_00397	gene	150				
+FNGCNKCM_00397	CDS	150				hypothetical protein
+FNGCNKCM_00398	gene	441	miaB			
+FNGCNKCM_00398	CDS	441	miaB	2.-.-.-		(Dimethylallyl)adenosine tRNA methylthiotransferase MiaB
+FNGCNKCM_00399	gene	1695				
+FNGCNKCM_00399	CDS	1695				hypothetical protein
+FNGCNKCM_00400	gene	903	nadC			
+FNGCNKCM_00400	CDS	903	nadC	2.4.2.19		Nicotinate-nucleotide pyrophosphorylase [carboxylating]
+FNGCNKCM_00401	gene	1020	ribF_1			
+FNGCNKCM_00401	CDS	1020	ribF_1			Riboflavin biosynthesis protein RibF
+FNGCNKCM_00402	gene	633	hscB			
+FNGCNKCM_00402	CDS	633	hscB			Co-chaperone protein HscB 
+FNGCNKCM_00403	gene	381	iscA			
+FNGCNKCM_00403	CDS	381	iscA			Iron-binding protein IscA
+FNGCNKCM_00404	gene	384	iscU			
+FNGCNKCM_00404	CDS	384	iscU			NifU-like protein
+FNGCNKCM_00405	gene	765	iscS			
+FNGCNKCM_00405	CDS	765	iscS	2.8.1.7		Cysteine desulfurase
+FNGCNKCM_00406	gene	351	ggt			
+FNGCNKCM_00406	CDS	351	ggt	2.3.2.2		Gamma-glutamyltranspeptidase precursor
+FNGCNKCM_00407	gene	1059				
+FNGCNKCM_00407	CDS	1059		1.13.12.16		Nitronate monooxygenase
+FNGCNKCM_00408	gene	615	folE			
+FNGCNKCM_00408	CDS	615	folE	3.5.4.16		GTP cyclohydrolase 1
+FNGCNKCM_00409	gene	441	nlpA			
+FNGCNKCM_00409	CDS	441	nlpA			Lipoprotein 28 precursor
+FNGCNKCM_00410	gene	792	ssuB			
+FNGCNKCM_00410	CDS	792	ssuB	3.6.3.-		Aliphatic sulfonates import ATP-binding protein SsuB
+FNGCNKCM_00411	gene	669	ssuC			
+FNGCNKCM_00411	CDS	669	ssuC			Putative aliphatic sulfonates transport permease protein SsuC
+FNGCNKCM_00412	gene	2427	xcpQ			
+FNGCNKCM_00412	CDS	2427	xcpQ			Type II secretion system protein D precursor
+FNGCNKCM_00413	gene	339				
+FNGCNKCM_00413	CDS	339				hypothetical protein
+FNGCNKCM_00414	gene	510				
+FNGCNKCM_00414	CDS	510				hypothetical protein
+FNGCNKCM_00415	gene	360				
+FNGCNKCM_00415	CDS	360				hypothetical protein
+FNGCNKCM_00416	gene	1242				
+FNGCNKCM_00416	CDS	1242				hypothetical protein
+FNGCNKCM_00417	gene	300	rlmD_1			
+FNGCNKCM_00417	CDS	300	rlmD_1	2.1.1.190		23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD
+FNGCNKCM_00418	gene	1083				
+FNGCNKCM_00418	CDS	1083				hypothetical protein
+FNGCNKCM_00419	gene	93				
+FNGCNKCM_00419	CDS	93				hypothetical protein
+FNGCNKCM_00420	gene	990				
+FNGCNKCM_00420	CDS	990				putative binding protein component of ABC iron transporter precursor
+FNGCNKCM_00421	gene	1602				
+FNGCNKCM_00421	CDS	1602				hypothetical protein
+FNGCNKCM_00422	gene	1077	fbpC2			
+FNGCNKCM_00422	CDS	1077	fbpC2	3.6.3.30		Fe(3+) ions import ATP-binding protein FbpC 2
+FNGCNKCM_00423	gene	76				
+FNGCNKCM_00423	tRNA	76				tRNA-Arg(ccg)
+FNGCNKCM_00424	gene	903	mmgB_2			
+FNGCNKCM_00424	CDS	903	mmgB_2	1.1.1.157		putative 3-hydroxybutyryl-CoA dehydrogenase
+FNGCNKCM_00425	gene	459				
+FNGCNKCM_00425	CDS	459				hypothetical protein
+FNGCNKCM_00426	gene	495				
+FNGCNKCM_00426	CDS	495				hypothetical protein
+FNGCNKCM_00427	gene	333	blh			
+FNGCNKCM_00427	CDS	333	blh	3.-.-.-		Beta-lactamase hydrolase-like protein
+FNGCNKCM_00428	gene	1716				
+FNGCNKCM_00428	CDS	1716				putative sulfate transporter/MT1781
+FNGCNKCM_00429	gene	915	lifO			
+FNGCNKCM_00429	CDS	915	lifO			Lipase chaperone
+FNGCNKCM_00430	gene	1296	hisD			
+FNGCNKCM_00430	CDS	1296	hisD	1.1.1.23		Histidinol dehydrogenase
+FNGCNKCM_00431	gene	348				
+FNGCNKCM_00431	CDS	348				hypothetical protein
+FNGCNKCM_00432	gene	663	hisG			
+FNGCNKCM_00432	CDS	663	hisG	2.4.2.17		ATP phosphoribosyltransferase
+FNGCNKCM_00433	gene	1266	murA			
+FNGCNKCM_00433	CDS	1266	murA	2.5.1.7		UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+FNGCNKCM_00434	gene	258				
+FNGCNKCM_00434	CDS	258				hypothetical protein
+FNGCNKCM_00435	gene	405				
+FNGCNKCM_00435	CDS	405				hypothetical protein
+FNGCNKCM_00436	gene	411				
+FNGCNKCM_00436	CDS	411				hypothetical protein
+FNGCNKCM_00437	gene	471				
+FNGCNKCM_00437	CDS	471				hypothetical protein
+FNGCNKCM_00438	gene	399				
+FNGCNKCM_00438	CDS	399				hypothetical protein
+FNGCNKCM_00439	gene	76				
+FNGCNKCM_00439	tRNA	76				tRNA-Phe(gaa)
+FNGCNKCM_00440	gene	225				
+FNGCNKCM_00440	CDS	225				hypothetical protein
+FNGCNKCM_00441	gene	213				
+FNGCNKCM_00441	CDS	213				hypothetical protein
+FNGCNKCM_00442	gene	879				
+FNGCNKCM_00442	CDS	879				hypothetical protein
+FNGCNKCM_00443	gene	285				
+FNGCNKCM_00443	CDS	285				hypothetical protein
+FNGCNKCM_00444	gene	834	otsB			
+FNGCNKCM_00444	CDS	834	otsB	3.1.3.12		Trehalose-6-phosphate phosphatase
+FNGCNKCM_00445	gene	786	map			
+FNGCNKCM_00445	CDS	786	map	3.4.11.18		Methionine aminopeptidase
+FNGCNKCM_00446	gene	471	msrAB_1			
+FNGCNKCM_00446	CDS	471	msrAB_1			Peptide methionine sulfoxide reductase MsrA/MsrB
+FNGCNKCM_00447	gene	774	rpsB			
+FNGCNKCM_00447	CDS	774	rpsB			30S ribosomal protein S2
+FNGCNKCM_00448	gene	879	tsf_1			
+FNGCNKCM_00448	CDS	879	tsf_1			Elongation factor Ts
+FNGCNKCM_00449	gene	303				
+FNGCNKCM_00449	CDS	303				hypothetical protein
+FNGCNKCM_00450	gene	678	qseB			
+FNGCNKCM_00450	CDS	678	qseB			Transcriptional regulatory protein QseB
+FNGCNKCM_00451	gene	540				
+FNGCNKCM_00451	CDS	540				hypothetical protein
+FNGCNKCM_00452	gene	276				
+FNGCNKCM_00452	CDS	276				hypothetical protein
+FNGCNKCM_00453	gene	77				
+FNGCNKCM_00453	tRNA	77				tRNA-Val(gac)
+FNGCNKCM_00454	gene	1686	fadD_1			
+FNGCNKCM_00454	CDS	1686	fadD_1	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+FNGCNKCM_00455	gene	1062	frc			
+FNGCNKCM_00455	CDS	1062	frc	2.8.3.16		Formyl-coenzyme A transferase
+FNGCNKCM_00456	gene	2169	fadJ			
+FNGCNKCM_00456	CDS	2169	fadJ			Fatty acid oxidation complex subunit alpha
+FNGCNKCM_00457	gene	1209	fadA_1			
+FNGCNKCM_00457	CDS	1209	fadA_1	2.3.1.-		Putative acyltransferase
+FNGCNKCM_00458	gene	1149	mmgC			
+FNGCNKCM_00458	CDS	1149	mmgC	1.3.99.-		Acyl-CoA dehydrogenase
+FNGCNKCM_00459	gene	663				
+FNGCNKCM_00459	CDS	663				hypothetical protein
+FNGCNKCM_00460	gene	438				
+FNGCNKCM_00460	CDS	438				hypothetical protein
+FNGCNKCM_00461	gene	549	ssuA			
+FNGCNKCM_00461	CDS	549	ssuA			Putative aliphatic sulfonates-binding protein precursor
+FNGCNKCM_00462	gene	1341				
+FNGCNKCM_00462	CDS	1341				hypothetical protein
+FNGCNKCM_00463	gene	525				
+FNGCNKCM_00463	CDS	525				hypothetical protein
+FNGCNKCM_00464	gene	726				
+FNGCNKCM_00464	CDS	726				hypothetical protein
+FNGCNKCM_00465	gene	1002	nadE			
+FNGCNKCM_00465	CDS	1002	nadE	6.3.5.1		Glutamine-dependent NAD(+) synthetase
+FNGCNKCM_00466	gene	507	lrp_2			
+FNGCNKCM_00466	CDS	507	lrp_2			Leucine-responsive regulatory protein
+FNGCNKCM_00467	gene	246	dadA_1			
+FNGCNKCM_00467	CDS	246	dadA_1	1.4.99.1		D-amino acid dehydrogenase small subunit
+FNGCNKCM_00468	gene	981	dadA_2			
+FNGCNKCM_00468	CDS	981	dadA_2	1.4.99.1		D-amino acid dehydrogenase small subunit
+FNGCNKCM_00469	gene	366	rutC			
+FNGCNKCM_00469	CDS	366	rutC			Putative aminoacrylate peracid reductase RutC
+FNGCNKCM_00470	gene	813	ftsK			
+FNGCNKCM_00470	CDS	813	ftsK			DNA translocase FtsK
+FNGCNKCM_00471	gene	2082				
+FNGCNKCM_00471	CDS	2082				hypothetical protein
+FNGCNKCM_00472	gene	984	ruvB			
+FNGCNKCM_00472	CDS	984	ruvB	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvB
+FNGCNKCM_00473	gene	471	ybaK			
+FNGCNKCM_00473	CDS	471	ybaK	4.2.-.-		Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+FNGCNKCM_00474	gene	381				
+FNGCNKCM_00474	CDS	381				hypothetical protein
+FNGCNKCM_00475	gene	2157	fadB_2			
+FNGCNKCM_00475	CDS	2157	fadB_2			Fatty acid oxidation complex subunit alpha
+FNGCNKCM_00476	gene	1173	fadA_2			
+FNGCNKCM_00476	CDS	1173	fadA_2	2.3.1.16		3-ketoacyl-CoA thiolase
+FNGCNKCM_00477	gene	1323				
+FNGCNKCM_00477	CDS	1323				hypothetical protein
+FNGCNKCM_00478	gene	573				
+FNGCNKCM_00478	CDS	573				hypothetical protein
+FNGCNKCM_00479	gene	1017	ilvC			
+FNGCNKCM_00479	CDS	1017	ilvC	1.1.1.86		Ketol-acid reductoisomerase
+FNGCNKCM_00480	gene	492	ilvH			
+FNGCNKCM_00480	CDS	492	ilvH	2.2.1.6		Acetolactate synthase isozyme 3 small subunit
+FNGCNKCM_00481	gene	1824	ilvI			
+FNGCNKCM_00481	CDS	1824	ilvI	2.2.1.6		Acetolactate synthase isozyme 3 large subunit
+FNGCNKCM_00482	gene	477				
+FNGCNKCM_00482	CDS	477				hypothetical protein
+FNGCNKCM_00483	gene	1368	nnr			
+FNGCNKCM_00483	CDS	1368	nnr			Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+FNGCNKCM_00484	gene	435				
+FNGCNKCM_00484	CDS	435				hypothetical protein
+FNGCNKCM_00485	gene	1416	fumC			
+FNGCNKCM_00485	CDS	1416	fumC	4.2.1.2		Fumarate hydratase class II
+FNGCNKCM_00486	gene	594				
+FNGCNKCM_00486	CDS	594				hypothetical protein
+FNGCNKCM_00487	gene	249				
+FNGCNKCM_00487	CDS	249				hypothetical protein
+FNGCNKCM_00488	gene	822				
+FNGCNKCM_00488	CDS	822				hypothetical protein
+FNGCNKCM_00489	gene	1044				
+FNGCNKCM_00489	CDS	1044				hypothetical protein
+FNGCNKCM_00490	gene	474	hom			
+FNGCNKCM_00490	CDS	474	hom	1.1.1.3		Homoserine dehydrogenase
+FNGCNKCM_00491	gene	1179	thlA			
+FNGCNKCM_00491	CDS	1179	thlA	2.3.1.9		Acetyl-CoA acetyltransferase
+FNGCNKCM_00492	gene	441				
+FNGCNKCM_00492	CDS	441				hypothetical protein
+FNGCNKCM_00493	gene	951	cdhR			
+FNGCNKCM_00493	CDS	951	cdhR			HTH-type transcriptional regulator CdhR
+FNGCNKCM_00494	gene	975	aroB			
+FNGCNKCM_00494	CDS	975	aroB	4.2.3.4		3-dehydroquinate synthase
+FNGCNKCM_00495	gene	984				
+FNGCNKCM_00495	CDS	984				hypothetical protein
+FNGCNKCM_00496	gene	438				
+FNGCNKCM_00496	CDS	438				hypothetical protein
+FNGCNKCM_00497	gene	453				
+FNGCNKCM_00497	CDS	453				hypothetical protein
+FNGCNKCM_00498	gene	606				
+FNGCNKCM_00498	CDS	606				hypothetical protein
+FNGCNKCM_00499	gene	528				
+FNGCNKCM_00499	CDS	528				hypothetical protein
+FNGCNKCM_00500	gene	1836	thiC			
+FNGCNKCM_00500	CDS	1836	thiC	4.1.99.17		Phosphomethylpyrimidine synthase
+FNGCNKCM_00501	gene	312				
+FNGCNKCM_00501	CDS	312				hypothetical protein
+FNGCNKCM_00502	gene	324	nuoK			
+FNGCNKCM_00502	CDS	324	nuoK	1.6.99.5		NADH-quinone oxidoreductase subunit K
+FNGCNKCM_00503	gene	645	nuoJ			
+FNGCNKCM_00503	CDS	645	nuoJ	1.6.99.5		NADH-quinone oxidoreductase subunit J
+FNGCNKCM_00504	gene	552	nuoI			
+FNGCNKCM_00504	CDS	552	nuoI	1.6.99.5		NADH-quinone oxidoreductase subunit I
+FNGCNKCM_00505	gene	1056	nuoH			
+FNGCNKCM_00505	CDS	1056	nuoH	1.6.99.5		NADH-quinone oxidoreductase subunit H
+FNGCNKCM_00506	gene	2997				
+FNGCNKCM_00506	CDS	2997				hypothetical protein
+FNGCNKCM_00507	gene	285				
+FNGCNKCM_00507	CDS	285				hypothetical protein
+FNGCNKCM_00508	gene	645	trpF			
+FNGCNKCM_00508	CDS	645	trpF	5.3.1.24		N-(5'-phosphoribosyl)anthranilate isomerase
+FNGCNKCM_00509	gene	423				
+FNGCNKCM_00509	CDS	423				hypothetical protein
+FNGCNKCM_00510	gene	882				
+FNGCNKCM_00510	CDS	882		3.-.-.-		putative metallo-hydrolase
+FNGCNKCM_00511	gene	945	moeA			
+FNGCNKCM_00511	CDS	945	moeA	2.10.1.1		Molybdopterin molybdenumtransferase
+FNGCNKCM_00512	gene	1005	moaA_1			
+FNGCNKCM_00512	CDS	1005	moaA_1	4.1.99.18		Cyclic pyranopterin monophosphate synthase
+FNGCNKCM_00513	gene	498	moaC			
+FNGCNKCM_00513	CDS	498	moaC			Cyclic pyranopterin monophosphate synthase accessory protein
+FNGCNKCM_00514	gene	264	moaD			
+FNGCNKCM_00514	CDS	264	moaD			Molybdopterin synthase sulfur carrier subunit
+FNGCNKCM_00515	gene	2409	sasA_1			
+FNGCNKCM_00515	CDS	2409	sasA_1			Adaptive-response sensory-kinase SasA
+FNGCNKCM_00516	gene	1257				
+FNGCNKCM_00516	CDS	1257				hypothetical protein
+FNGCNKCM_00517	gene	597	pseI			
+FNGCNKCM_00517	CDS	597	pseI	2.5.1.97		Pseudaminic acid synthase
+FNGCNKCM_00518	gene	1050	prfB			
+FNGCNKCM_00518	CDS	1050	prfB			Peptide chain release factor 2
+FNGCNKCM_00519	gene	369				
+FNGCNKCM_00519	CDS	369				hypothetical protein
+FNGCNKCM_00520	gene	1011				
+FNGCNKCM_00520	CDS	1011				hypothetical protein
+FNGCNKCM_00521	gene	519				
+FNGCNKCM_00521	CDS	519				hypothetical protein
+FNGCNKCM_00522	gene	3354	rpoC			
+FNGCNKCM_00522	CDS	3354	rpoC	2.7.7.6		DNA-directed RNA polymerase subunit beta'
+FNGCNKCM_00523	gene	477	tusD			
+FNGCNKCM_00523	CDS	477	tusD			Sulfurtransferase TusD
+FNGCNKCM_00524	gene	333				
+FNGCNKCM_00524	CDS	333				hypothetical protein
+FNGCNKCM_00525	gene	321	tusE			
+FNGCNKCM_00525	CDS	321	tusE	2.8.1.-		Sulfurtransferase TusE
+FNGCNKCM_00526	gene	525	trmL			
+FNGCNKCM_00526	CDS	525	trmL	2.1.1.207		tRNA (cytidine(34)-2'-O)-methyltransferase
+FNGCNKCM_00527	gene	801	parA			
+FNGCNKCM_00527	CDS	801	parA			Chromosome partitioning protein ParA
+FNGCNKCM_00528	gene	1152	noc			
+FNGCNKCM_00528	CDS	1152	noc			Nucleoid occlusion protein
+FNGCNKCM_00529	gene	624				
+FNGCNKCM_00529	CDS	624				hypothetical protein
+FNGCNKCM_00530	gene	1524	ppx			
+FNGCNKCM_00530	CDS	1524	ppx	3.6.1.11		Exopolyphosphatase
+FNGCNKCM_00531	gene	906				
+FNGCNKCM_00531	CDS	906				hypothetical protein
+FNGCNKCM_00532	gene	1068				
+FNGCNKCM_00532	CDS	1068				hypothetical protein
+FNGCNKCM_00533	gene	753				
+FNGCNKCM_00533	CDS	753				hypothetical protein
+FNGCNKCM_00534	gene	411				
+FNGCNKCM_00534	CDS	411				hypothetical protein
+FNGCNKCM_00535	gene	1149				
+FNGCNKCM_00535	CDS	1149				hypothetical protein
+FNGCNKCM_00536	gene	1806	lepA			
+FNGCNKCM_00536	CDS	1806	lepA	3.6.5.-		Elongation factor 4
+FNGCNKCM_00537	gene	1104	chaA			
+FNGCNKCM_00537	CDS	1104	chaA			Sodium/proton antiporter ChaA
+FNGCNKCM_00538	gene	1398				
+FNGCNKCM_00538	CDS	1398				hypothetical protein
+FNGCNKCM_00539	gene	1188				
+FNGCNKCM_00539	CDS	1188				hypothetical protein
+FNGCNKCM_00540	gene	798				
+FNGCNKCM_00540	CDS	798				hypothetical protein
+FNGCNKCM_00541	gene	1212	fcuA			
+FNGCNKCM_00541	CDS	1212	fcuA			Ferrichrome receptor FcuA precursor
+FNGCNKCM_00542	gene	246				
+FNGCNKCM_00542	CDS	246				hypothetical protein
+FNGCNKCM_00543	gene	1785	caiA			
+FNGCNKCM_00543	CDS	1785	caiA			Crotonobetainyl-CoA dehydrogenase
+FNGCNKCM_00544	gene	1515				
+FNGCNKCM_00544	CDS	1515				hypothetical protein
+FNGCNKCM_00545	gene	738				
+FNGCNKCM_00545	CDS	738				hypothetical protein
+FNGCNKCM_00546	gene	1044				
+FNGCNKCM_00546	CDS	1044		3.6.3.-		Putative multidrug export ATP-binding/permease protein
+FNGCNKCM_00547	gene	1575				
+FNGCNKCM_00547	CDS	1575				hypothetical protein
+FNGCNKCM_00548	gene	270				
+FNGCNKCM_00548	CDS	270				hypothetical protein
+FNGCNKCM_00549	gene	1002				
+FNGCNKCM_00549	CDS	1002				hypothetical protein
+FNGCNKCM_00550	gene	1380				
+FNGCNKCM_00550	CDS	1380				hypothetical protein
+FNGCNKCM_00551	gene	237				
+FNGCNKCM_00551	CDS	237				hypothetical protein
+FNGCNKCM_00552	gene	591				
+FNGCNKCM_00552	CDS	591				hypothetical protein
+FNGCNKCM_00553	gene	1512	rlmD_2			
+FNGCNKCM_00553	CDS	1512	rlmD_2	2.1.1.190		23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD
+FNGCNKCM_00554	gene	681	purD			
+FNGCNKCM_00554	CDS	681	purD	6.3.4.13		Phosphoribosylamine--glycine ligase
+FNGCNKCM_00555	gene	744	ubiB_1			
+FNGCNKCM_00555	CDS	744	ubiB_1			protein kinase UbiB
+FNGCNKCM_00556	gene	1380				
+FNGCNKCM_00556	CDS	1380				hypothetical protein
+FNGCNKCM_00557	gene	366				
+FNGCNKCM_00557	CDS	366				hypothetical protein
+FNGCNKCM_00558	gene	729	ygfZ			
+FNGCNKCM_00558	CDS	729	ygfZ			tRNA-modifying protein YgfZ
+FNGCNKCM_00559	gene	357	ruvA			
+FNGCNKCM_00559	CDS	357	ruvA	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvA
+FNGCNKCM_00560	gene	1086	accC			
+FNGCNKCM_00560	CDS	1086	accC	6.3.4.14		Biotin carboxylase
+FNGCNKCM_00561	gene	492	rlmB_1			
+FNGCNKCM_00561	CDS	492	rlmB_1	2.1.1.185		23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+FNGCNKCM_00562	gene	183				
+FNGCNKCM_00562	CDS	183				hypothetical protein
+FNGCNKCM_00563	gene	1215	argJ			
+FNGCNKCM_00563	CDS	1215	argJ			Arginine biosynthesis bifunctional protein ArgJ
+FNGCNKCM_00564	gene	663	xthA			
+FNGCNKCM_00564	CDS	663	xthA	3.1.11.2		Exodeoxyribonuclease III
+FNGCNKCM_00565	gene	1008	fadD_2			
+FNGCNKCM_00565	CDS	1008	fadD_2	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+FNGCNKCM_00566	gene	717	rph			
+FNGCNKCM_00566	CDS	717	rph	2.7.7.56		Ribonuclease PH
+FNGCNKCM_00567	gene	393				
+FNGCNKCM_00567	CDS	393				hypothetical protein
+FNGCNKCM_00568	gene	492				
+FNGCNKCM_00568	CDS	492				hypothetical protein
+FNGCNKCM_00569	gene	444				
+FNGCNKCM_00569	CDS	444				hypothetical protein
+FNGCNKCM_00570	gene	276				
+FNGCNKCM_00570	CDS	276				hypothetical protein
+FNGCNKCM_00571	gene	225				
+FNGCNKCM_00571	CDS	225				hypothetical protein
+FNGCNKCM_00572	gene	1086				
+FNGCNKCM_00572	CDS	1086				hypothetical protein
+FNGCNKCM_00573	gene	654				
+FNGCNKCM_00573	CDS	654				hypothetical protein
+FNGCNKCM_00574	gene	720				
+FNGCNKCM_00574	CDS	720				hypothetical protein
+FNGCNKCM_00575	gene	933	ppnK			
+FNGCNKCM_00575	CDS	933	ppnK	2.7.1.23		putative inorganic polyphosphate/ATP-NAD kinase
+FNGCNKCM_00576	gene	1170				
+FNGCNKCM_00576	CDS	1170				hypothetical protein
+FNGCNKCM_00577	gene	384				
+FNGCNKCM_00577	CDS	384				hypothetical protein
+FNGCNKCM_00578	gene	627	rhtB			
+FNGCNKCM_00578	CDS	627	rhtB			Homoserine/homoserine lactone efflux protein
+FNGCNKCM_00579	gene	819				
+FNGCNKCM_00579	CDS	819				hypothetical protein
+FNGCNKCM_00580	gene	633				
+FNGCNKCM_00580	CDS	633				hypothetical protein
+FNGCNKCM_00581	gene	747				
+FNGCNKCM_00581	CDS	747				hypothetical protein
+FNGCNKCM_00582	gene	495				
+FNGCNKCM_00582	CDS	495				hypothetical protein
+FNGCNKCM_00583	gene	363				
+FNGCNKCM_00583	CDS	363				hypothetical protein
+FNGCNKCM_00584	gene	729				
+FNGCNKCM_00584	CDS	729				hypothetical protein
+FNGCNKCM_00585	gene	951	choD			
+FNGCNKCM_00585	CDS	951	choD	1.1.3.6		Cholesterol oxidase
+FNGCNKCM_00586	gene	162				
+FNGCNKCM_00586	CDS	162				hypothetical protein
+FNGCNKCM_00587	gene	339				
+FNGCNKCM_00587	CDS	339				hypothetical protein
+FNGCNKCM_00588	gene	636				
+FNGCNKCM_00588	CDS	636				hypothetical protein
+FNGCNKCM_00589	gene	291				
+FNGCNKCM_00589	CDS	291				hypothetical protein
+FNGCNKCM_00590	gene	336				
+FNGCNKCM_00590	CDS	336				hypothetical protein
+FNGCNKCM_00591	gene	366				
+FNGCNKCM_00591	CDS	366				hypothetical protein
+FNGCNKCM_00592	gene	393				
+FNGCNKCM_00592	CDS	393				hypothetical protein
+FNGCNKCM_00593	gene	594				
+FNGCNKCM_00593	CDS	594		2.1.3.1		Methylmalonyl-CoA carboxyltransferase 12S subunit
+FNGCNKCM_00594	gene	795	echA8			
+FNGCNKCM_00594	CDS	795	echA8	4.2.1.17		putative enoyl-CoA hydratase echA8
+FNGCNKCM_00595	gene	954	nuoN			
+FNGCNKCM_00595	CDS	954	nuoN	1.6.99.5		NADH-quinone oxidoreductase subunit N
+FNGCNKCM_00596	gene	1599				
+FNGCNKCM_00596	CDS	1599				hypothetical protein
+FNGCNKCM_00597	gene	381	ridA			
+FNGCNKCM_00597	CDS	381	ridA	3.5.4.-		Enamine/imine deaminase
+FNGCNKCM_00598	gene	453				
+FNGCNKCM_00598	CDS	453				hypothetical protein
+FNGCNKCM_00599	gene	1032	ribD			
+FNGCNKCM_00599	CDS	1032	ribD			Riboflavin biosynthesis protein RibD
+FNGCNKCM_00600	gene	669	ribE_2			
+FNGCNKCM_00600	CDS	669	ribE_2	2.5.1.9		Riboflavin synthase
+FNGCNKCM_00601	gene	2739	rcsC_1			
+FNGCNKCM_00601	CDS	2739	rcsC_1	2.7.13.3		Sensor histidine kinase RcsC
+FNGCNKCM_00602	gene	1494	betL			
+FNGCNKCM_00602	CDS	1494	betL			Glycine betaine transporter BetL
+FNGCNKCM_00603	gene	735				
+FNGCNKCM_00603	CDS	735				hypothetical protein
+FNGCNKCM_00604	gene	213	gshB_2			
+FNGCNKCM_00604	CDS	213	gshB_2	6.3.2.3		Glutathione synthetase
+FNGCNKCM_00605	gene	1182	mii			
+FNGCNKCM_00605	CDS	1182	mii	5.3.3.6		3-methylitaconate isomerase
+FNGCNKCM_00606	gene	636	pepP_1			
+FNGCNKCM_00606	CDS	636	pepP_1	3.4.11.9		Xaa-Pro aminopeptidase
+FNGCNKCM_00607	gene	474	arsC_1			
+FNGCNKCM_00607	CDS	474	arsC_1	3.1.3.48		Protein ArsC
+FNGCNKCM_00608	gene	882	rsmJ			
+FNGCNKCM_00608	CDS	882	rsmJ	2.1.1.242		Ribosomal RNA small subunit methyltransferase J
+FNGCNKCM_00609	gene	837	uppP			
+FNGCNKCM_00609	CDS	837	uppP	3.6.1.27		Undecaprenyl-diphosphatase
+FNGCNKCM_00610	gene	507				
+FNGCNKCM_00610	CDS	507				hypothetical protein
+FNGCNKCM_00611	gene	816				
+FNGCNKCM_00611	CDS	816				hypothetical protein
+FNGCNKCM_00612	gene	1272				
+FNGCNKCM_00612	CDS	1272				hypothetical protein
+FNGCNKCM_00613	gene	774	fabG_2			
+FNGCNKCM_00613	CDS	774	fabG_2	1.1.1.100		3-oxoacyl-[acyl-carrier-protein] reductase FabG
+FNGCNKCM_00614	gene	906				
+FNGCNKCM_00614	CDS	906				hypothetical protein
+FNGCNKCM_00615	gene	342	sspB			
+FNGCNKCM_00615	CDS	342	sspB			Stringent starvation protein B 
+FNGCNKCM_00616	gene	267	rpoZ			
+FNGCNKCM_00616	CDS	267	rpoZ	2.7.7.6		DNA-directed RNA polymerase subunit omega
+FNGCNKCM_00617	gene	345	yghU			
+FNGCNKCM_00617	CDS	345	yghU	1.8.4.-		Disulfide-bond oxidoreductase YghU
+FNGCNKCM_00618	gene	1284	ask			
+FNGCNKCM_00618	CDS	1284	ask	2.7.2.4		Aspartokinase
+FNGCNKCM_00619	gene	654	tpm			
+FNGCNKCM_00619	CDS	654	tpm	2.1.1.67		Thiopurine S-methyltransferase
+FNGCNKCM_00620	gene	816				
+FNGCNKCM_00620	CDS	816				hypothetical protein
+FNGCNKCM_00621	gene	231				
+FNGCNKCM_00621	CDS	231				hypothetical protein
+FNGCNKCM_00622	gene	663				
+FNGCNKCM_00622	CDS	663				hypothetical protein
+FNGCNKCM_00623	gene	516	fabZ			
+FNGCNKCM_00623	CDS	516	fabZ	4.2.1.59		3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+FNGCNKCM_00624	gene	777	lpxA			
+FNGCNKCM_00624	CDS	777	lpxA	2.3.1.129		Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+FNGCNKCM_00625	gene	384	tgt			
+FNGCNKCM_00625	CDS	384	tgt	2.4.2.29		Queuine tRNA-ribosyltransferase
+FNGCNKCM_00626	gene	732	clpP			
+FNGCNKCM_00626	CDS	732	clpP	3.4.21.92		ATP-dependent Clp protease proteolytic subunit precursor
+FNGCNKCM_00627	gene	1416	tig			
+FNGCNKCM_00627	CDS	1416	tig	5.2.1.8		Trigger factor
+FNGCNKCM_00628	gene	1050	lip			
+FNGCNKCM_00628	CDS	1050	lip	3.1.1.3		Lactonizing lipase precursor
+FNGCNKCM_00629	gene	540				
+FNGCNKCM_00629	CDS	540				hypothetical protein
+FNGCNKCM_00630	gene	219	ddlB			
+FNGCNKCM_00630	CDS	219	ddlB	6.3.2.4		D-alanine--D-alanine ligase B
+FNGCNKCM_00631	gene	876	ftsQ			
+FNGCNKCM_00631	CDS	876	ftsQ			Cell division protein FtsQ
+FNGCNKCM_00632	gene	1281	ftsA			
+FNGCNKCM_00632	CDS	1281	ftsA			Cell division protein FtsA
+FNGCNKCM_00633	gene	480				
+FNGCNKCM_00633	CDS	480				hypothetical protein
+FNGCNKCM_00634	gene	387	yycF_1			
+FNGCNKCM_00634	CDS	387	yycF_1			Transcriptional regulatory protein YycF
+FNGCNKCM_00635	gene	363	pleD			
+FNGCNKCM_00635	CDS	363	pleD			Response regulator PleD
+FNGCNKCM_00636	gene	537				
+FNGCNKCM_00636	CDS	537				hypothetical protein
+FNGCNKCM_00637	gene	1353	dsdX			
+FNGCNKCM_00637	CDS	1353	dsdX			DsdX permease
+FNGCNKCM_00638	gene	1143	garK			
+FNGCNKCM_00638	CDS	1143	garK	2.7.1.165		Glycerate 2-kinase
+FNGCNKCM_00639	gene	561				
+FNGCNKCM_00639	CDS	561				hypothetical protein
+FNGCNKCM_00640	gene	945	fhuD			
+FNGCNKCM_00640	CDS	945	fhuD			Iron(3+)-hydroxamate-binding protein FhuD precursor
+FNGCNKCM_00641	gene	774	fhuC			
+FNGCNKCM_00641	CDS	774	fhuC	3.6.3.34		Iron(3+)-hydroxamate import ATP-binding protein FhuC
+FNGCNKCM_00642	gene	1116				
+FNGCNKCM_00642	CDS	1116				hypothetical protein
+FNGCNKCM_00643	gene	204				
+FNGCNKCM_00643	CDS	204				hypothetical protein
+FNGCNKCM_00644	gene	351				
+FNGCNKCM_00644	CDS	351				hypothetical protein
+FNGCNKCM_00645	gene	255				
+FNGCNKCM_00645	CDS	255				hypothetical protein
+FNGCNKCM_00646	gene	741				
+FNGCNKCM_00646	CDS	741				hypothetical protein
+FNGCNKCM_00647	gene	972				
+FNGCNKCM_00647	CDS	972				hypothetical protein
+FNGCNKCM_00648	gene	109				
+FNGCNKCM_00648	rRNA	109				5S ribosomal RNA
+FNGCNKCM_00649	gene	831				
+FNGCNKCM_00649	CDS	831				hypothetical protein
+FNGCNKCM_00650	gene	456				
+FNGCNKCM_00650	CDS	456				hypothetical protein
+FNGCNKCM_00651	gene	243				
+FNGCNKCM_00651	CDS	243				hypothetical protein
+FNGCNKCM_00652	gene	1803	ppsA			
+FNGCNKCM_00652	CDS	1803	ppsA	2.7.9.2		Phosphoenolpyruvate synthase
+FNGCNKCM_00653	gene	813				
+FNGCNKCM_00653	CDS	813				hypothetical protein
+FNGCNKCM_00654	gene	1083				
+FNGCNKCM_00654	CDS	1083				hypothetical protein
+FNGCNKCM_00655	gene	444	ompR			
+FNGCNKCM_00655	CDS	444	ompR			Transcriptional regulatory protein OmpR
+FNGCNKCM_00656	gene	1101	pheA			
+FNGCNKCM_00656	CDS	1101	pheA			P-protein
+FNGCNKCM_00657	gene	1086	hisC2			
+FNGCNKCM_00657	CDS	1086	hisC2	2.6.1.9		Histidinol-phosphate aminotransferase 2
+FNGCNKCM_00658	gene	915				
+FNGCNKCM_00658	CDS	915				hypothetical protein
+FNGCNKCM_00659	gene	1347	acoA			
+FNGCNKCM_00659	CDS	1347	acoA	4.2.1.3		Aconitate hydratase
+FNGCNKCM_00660	gene	1392				
+FNGCNKCM_00660	CDS	1392				hypothetical protein
+FNGCNKCM_00661	gene	306				
+FNGCNKCM_00661	CDS	306				hypothetical protein
+FNGCNKCM_00662	gene	1014	nhaA_1			
+FNGCNKCM_00662	CDS	1014	nhaA_1			Na(+)/H(+) antiporter NhaA
+FNGCNKCM_00663	gene	405				
+FNGCNKCM_00663	CDS	405				hypothetical protein
+FNGCNKCM_00664	gene	657	caiD_2			
+FNGCNKCM_00664	CDS	657	caiD_2			Carnitinyl-CoA dehydratase
+FNGCNKCM_00665	gene	1416	thrC			
+FNGCNKCM_00665	CDS	1416	thrC	4.2.3.1		Threonine synthase
+FNGCNKCM_00666	gene	318				
+FNGCNKCM_00666	CDS	318				RNA-binding protein
+FNGCNKCM_00667	gene	228	rlmE_1			
+FNGCNKCM_00667	CDS	228	rlmE_1	2.1.1.166		Ribosomal RNA large subunit methyltransferase E
+FNGCNKCM_00668	gene	465	rlmE_2			
+FNGCNKCM_00668	CDS	465	rlmE_2	2.1.1.166		Ribosomal RNA large subunit methyltransferase E
+FNGCNKCM_00669	gene	1248	ubiF			
+FNGCNKCM_00669	CDS	1248	ubiF	1.14.13.-		2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase
+FNGCNKCM_00670	gene	660	ubiH			
+FNGCNKCM_00670	CDS	660	ubiH	1.14.13.-		2-octaprenyl-6-methoxyphenol hydroxylase
+FNGCNKCM_00671	gene	753				
+FNGCNKCM_00671	CDS	753				hypothetical protein
+FNGCNKCM_00672	gene	1167	dnaJ			
+FNGCNKCM_00672	CDS	1167	dnaJ			Chaperone protein DnaJ
+FNGCNKCM_00673	gene	1974	yheS			
+FNGCNKCM_00673	CDS	1974	yheS			putative ABC transporter ATP-binding protein YheS
+FNGCNKCM_00674	gene	357	erpA			
+FNGCNKCM_00674	CDS	357	erpA			Iron-sulfur cluster insertion protein ErpA
+FNGCNKCM_00675	gene	312	rplU			
+FNGCNKCM_00675	CDS	312	rplU			50S ribosomal protein L21
+FNGCNKCM_00676	gene	264	rpmA			
+FNGCNKCM_00676	CDS	264	rpmA			50S ribosomal protein L27
+FNGCNKCM_00677	gene	216				
+FNGCNKCM_00677	CDS	216				hypothetical protein
+FNGCNKCM_00678	gene	939	glyQ			
+FNGCNKCM_00678	CDS	939	glyQ	6.1.1.14		Glycine--tRNA ligase alpha subunit
+FNGCNKCM_00679	gene	624	dsbA			
+FNGCNKCM_00679	CDS	624	dsbA			Thiol:disulfide interchange protein DsbA precursor
+FNGCNKCM_00680	gene	441				
+FNGCNKCM_00680	CDS	441				hypothetical protein
+FNGCNKCM_00681	gene	966				
+FNGCNKCM_00681	CDS	966				hypothetical protein
+FNGCNKCM_00682	gene	468	exbD_1			
+FNGCNKCM_00682	CDS	468	exbD_1			Biopolymer transport protein ExbD
+FNGCNKCM_00683	gene	729	exbB			
+FNGCNKCM_00683	CDS	729	exbB			Biopolymer transport protein ExbB
+FNGCNKCM_00684	gene	579	yceD			
+FNGCNKCM_00684	CDS	579	yceD			General stress protein 16U
+FNGCNKCM_00685	gene	603	yceC_1			
+FNGCNKCM_00685	CDS	603	yceC_1			Stress response protein SCP2
+FNGCNKCM_00686	gene	273				
+FNGCNKCM_00686	CDS	273				hypothetical protein
+FNGCNKCM_00687	gene	960	drrA			
+FNGCNKCM_00687	CDS	960	drrA	3.6.3.-		Daunorubicin/doxorubicin resistance ATP-binding protein DrrA
+FNGCNKCM_00688	gene	594				
+FNGCNKCM_00688	CDS	594				hypothetical protein
+FNGCNKCM_00689	gene	76				
+FNGCNKCM_00689	tRNA	76				tRNA-Arg(ccg)
+FNGCNKCM_00690	gene	231				
+FNGCNKCM_00690	CDS	231				hypothetical protein
+FNGCNKCM_00691	gene	1575	lnt			
+FNGCNKCM_00691	CDS	1575	lnt	2.3.1.-		Apolipoprotein N-acyltransferase
+FNGCNKCM_00692	gene	264	corC			
+FNGCNKCM_00692	CDS	264	corC			Magnesium and cobalt efflux protein CorC
+FNGCNKCM_00693	gene	903	recD			
+FNGCNKCM_00693	CDS	903	recD	3.1.11.5		RecBCD enzyme subunit RecD
+FNGCNKCM_00694	gene	558	hpt			
+FNGCNKCM_00694	CDS	558	hpt	2.4.2.8		Hypoxanthine phosphoribosyltransferase
+FNGCNKCM_00695	gene	297				
+FNGCNKCM_00695	CDS	297				hypothetical protein
+FNGCNKCM_00696	gene	1242	ugd			
+FNGCNKCM_00696	CDS	1242	ugd	1.1.1.22		UDP-glucose 6-dehydrogenase
+FNGCNKCM_00697	gene	807	aat			
+FNGCNKCM_00697	CDS	807	aat	2.3.2.6		Leucyl/phenylalanyl-tRNA--protein transferase
+FNGCNKCM_00698	gene	819	ate			
+FNGCNKCM_00698	CDS	819	ate	2.3.2.8		Putative arginyl-tRNA--protein transferase
+FNGCNKCM_00699	gene	204				
+FNGCNKCM_00699	CDS	204				hypothetical protein
+FNGCNKCM_00700	gene	582	grpE			
+FNGCNKCM_00700	CDS	582	grpE			Protein GrpE
+FNGCNKCM_00701	gene	76				
+FNGCNKCM_00701	tRNA	76				tRNA-Arg(cct)
+FNGCNKCM_00702	gene	402				
+FNGCNKCM_00702	CDS	402				hypothetical protein
+FNGCNKCM_00703	gene	1344	ubiB_2			
+FNGCNKCM_00703	CDS	1344	ubiB_2			protein kinase UbiB
+FNGCNKCM_00704	gene	531	ilvA			
+FNGCNKCM_00704	CDS	531	ilvA	4.3.1.19		L-threonine dehydratase biosynthetic IlvA
+FNGCNKCM_00705	gene	411	arsC_2			
+FNGCNKCM_00705	CDS	411	arsC_2	1.20.4.1		Arsenate reductase
+FNGCNKCM_00706	gene	1293	arsB_2			
+FNGCNKCM_00706	CDS	1293	arsB_2			Arsenical pump membrane protein
+FNGCNKCM_00707	gene	267	aseR			
+FNGCNKCM_00707	CDS	267	aseR			HTH-type transcriptional repressor AseR
+FNGCNKCM_00708	gene	876				
+FNGCNKCM_00708	CDS	876				hypothetical protein
+FNGCNKCM_00709	gene	711	queC			
+FNGCNKCM_00709	CDS	711	queC	6.3.4.20		7-cyano-7-deazaguanine synthase
+FNGCNKCM_00710	gene	315				
+FNGCNKCM_00710	CDS	315				hypothetical protein
+FNGCNKCM_00711	gene	969				
+FNGCNKCM_00711	CDS	969				hypothetical protein
+FNGCNKCM_00712	gene	735				
+FNGCNKCM_00712	CDS	735				hypothetical protein
+FNGCNKCM_00713	gene	531				
+FNGCNKCM_00713	CDS	531				hypothetical protein
+FNGCNKCM_00714	gene	912	lgt			
+FNGCNKCM_00714	CDS	912	lgt	2.4.99.-		Prolipoprotein diacylglyceryl transferase
+FNGCNKCM_00715	gene	759	hisF			
+FNGCNKCM_00715	CDS	759	hisF	4.1.3.-		Imidazole glycerol phosphate synthase subunit HisF
+FNGCNKCM_00716	gene	1284	clpX			
+FNGCNKCM_00716	CDS	1284	clpX			ATP-dependent Clp protease ATP-binding subunit ClpX
+FNGCNKCM_00717	gene	588				
+FNGCNKCM_00717	CDS	588				hypothetical protein
+FNGCNKCM_00718	gene	408				
+FNGCNKCM_00718	CDS	408				hypothetical protein
+FNGCNKCM_00719	gene	750	cmk			
+FNGCNKCM_00719	CDS	750	cmk	2.7.4.25		Cytidylate kinase
+FNGCNKCM_00720	gene	795	efeN			
+FNGCNKCM_00720	CDS	795	efeN	1.11.1.-		putative deferrochelatase/peroxidase EfeN precursor
+FNGCNKCM_00721	gene	222				
+FNGCNKCM_00721	CDS	222				hypothetical protein
+FNGCNKCM_00722	gene	480				
+FNGCNKCM_00722	CDS	480				hypothetical protein
+FNGCNKCM_00723	gene	1188	nhaA_2			
+FNGCNKCM_00723	CDS	1188	nhaA_2			Na(+)/H(+) antiporter NhaA
+FNGCNKCM_00724	gene	1743				
+FNGCNKCM_00724	CDS	1743				hypothetical protein
+FNGCNKCM_00725	gene	930				
+FNGCNKCM_00725	CDS	930				hypothetical protein
+FNGCNKCM_00726	gene	444	ribF_2			
+FNGCNKCM_00726	CDS	444	ribF_2			Riboflavin biosynthesis protein RibF
+FNGCNKCM_00727	gene	477				
+FNGCNKCM_00727	CDS	477				hypothetical protein
+FNGCNKCM_00728	gene	690	rpiA			
+FNGCNKCM_00728	CDS	690	rpiA	5.3.1.6		Ribose-5-phosphate isomerase A
+FNGCNKCM_00729	gene	357				
+FNGCNKCM_00729	CDS	357				hypothetical protein
+FNGCNKCM_00730	gene	744				
+FNGCNKCM_00730	CDS	744				hypothetical protein
+FNGCNKCM_00731	gene	1314				
+FNGCNKCM_00731	CDS	1314		3.1.1.32		Putative phospholipase A1 precursor
+FNGCNKCM_00732	gene	453				
+FNGCNKCM_00732	CDS	453				hypothetical protein
+FNGCNKCM_00733	gene	411				
+FNGCNKCM_00733	CDS	411				hypothetical protein
+FNGCNKCM_00734	gene	1377	envZ			
+FNGCNKCM_00734	CDS	1377	envZ	2.7.13.3		Osmolarity sensor protein EnvZ
+FNGCNKCM_00735	gene	2163	narX			
+FNGCNKCM_00735	CDS	2163	narX	2.7.13.3		Nitrate/nitrite sensor protein NarX
+FNGCNKCM_00736	gene	723	rnhB			
+FNGCNKCM_00736	CDS	723	rnhB	3.1.26.4		Ribonuclease HII
+FNGCNKCM_00737	gene	1041				
+FNGCNKCM_00737	CDS	1041				hypothetical protein
+FNGCNKCM_00738	gene	663	coq7			
+FNGCNKCM_00738	CDS	663	coq7	1.14.13.-		2-nonaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase
+FNGCNKCM_00739	gene	300				
+FNGCNKCM_00739	CDS	300				hypothetical protein
+FNGCNKCM_00740	gene	660	tal			
+FNGCNKCM_00740	CDS	660	tal	2.2.1.2		Transaldolase
+FNGCNKCM_00741	gene	537	apt			
+FNGCNKCM_00741	CDS	537	apt	2.4.2.7		Adenine phosphoribosyltransferase
+FNGCNKCM_00742	gene	165	rubA			
+FNGCNKCM_00742	CDS	165	rubA			Rubredoxin
+FNGCNKCM_00743	gene	1452	rubB			
+FNGCNKCM_00743	CDS	1452	rubB	1.18.1.1		Rubredoxin-NAD(+) reductase
+FNGCNKCM_00744	gene	792	menA			
+FNGCNKCM_00744	CDS	792	menA	2.5.1.74		1,4-dihydroxy-2-naphthoate octaprenyltransferase
+FNGCNKCM_00745	gene	1317	rnr			
+FNGCNKCM_00745	CDS	1317	rnr	3.1.13.1		Ribonuclease R
+FNGCNKCM_00746	gene	1446				
+FNGCNKCM_00746	CDS	1446				hypothetical protein
+FNGCNKCM_00747	gene	471				
+FNGCNKCM_00747	CDS	471				hypothetical protein
+FNGCNKCM_00748	gene	732				
+FNGCNKCM_00748	CDS	732				hypothetical protein
+FNGCNKCM_00749	gene	867	acr1			
+FNGCNKCM_00749	CDS	867	acr1	1.2.1.-		Fatty acyl-CoA reductase
+FNGCNKCM_00750	gene	846				
+FNGCNKCM_00750	CDS	846				hypothetical protein
+FNGCNKCM_00751	gene	576				
+FNGCNKCM_00751	CDS	576				hypothetical protein
+FNGCNKCM_00752	gene	1584	ahpF			
+FNGCNKCM_00752	CDS	1584	ahpF	1.8.1.-		Alkyl hydroperoxide reductase subunit F
+FNGCNKCM_00753	gene	891				
+FNGCNKCM_00753	CDS	891				hypothetical protein
+FNGCNKCM_00754	gene	2067				
+FNGCNKCM_00754	CDS	2067				hypothetical protein
+FNGCNKCM_00755	gene	882				
+FNGCNKCM_00755	CDS	882				hypothetical protein
+FNGCNKCM_00756	gene	225				
+FNGCNKCM_00756	CDS	225				hypothetical protein
+FNGCNKCM_00757	gene	972				
+FNGCNKCM_00757	CDS	972				hypothetical protein
+FNGCNKCM_00758	gene	1431	copA_1			
+FNGCNKCM_00758	CDS	1431	copA_1	3.6.3.54		Copper-exporting P-type ATPase A
+FNGCNKCM_00759	gene	924				
+FNGCNKCM_00759	CDS	924				hypothetical protein
+FNGCNKCM_00760	gene	369				
+FNGCNKCM_00760	CDS	369				hypothetical protein
+FNGCNKCM_00761	gene	201				
+FNGCNKCM_00761	CDS	201				hypothetical protein
+FNGCNKCM_00762	gene	1281				
+FNGCNKCM_00762	CDS	1281				hypothetical protein
+FNGCNKCM_00763	gene	603	rpoN			
+FNGCNKCM_00763	CDS	603	rpoN			RNA polymerase sigma-54 factor
+FNGCNKCM_00764	gene	495				
+FNGCNKCM_00764	CDS	495				hypothetical protein
+FNGCNKCM_00765	gene	327				
+FNGCNKCM_00765	CDS	327				hypothetical protein
+FNGCNKCM_00766	gene	402				
+FNGCNKCM_00766	CDS	402				hypothetical protein
+FNGCNKCM_00767	gene	540				
+FNGCNKCM_00767	CDS	540				hypothetical protein
+FNGCNKCM_00768	gene	402				
+FNGCNKCM_00768	CDS	402				hypothetical protein
+FNGCNKCM_00769	gene	2511				
+FNGCNKCM_00769	CDS	2511				hypothetical protein
+FNGCNKCM_00770	gene	801				
+FNGCNKCM_00770	CDS	801				hypothetical protein
+FNGCNKCM_00771	gene	1353				
+FNGCNKCM_00771	CDS	1353				hypothetical protein
+FNGCNKCM_00772	gene	1950	acsA_1			
+FNGCNKCM_00772	CDS	1950	acsA_1	6.2.1.1		Acetyl-coenzyme A synthetase
+FNGCNKCM_00773	gene	930				
+FNGCNKCM_00773	CDS	930				hypothetical protein
+FNGCNKCM_00774	gene	2376	napA			
+FNGCNKCM_00774	CDS	2376	napA	1.7.99.4		Nitrate reductase
+FNGCNKCM_00775	gene	249				
+FNGCNKCM_00775	CDS	249				hypothetical protein
+FNGCNKCM_00776	gene	1158	frmA			
+FNGCNKCM_00776	CDS	1158	frmA	1.1.1.284		S-(hydroxymethyl)glutathione dehydrogenase
+FNGCNKCM_00777	gene	885				
+FNGCNKCM_00777	CDS	885		3.1.2.12		S-formylglutathione hydrolase
+FNGCNKCM_00778	gene	1788				
+FNGCNKCM_00778	CDS	1788				hypothetical protein
+FNGCNKCM_00779	gene	1650	glmS			
+FNGCNKCM_00779	CDS	1650	glmS	2.6.1.16		Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+FNGCNKCM_00780	gene	567				
+FNGCNKCM_00780	CDS	567				hypothetical protein
+FNGCNKCM_00781	gene	282				
+FNGCNKCM_00781	CDS	282				hypothetical protein
+FNGCNKCM_00782	gene	411				
+FNGCNKCM_00782	CDS	411				hypothetical protein
+FNGCNKCM_00783	gene	288				
+FNGCNKCM_00783	CDS	288				putative Fe(2+)-trafficking protein
+FNGCNKCM_00784	gene	381	rplS			
+FNGCNKCM_00784	CDS	381	rplS			50S ribosomal protein L19
+FNGCNKCM_00785	gene	771	trmD			
+FNGCNKCM_00785	CDS	771	trmD	2.1.1.228		tRNA (guanine-N(1)-)-methyltransferase
+FNGCNKCM_00786	gene	558	rimM			
+FNGCNKCM_00786	CDS	558	rimM			Ribosome maturation factor RimM
+FNGCNKCM_00787	gene	258	rpsP			
+FNGCNKCM_00787	CDS	258	rpsP			30S ribosomal protein S16
+FNGCNKCM_00788	gene	1023	prmB			
+FNGCNKCM_00788	CDS	1023	prmB	2.1.1.-		50S ribosomal protein L3 glutamine methyltransferase
+FNGCNKCM_00789	gene	1104	aroC			
+FNGCNKCM_00789	CDS	1104	aroC	4.2.3.5		Chorismate synthase
+FNGCNKCM_00790	gene	1278				
+FNGCNKCM_00790	CDS	1278				hypothetical protein
+FNGCNKCM_00791	gene	411				
+FNGCNKCM_00791	CDS	411				hypothetical protein
+FNGCNKCM_00792	gene	567	hin_1			
+FNGCNKCM_00792	CDS	567	hin_1			DNA-invertase hin
+FNGCNKCM_00793	gene	198				
+FNGCNKCM_00793	CDS	198				hypothetical protein
+FNGCNKCM_00794	gene	1374				
+FNGCNKCM_00794	CDS	1374		3.5.4.32		8-oxoguanine deaminase
+FNGCNKCM_00795	gene	1506				
+FNGCNKCM_00795	CDS	1506				hypothetical protein
+FNGCNKCM_00796	gene	2433	xdhA			
+FNGCNKCM_00796	CDS	2433	xdhA	1.17.1.4		Xanthine dehydrogenase molybdenum-binding subunit
+FNGCNKCM_00797	gene	1026				
+FNGCNKCM_00797	CDS	1026				hypothetical protein
+FNGCNKCM_00798	gene	1170	hpxO			
+FNGCNKCM_00798	CDS	1170	hpxO	1.14.13.113		FAD-dependent urate hydroxylase
+FNGCNKCM_00799	gene	504	uao			
+FNGCNKCM_00799	CDS	504	uao			Uric acid degradation bifunctional protein
+FNGCNKCM_00800	gene	348	hiuH			
+FNGCNKCM_00800	CDS	348	hiuH	3.5.2.17		5-hydroxyisourate hydrolase precursor
+FNGCNKCM_00801	gene	726				
+FNGCNKCM_00801	CDS	726				hypothetical protein
+FNGCNKCM_00802	gene	318				
+FNGCNKCM_00802	CDS	318				hypothetical protein
+FNGCNKCM_00803	gene	768	zitB			
+FNGCNKCM_00803	CDS	768	zitB			Zinc transporter ZitB
+FNGCNKCM_00804	gene	597				
+FNGCNKCM_00804	CDS	597				hypothetical protein
+FNGCNKCM_00805	gene	387				
+FNGCNKCM_00805	CDS	387				hypothetical protein
+FNGCNKCM_00806	gene	381	gcvH			
+FNGCNKCM_00806	CDS	381	gcvH			Glycine cleavage system H protein
+FNGCNKCM_00807	gene	735				
+FNGCNKCM_00807	CDS	735		1.-.-.-		Putative NAD(P)H nitroreductase
+FNGCNKCM_00808	gene	180				
+FNGCNKCM_00808	CDS	180				hypothetical protein
+FNGCNKCM_00809	gene	1350				
+FNGCNKCM_00809	CDS	1350				putative membrane protein
+FNGCNKCM_00810	gene	513				
+FNGCNKCM_00810	CDS	513				hypothetical protein
+FNGCNKCM_00811	gene	1146	mrdB			
+FNGCNKCM_00811	CDS	1146	mrdB			Rod shape-determining protein RodA
+FNGCNKCM_00812	gene	939				
+FNGCNKCM_00812	CDS	939				hypothetical protein
+FNGCNKCM_00813	gene	1224				
+FNGCNKCM_00813	CDS	1224				hypothetical protein
+FNGCNKCM_00814	gene	285				
+FNGCNKCM_00814	CDS	285				hypothetical protein
+FNGCNKCM_00815	gene	222				
+FNGCNKCM_00815	CDS	222				hypothetical protein
+FNGCNKCM_00816	gene	708	cstA			
+FNGCNKCM_00816	CDS	708	cstA			Carbon starvation protein A
+FNGCNKCM_00817	gene	999				
+FNGCNKCM_00817	CDS	999		4.3.1.9		Glucosaminate ammonia-lyase
+FNGCNKCM_00818	gene	729				
+FNGCNKCM_00818	CDS	729				hypothetical protein
+FNGCNKCM_00819	gene	747				
+FNGCNKCM_00819	CDS	747				hypothetical protein
+FNGCNKCM_00820	gene	456				
+FNGCNKCM_00820	CDS	456				hypothetical protein
+FNGCNKCM_00821	gene	1191				
+FNGCNKCM_00821	CDS	1191				hypothetical protein
+FNGCNKCM_00822	gene	372				
+FNGCNKCM_00822	CDS	372				hypothetical protein
+FNGCNKCM_00823	gene	534				
+FNGCNKCM_00823	CDS	534				hypothetical protein
+FNGCNKCM_00824	gene	897				
+FNGCNKCM_00824	CDS	897				hypothetical protein
+FNGCNKCM_00825	gene	225				
+FNGCNKCM_00825	CDS	225				hypothetical protein
+FNGCNKCM_00826	gene	1644	sasA_2			
+FNGCNKCM_00826	CDS	1644	sasA_2			Adaptive-response sensory-kinase SasA
+FNGCNKCM_00827	gene	639	uvrY			
+FNGCNKCM_00827	CDS	639	uvrY			Response regulator UvrY
+FNGCNKCM_00828	gene	594				
+FNGCNKCM_00828	CDS	594				hypothetical protein
+FNGCNKCM_00829	gene	147				
+FNGCNKCM_00829	CDS	147				hypothetical protein
+FNGCNKCM_00830	gene	1488	putP			
+FNGCNKCM_00830	CDS	1488	putP			Sodium/proline symporter
+FNGCNKCM_00831	gene	159	trmB_1			
+FNGCNKCM_00831	CDS	159	trmB_1	2.1.1.33		tRNA (guanine-N(7)-)-methyltransferase
+FNGCNKCM_00832	gene	747	wax-dgaT			
+FNGCNKCM_00832	CDS	747	wax-dgaT	2.3.1.20		O-acyltransferase WSD
+FNGCNKCM_00833	gene	819	glnQ			
+FNGCNKCM_00833	CDS	819	glnQ			Glutamine transport ATP-binding protein GlnQ
+FNGCNKCM_00834	gene	672	gltK			
+FNGCNKCM_00834	CDS	672	gltK			Glutamate/aspartate transport system permease protein GltK
+FNGCNKCM_00835	gene	417	glnM			
+FNGCNKCM_00835	CDS	417	glnM			putative glutamine ABC transporter permease protein GlnM
+FNGCNKCM_00836	gene	240				
+FNGCNKCM_00836	CDS	240				hypothetical protein
+FNGCNKCM_00837	gene	243				
+FNGCNKCM_00837	CDS	243				hypothetical protein
+FNGCNKCM_00838	gene	117				
+FNGCNKCM_00838	CDS	117				hypothetical protein
+FNGCNKCM_00839	gene	2250	parC			
+FNGCNKCM_00839	CDS	2250	parC	5.99.1.3		DNA topoisomerase 4 subunit A
+FNGCNKCM_00840	gene	315				
+FNGCNKCM_00840	CDS	315				hypothetical protein
+FNGCNKCM_00841	gene	270				
+FNGCNKCM_00841	CDS	270				hypothetical protein
+FNGCNKCM_00842	gene	1293				
+FNGCNKCM_00842	CDS	1293				hypothetical protein
+FNGCNKCM_00843	gene	1236	lolE			
+FNGCNKCM_00843	CDS	1236	lolE			Lipoprotein-releasing system transmembrane protein LolE
+FNGCNKCM_00844	gene	1071	leuB_1			
+FNGCNKCM_00844	CDS	1071	leuB_1	1.1.1.85		3-isopropylmalate dehydrogenase
+FNGCNKCM_00845	gene	645				
+FNGCNKCM_00845	CDS	645				hypothetical protein
+FNGCNKCM_00846	gene	315				
+FNGCNKCM_00846	CDS	315				hypothetical protein
+FNGCNKCM_00847	gene	669	basR			
+FNGCNKCM_00847	CDS	669	basR			Transcriptional regulatory protein BasR
+FNGCNKCM_00848	gene	756				
+FNGCNKCM_00848	CDS	756				hypothetical protein
+FNGCNKCM_00849	gene	1869	kefC			
+FNGCNKCM_00849	CDS	1869	kefC			Glutathione-regulated potassium-efflux system protein KefC
+FNGCNKCM_00850	gene	528	ymdB			
+FNGCNKCM_00850	CDS	528	ymdB	3.5.1.-		O-acetyl-ADP-ribose deacetylase
+FNGCNKCM_00851	gene	2994				
+FNGCNKCM_00851	CDS	2994				hypothetical protein
+FNGCNKCM_00852	gene	1479	ftsW			
+FNGCNKCM_00852	CDS	1479	ftsW			Lipid II flippase FtsW
+FNGCNKCM_00853	gene	957	uvrD1			
+FNGCNKCM_00853	CDS	957	uvrD1	3.6.4.12		ATP-dependent DNA helicase UvrD1
+FNGCNKCM_00854	gene	3390	rapA			
+FNGCNKCM_00854	CDS	3390	rapA			RNA polymerase-associated protein RapA
+FNGCNKCM_00855	gene	708				
+FNGCNKCM_00855	CDS	708				hypothetical protein
+FNGCNKCM_00856	gene	1896				
+FNGCNKCM_00856	CDS	1896				hypothetical protein
+FNGCNKCM_00857	gene	258				
+FNGCNKCM_00857	CDS	258				hypothetical protein
+FNGCNKCM_00858	gene	843	soj			
+FNGCNKCM_00858	CDS	843	soj	3.6.-.-		Sporulation initiation inhibitor protein Soj
+FNGCNKCM_00859	gene	1434	mpl			
+FNGCNKCM_00859	CDS	1434	mpl	6.3.2.-		UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+FNGCNKCM_00860	gene	1335	gdhA			
+FNGCNKCM_00860	CDS	1335	gdhA	1.4.1.4		NADP-specific glutamate dehydrogenase
+FNGCNKCM_00861	gene	984				
+FNGCNKCM_00861	CDS	984				hypothetical protein
+FNGCNKCM_00862	gene	1110	mdeA_2			
+FNGCNKCM_00862	CDS	1110	mdeA_2	4.4.1.11		Methionine gamma-lyase
+FNGCNKCM_00863	gene	510	resA			
+FNGCNKCM_00863	CDS	510	resA			Thiol-disulfide oxidoreductase ResA
+FNGCNKCM_00864	gene	795	caiD_3			
+FNGCNKCM_00864	CDS	795	caiD_3	4.2.1.-		Carnitinyl-CoA dehydratase
+FNGCNKCM_00865	gene	189	tsf_2			
+FNGCNKCM_00865	CDS	189	tsf_2			Elongation factor Ts
+FNGCNKCM_00866	gene	267				
+FNGCNKCM_00866	CDS	267				hypothetical protein
+FNGCNKCM_00867	gene	870				
+FNGCNKCM_00867	CDS	870				hypothetical protein
+FNGCNKCM_00868	gene	1098	pglJ			
+FNGCNKCM_00868	CDS	1098	pglJ	2.4.1.291		N-acetylgalactosamine-N,N'-diacetylbacillosaminyl-diphospho-undecaprenol 4-alpha-N-acetylgalactosaminyltransferase
+FNGCNKCM_00869	gene	378				
+FNGCNKCM_00869	CDS	378				hypothetical protein
+FNGCNKCM_00870	gene	963				
+FNGCNKCM_00870	CDS	963				hypothetical protein
+FNGCNKCM_00871	gene	711				
+FNGCNKCM_00871	CDS	711				hypothetical protein
+FNGCNKCM_00872	gene	246				
+FNGCNKCM_00872	CDS	246				hypothetical protein
+FNGCNKCM_00873	gene	591				
+FNGCNKCM_00873	CDS	591				hypothetical protein
+FNGCNKCM_00874	gene	1425	yajR			
+FNGCNKCM_00874	CDS	1425	yajR			Inner membrane transport protein YajR
+FNGCNKCM_00875	gene	648				
+FNGCNKCM_00875	CDS	648				Single-stranded DNA-binding protein
+FNGCNKCM_00876	gene	1119				
+FNGCNKCM_00876	CDS	1119				hypothetical protein
+FNGCNKCM_00877	gene	267				
+FNGCNKCM_00877	CDS	267				hypothetical protein
+FNGCNKCM_00878	gene	771	yciK_2			
+FNGCNKCM_00878	CDS	771	yciK_2	1.-.-.-		putative oxidoreductase YciK
+FNGCNKCM_00879	gene	1050	rnz			
+FNGCNKCM_00879	CDS	1050	rnz	3.1.26.11		Ribonuclease Z
+FNGCNKCM_00880	gene	558				
+FNGCNKCM_00880	CDS	558				hypothetical protein
+FNGCNKCM_00881	gene	414	arsC_3			
+FNGCNKCM_00881	CDS	414	arsC_3	1.20.4.1		Arsenate reductase
+FNGCNKCM_00882	gene	762				
+FNGCNKCM_00882	CDS	762				hypothetical protein
+FNGCNKCM_00883	gene	312	arsC_4			
+FNGCNKCM_00883	CDS	312	arsC_4	3.1.3.48		Protein ArsC
+FNGCNKCM_00884	gene	432	arsC_5			
+FNGCNKCM_00884	CDS	432	arsC_5	3.1.3.48		Protein ArsC
+FNGCNKCM_00885	gene	276				
+FNGCNKCM_00885	CDS	276				hypothetical protein
+FNGCNKCM_00886	gene	693				
+FNGCNKCM_00886	CDS	693		5.1.1.13		Aspartate racemase
+FNGCNKCM_00887	gene	1674	leuA_1			
+FNGCNKCM_00887	CDS	1674	leuA_1	2.3.3.13		2-isopropylmalate synthase
+FNGCNKCM_00888	gene	420				
+FNGCNKCM_00888	CDS	420				hypothetical protein
+FNGCNKCM_00889	gene	213	cspA			
+FNGCNKCM_00889	CDS	213	cspA			Major cold shock protein CspA
+FNGCNKCM_00890	gene	1176	rhlB_1			
+FNGCNKCM_00890	CDS	1176	rhlB_1	3.6.4.13		ATP-dependent RNA helicase RhlB
+FNGCNKCM_00891	gene	525	kdsC			
+FNGCNKCM_00891	CDS	525	kdsC	3.1.3.45		3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+FNGCNKCM_00892	gene	465	kdsD			
+FNGCNKCM_00892	CDS	465	kdsD	5.3.1.13		Arabinose 5-phosphate isomerase KdsD
+FNGCNKCM_00893	gene	765	prc			
+FNGCNKCM_00893	CDS	765	prc	3.4.21.102		Tail-specific protease precursor
+FNGCNKCM_00894	gene	210				
+FNGCNKCM_00894	CDS	210				hypothetical protein
+FNGCNKCM_00895	gene	489	slyD			
+FNGCNKCM_00895	CDS	489	slyD	5.2.1.8		FKBP-type peptidyl-prolyl cis-trans isomerase SlyD
+FNGCNKCM_00896	gene	1083				
+FNGCNKCM_00896	CDS	1083				hypothetical protein
+FNGCNKCM_00897	gene	1581	prfC			
+FNGCNKCM_00897	CDS	1581	prfC			Peptide chain release factor 3
+FNGCNKCM_00898	gene	405				
+FNGCNKCM_00898	CDS	405				hypothetical protein
+FNGCNKCM_00899	gene	426	atpD			
+FNGCNKCM_00899	CDS	426	atpD	3.6.3.14		ATP synthase subunit beta
+FNGCNKCM_00900	gene	423	atpC			
+FNGCNKCM_00900	CDS	423	atpC			ATP synthase epsilon chain
+FNGCNKCM_00901	gene	708	rstA			
+FNGCNKCM_00901	CDS	708	rstA			Transcriptional regulatory protein RstA
+FNGCNKCM_00902	gene	186	rpmF			
+FNGCNKCM_00902	CDS	186	rpmF			50S ribosomal protein L32
+FNGCNKCM_00903	gene	147				
+FNGCNKCM_00903	CDS	147				hypothetical protein
+FNGCNKCM_00904	gene	882				
+FNGCNKCM_00904	CDS	882				hypothetical protein
+FNGCNKCM_00905	gene	1092	proB			
+FNGCNKCM_00905	CDS	1092	proB	2.7.2.11		Glutamate 5-kinase
+FNGCNKCM_00906	gene	1110	hemE			
+FNGCNKCM_00906	CDS	1110	hemE	4.1.1.37		Uroporphyrinogen decarboxylase
+FNGCNKCM_00907	gene	207	argC_1			
+FNGCNKCM_00907	CDS	207	argC_1	1.2.1.38		N-acetyl-gamma-glutamyl-phosphate reductase
+FNGCNKCM_00908	gene	888	argC_2			
+FNGCNKCM_00908	CDS	888	argC_2	1.2.1.38		N-acetyl-gamma-glutamyl-phosphate reductase
+FNGCNKCM_00909	gene	753	sucA			
+FNGCNKCM_00909	CDS	753	sucA	1.2.4.2		2-oxoglutarate dehydrogenase E1 component
+FNGCNKCM_00910	gene	1236	sucB			
+FNGCNKCM_00910	CDS	1236	sucB	2.3.1.61		Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex
+FNGCNKCM_00911	gene	546	hisZ			
+FNGCNKCM_00911	CDS	546	hisZ			ATP phosphoribosyltransferase regulatory subunit
+FNGCNKCM_00912	gene	1299	purA			
+FNGCNKCM_00912	CDS	1299	purA	6.3.4.4		Adenylosuccinate synthetase
+FNGCNKCM_00913	gene	366				
+FNGCNKCM_00913	CDS	366				hypothetical protein
+FNGCNKCM_00914	gene	339				
+FNGCNKCM_00914	CDS	339				hypothetical protein
+FNGCNKCM_00915	gene	492				
+FNGCNKCM_00915	CDS	492				hypothetical protein
+FNGCNKCM_00916	gene	432	ndk			
+FNGCNKCM_00916	CDS	432	ndk	2.7.4.6		Nucleoside diphosphate kinase
+FNGCNKCM_00917	gene	816				
+FNGCNKCM_00917	CDS	816				hypothetical protein
+FNGCNKCM_00918	gene	77				
+FNGCNKCM_00918	tRNA	77				tRNA-Met(cat)
+FNGCNKCM_00919	gene	1008	tolB			
+FNGCNKCM_00919	CDS	1008	tolB			Protein TolB
+FNGCNKCM_00920	gene	513				
+FNGCNKCM_00920	CDS	513				hypothetical protein
+FNGCNKCM_00921	gene	930	fhuB			
+FNGCNKCM_00921	CDS	930	fhuB			Iron(3+)-hydroxamate import system permease protein FhuB
+FNGCNKCM_00922	gene	291	truD_1			
+FNGCNKCM_00922	CDS	291	truD_1	5.4.99.27		tRNA pseudouridine synthase D
+FNGCNKCM_00923	gene	678	truD_2			
+FNGCNKCM_00923	CDS	678	truD_2	5.4.99.27		tRNA pseudouridine synthase D
+FNGCNKCM_00924	gene	492				
+FNGCNKCM_00924	CDS	492				hypothetical protein
+FNGCNKCM_00925	gene	735				
+FNGCNKCM_00925	CDS	735				hypothetical protein
+FNGCNKCM_00926	gene	426				
+FNGCNKCM_00926	CDS	426				hypothetical protein
+FNGCNKCM_00927	gene	564				
+FNGCNKCM_00927	CDS	564				hypothetical protein
+FNGCNKCM_00928	gene	345				
+FNGCNKCM_00928	CDS	345				hypothetical protein
+FNGCNKCM_00929	gene	1416	argH1			
+FNGCNKCM_00929	CDS	1416	argH1	4.3.2.1		Argininosuccinate lyase 1
+FNGCNKCM_00930	gene	1179				
+FNGCNKCM_00930	CDS	1179				hypothetical protein
+FNGCNKCM_00931	gene	738	yehT			
+FNGCNKCM_00931	CDS	738	yehT			Transcriptional regulatory protein YehT
+FNGCNKCM_00932	gene	1476	leuA_2			
+FNGCNKCM_00932	CDS	1476	leuA_2	2.3.3.13		2-isopropylmalate synthase
+FNGCNKCM_00933	gene	1053	pdxA1			
+FNGCNKCM_00933	CDS	1053	pdxA1	1.1.1.262		4-hydroxythreonine-4-phosphate dehydrogenase 1
+FNGCNKCM_00934	gene	402	nlpD			
+FNGCNKCM_00934	CDS	402	nlpD			Murein hydrolase activator NlpD precursor
+FNGCNKCM_00935	gene	459				
+FNGCNKCM_00935	CDS	459				hypothetical protein
+FNGCNKCM_00936	gene	708				
+FNGCNKCM_00936	CDS	708				hypothetical protein
+FNGCNKCM_00937	gene	606	metI			
+FNGCNKCM_00937	CDS	606	metI			D-methionine transport system permease protein MetI
+FNGCNKCM_00938	gene	771				
+FNGCNKCM_00938	CDS	771				hypothetical protein
+FNGCNKCM_00939	gene	927	cbl_2			
+FNGCNKCM_00939	CDS	927	cbl_2			HTH-type transcriptional regulator cbl
+FNGCNKCM_00940	gene	216				
+FNGCNKCM_00940	CDS	216				hypothetical protein
+FNGCNKCM_00941	gene	1209	ssuD			
+FNGCNKCM_00941	CDS	1209	ssuD	1.14.14.5		Alkanesulfonate monooxygenase
+FNGCNKCM_00942	gene	261				
+FNGCNKCM_00942	CDS	261				hypothetical protein
+FNGCNKCM_00943	gene	423				
+FNGCNKCM_00943	CDS	423				hypothetical protein
+FNGCNKCM_00944	gene	774	lldR			
+FNGCNKCM_00944	CDS	774	lldR			Putative L-lactate dehydrogenase operon regulatory protein
+FNGCNKCM_00945	gene	297	lldP_1			
+FNGCNKCM_00945	CDS	297	lldP_1			L-lactate permease
+FNGCNKCM_00946	gene	1068				
+FNGCNKCM_00946	CDS	1068				hypothetical protein
+FNGCNKCM_00947	gene	1992				
+FNGCNKCM_00947	CDS	1992				hypothetical protein
+FNGCNKCM_00948	gene	519				
+FNGCNKCM_00948	CDS	519				hypothetical protein
+FNGCNKCM_00949	gene	615				
+FNGCNKCM_00949	CDS	615				hypothetical protein
+FNGCNKCM_00950	gene	798	dapH			
+FNGCNKCM_00950	CDS	798	dapH	2.3.1.89		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+FNGCNKCM_00951	gene	996				
+FNGCNKCM_00951	CDS	996				hypothetical protein
+FNGCNKCM_00952	gene	801	xerD			
+FNGCNKCM_00952	CDS	801	xerD			Tyrosine recombinase XerD
+FNGCNKCM_00953	gene	897	rlmA			
+FNGCNKCM_00953	CDS	897	rlmA	2.1.1.187		23S rRNA (guanine(745)-N(1))-methyltransferase
+FNGCNKCM_00954	gene	630	mraY			
+FNGCNKCM_00954	CDS	630	mraY	2.7.8.13		Phospho-N-acetylmuramoyl-pentapeptide-transferase
+FNGCNKCM_00955	gene	2133	fhuA			
+FNGCNKCM_00955	CDS	2133	fhuA			Ferrichrome-iron receptor precursor
+FNGCNKCM_00956	gene	1218	yojI			
+FNGCNKCM_00956	CDS	1218	yojI			ABC transporter ATP-binding protein YojI
+FNGCNKCM_00957	gene	408				
+FNGCNKCM_00957	CDS	408				hypothetical protein
+FNGCNKCM_00958	gene	1116	ispG			
+FNGCNKCM_00958	CDS	1116	ispG	1.17.7.1		4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+FNGCNKCM_00959	gene	423				
+FNGCNKCM_00959	CDS	423				hypothetical protein
+FNGCNKCM_00960	gene	159				
+FNGCNKCM_00960	CDS	159				hypothetical protein
+FNGCNKCM_00961	gene	2415	pheT			
+FNGCNKCM_00961	CDS	2415	pheT	6.1.1.20		Phenylalanine--tRNA ligase beta subunit
+FNGCNKCM_00962	gene	537	pheS			
+FNGCNKCM_00962	CDS	537	pheS	6.1.1.20		Phenylalanine--tRNA ligase alpha subunit
+FNGCNKCM_00963	gene	2082	cpdB			
+FNGCNKCM_00963	CDS	2082	cpdB	3.1.3.6		2',3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase precursor
+FNGCNKCM_00964	gene	969	oxyR			
+FNGCNKCM_00964	CDS	969	oxyR			Hydrogen peroxide-inducible genes activator
+FNGCNKCM_00965	gene	1536				
+FNGCNKCM_00965	CDS	1536				hypothetical protein
+FNGCNKCM_00966	gene	531	gspE			
+FNGCNKCM_00966	CDS	531	gspE			Putative type II secretion system protein E
+FNGCNKCM_00967	gene	1224	epsF_2			
+FNGCNKCM_00967	CDS	1224	epsF_2			Type II secretion system protein F
+FNGCNKCM_00968	gene	876	outO			
+FNGCNKCM_00968	CDS	876	outO			Type 4 prepilin-like proteins leader peptide-processing enzyme
+FNGCNKCM_00969	gene	609	coaE			
+FNGCNKCM_00969	CDS	609	coaE	2.7.1.24		Dephospho-CoA kinase
+FNGCNKCM_00970	gene	1407				
+FNGCNKCM_00970	CDS	1407				hypothetical protein
+FNGCNKCM_00971	gene	1104				
+FNGCNKCM_00971	CDS	1104				Bifunctional NMN adenylyltransferase/Nudix hydrolase
+FNGCNKCM_00972	gene	762				
+FNGCNKCM_00972	CDS	762				hypothetical protein
+FNGCNKCM_00973	gene	384	ligA			
+FNGCNKCM_00973	CDS	384	ligA	6.5.1.2		DNA ligase
+FNGCNKCM_00974	gene	807	artJ_1			
+FNGCNKCM_00974	CDS	807	artJ_1			ABC transporter arginine-binding protein 1 precursor
+FNGCNKCM_00975	gene	807	artJ_2			
+FNGCNKCM_00975	CDS	807	artJ_2			ABC transporter arginine-binding protein 1 precursor
+FNGCNKCM_00976	gene	582				
+FNGCNKCM_00976	CDS	582				hypothetical protein
+FNGCNKCM_00977	gene	627	pyrE			
+FNGCNKCM_00977	CDS	627	pyrE	2.4.2.10		Orotate phosphoribosyltransferase
+FNGCNKCM_00978	gene	204	rlmH			
+FNGCNKCM_00978	CDS	204	rlmH	2.1.1.177		Ribosomal RNA large subunit methyltransferase H
+FNGCNKCM_00979	gene	825				
+FNGCNKCM_00979	CDS	825				hypothetical protein
+FNGCNKCM_00980	gene	1176	bcr			
+FNGCNKCM_00980	CDS	1176	bcr			Bicyclomycin resistance protein
+FNGCNKCM_00981	gene	255				
+FNGCNKCM_00981	CDS	255				hypothetical protein
+FNGCNKCM_00982	gene	294				
+FNGCNKCM_00982	CDS	294				hypothetical protein
+FNGCNKCM_00983	gene	405				
+FNGCNKCM_00983	CDS	405				hypothetical protein
+FNGCNKCM_00984	gene	741				
+FNGCNKCM_00984	CDS	741				hypothetical protein
+FNGCNKCM_00985	gene	1107				
+FNGCNKCM_00985	CDS	1107				hypothetical protein
+FNGCNKCM_00986	gene	648				
+FNGCNKCM_00986	CDS	648				hypothetical protein
+FNGCNKCM_00987	gene	759				
+FNGCNKCM_00987	CDS	759				hypothetical protein
+FNGCNKCM_00988	gene	1809				
+FNGCNKCM_00988	CDS	1809				hypothetical protein
+FNGCNKCM_00989	gene	600	nudL			
+FNGCNKCM_00989	CDS	600	nudL			putative Nudix hydrolase NudL
+FNGCNKCM_00990	gene	561				
+FNGCNKCM_00990	CDS	561				hypothetical protein
+FNGCNKCM_00991	gene	630	yhdE			
+FNGCNKCM_00991	CDS	630	yhdE			Maf-like protein YhdE
+FNGCNKCM_00992	gene	486	mreD			
+FNGCNKCM_00992	CDS	486	mreD			Rod shape-determining protein MreD
+FNGCNKCM_00993	gene	828	mreC			
+FNGCNKCM_00993	CDS	828	mreC			Cell shape-determining protein MreC
+FNGCNKCM_00994	gene	612	mreB			
+FNGCNKCM_00994	CDS	612	mreB			Rod shape-determining protein MreB
+FNGCNKCM_00995	gene	204				
+FNGCNKCM_00995	CDS	204				hypothetical protein
+FNGCNKCM_00996	gene	411				
+FNGCNKCM_00996	CDS	411		3.1.-.-		Ribonuclease VapC11
+FNGCNKCM_00997	gene	1023	yejE			
+FNGCNKCM_00997	CDS	1023	yejE			Inner membrane ABC transporter permease protein YejE
+FNGCNKCM_00998	gene	843	yejB			
+FNGCNKCM_00998	CDS	843	yejB			Inner membrane ABC transporter permease protein YejB
+FNGCNKCM_00999	gene	453				
+FNGCNKCM_00999	CDS	453				hypothetical protein
+FNGCNKCM_01000	gene	711	gpsA			
+FNGCNKCM_01000	CDS	711	gpsA	1.1.1.94		Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+FNGCNKCM_01001	gene	603	ruvC			
+FNGCNKCM_01001	CDS	603	ruvC	3.1.22.4		Crossover junction endodeoxyribonuclease RuvC
+FNGCNKCM_01002	gene	636				
+FNGCNKCM_01002	CDS	636				hypothetical protein
+FNGCNKCM_01003	gene	708	scoA			
+FNGCNKCM_01003	CDS	708	scoA	2.8.3.5		putative succinyl-CoA:3-ketoacid coenzyme A transferase subunit A
+FNGCNKCM_01004	gene	630	scoB			
+FNGCNKCM_01004	CDS	630	scoB	2.8.3.5		putative succinyl-CoA:3-ketoacid coenzyme A transferase subunit B
+FNGCNKCM_01005	gene	76				
+FNGCNKCM_01005	tRNA	76				tRNA-Asn(gtt)
+FNGCNKCM_01006	gene	76				
+FNGCNKCM_01006	tRNA	76				tRNA-Asn(gtt)
+FNGCNKCM_01007	gene	513				
+FNGCNKCM_01007	CDS	513		3.1.2.-		putative acyl-CoA thioester hydrolase
+FNGCNKCM_01008	gene	816	gabD			
+FNGCNKCM_01008	CDS	816	gabD	1.2.1.79		Succinate-semialdehyde dehydrogenase [NADP(+)] GabD
+FNGCNKCM_01009	gene	945				
+FNGCNKCM_01009	CDS	945				hypothetical protein
+FNGCNKCM_01010	gene	447	glmU_1			
+FNGCNKCM_01010	CDS	447	glmU_1			Bifunctional protein GlmU
+FNGCNKCM_01011	gene	576	glmU_2			
+FNGCNKCM_01011	CDS	576	glmU_2			Bifunctional protein GlmU
+FNGCNKCM_01012	gene	2964				
+FNGCNKCM_01012	CDS	2964				hypothetical protein
+FNGCNKCM_01013	gene	963				
+FNGCNKCM_01013	CDS	963				hypothetical protein
+FNGCNKCM_01014	gene	408	merR			
+FNGCNKCM_01014	CDS	408	merR			Mercuric resistance operon regulatory protein
+FNGCNKCM_01015	gene	351				
+FNGCNKCM_01015	CDS	351				hypothetical protein
+FNGCNKCM_01016	gene	276	merP_1			
+FNGCNKCM_01016	CDS	276	merP_1			Mercuric transport protein periplasmic component precursor
+FNGCNKCM_01017	gene	1623	merA			
+FNGCNKCM_01017	CDS	1623	merA	1.16.1.1		Mercuric reductase
+FNGCNKCM_01018	gene	636	merB			
+FNGCNKCM_01018	CDS	636	merB	4.99.1.2		Alkylmercury lyase
+FNGCNKCM_01019	gene	1023				
+FNGCNKCM_01019	CDS	1023				hypothetical protein
+FNGCNKCM_01020	gene	453	hmrR_1			
+FNGCNKCM_01020	CDS	453	hmrR_1			HTH-type transcriptional regulator HmrR
+FNGCNKCM_01021	gene	2013	ziaA			
+FNGCNKCM_01021	CDS	2013	ziaA	3.6.3.5		Zinc-transporting ATPase
+FNGCNKCM_01022	gene	705				
+FNGCNKCM_01022	CDS	705				hypothetical protein
+FNGCNKCM_01023	gene	543	lspA			
+FNGCNKCM_01023	CDS	543	lspA	3.4.23.36		Lipoprotein signal peptidase
+FNGCNKCM_01024	gene	1962	dsbD_2			
+FNGCNKCM_01024	CDS	1962	dsbD_2	1.8.1.8		Thiol:disulfide interchange protein DsbD precursor
+FNGCNKCM_01025	gene	2214	copA_2			
+FNGCNKCM_01025	CDS	2214	copA_2	3.6.3.54		Copper-exporting P-type ATPase A
+FNGCNKCM_01026	gene	213	merP_2			
+FNGCNKCM_01026	CDS	213	merP_2			Mercuric transport protein periplasmic component precursor
+FNGCNKCM_01027	gene	750				
+FNGCNKCM_01027	CDS	750				hypothetical protein
+FNGCNKCM_01028	gene	393	hmrR_2			
+FNGCNKCM_01028	CDS	393	hmrR_2			HTH-type transcriptional regulator HmrR
+FNGCNKCM_01029	gene	873	dhaA			
+FNGCNKCM_01029	CDS	873	dhaA	3.8.1.5		Haloalkane dehalogenase
+FNGCNKCM_01030	gene	411	yqaA_1			
+FNGCNKCM_01030	CDS	411	yqaA_1			Inner membrane protein YqaA
+FNGCNKCM_01031	gene	657				
+FNGCNKCM_01031	CDS	657				hypothetical protein
+FNGCNKCM_01032	gene	651				
+FNGCNKCM_01032	CDS	651		3.6.1.19		Non-canonical purine NTP pyrophosphatase
+FNGCNKCM_01033	gene	627	sodB			
+FNGCNKCM_01033	CDS	627	sodB	1.15.1.1		Superoxide dismutase [Fe]
+FNGCNKCM_01034	gene	180	panD_1			
+FNGCNKCM_01034	CDS	180	panD_1	4.1.1.11		Aspartate 1-decarboxylase precursor
+FNGCNKCM_01035	gene	153	pmpR			
+FNGCNKCM_01035	CDS	153	pmpR			Transcriptional regulatory protein PmpR
+FNGCNKCM_01036	gene	774				
+FNGCNKCM_01036	CDS	774				hypothetical protein
+FNGCNKCM_01037	gene	361	ssrA			
+FNGCNKCM_01037	tmRNA	361	ssrA			transfer-messenger RNA, SsrA
+FNGCNKCM_01038	gene	339				
+FNGCNKCM_01038	CDS	339				RlpA-like protein precursor
+FNGCNKCM_01039	gene	333	rhlB_2			
+FNGCNKCM_01039	CDS	333	rhlB_2	3.6.4.13		ATP-dependent RNA helicase RhlB
+FNGCNKCM_01040	gene	897	argB			
+FNGCNKCM_01040	CDS	897	argB	2.7.2.8		Acetylglutamate kinase
+FNGCNKCM_01041	gene	930	algC			
+FNGCNKCM_01041	CDS	930	algC	5.4.2.2		Phosphomannomutase/phosphoglucomutase
+FNGCNKCM_01042	gene	795				
+FNGCNKCM_01042	CDS	795				hypothetical protein
+FNGCNKCM_01043	gene	801	gloB			
+FNGCNKCM_01043	CDS	801	gloB	3.1.2.6		Hydroxyacylglutathione hydrolase
+FNGCNKCM_01044	gene	1257	argR			
+FNGCNKCM_01044	CDS	1257	argR	5.1.1.5		Lysine/arginine racemase precursor
+FNGCNKCM_01045	gene	444				
+FNGCNKCM_01045	CDS	444				Putative regulator of ribonuclease activity
+FNGCNKCM_01046	gene	924	mltF_3			
+FNGCNKCM_01046	CDS	924	mltF_3			Membrane-bound lytic murein transglycosylase F
+FNGCNKCM_01047	gene	720	hisQ			
+FNGCNKCM_01047	CDS	720	hisQ			Histidine transport system permease protein HisQ
+FNGCNKCM_01048	gene	726	occM			
+FNGCNKCM_01048	CDS	726	occM			Octopine transport system permease protein OccM
+FNGCNKCM_01049	gene	1026	moaA_2			
+FNGCNKCM_01049	CDS	1026	moaA_2	4.1.99.18		Cyclic pyranopterin monophosphate synthase
+FNGCNKCM_01050	gene	531	moaB			
+FNGCNKCM_01050	CDS	531	moaB			Molybdenum cofactor biosynthesis protein B
+FNGCNKCM_01051	gene	1485	ppk			
+FNGCNKCM_01051	CDS	1485	ppk	2.7.4.1		Polyphosphate kinase
+FNGCNKCM_01052	gene	279				
+FNGCNKCM_01052	CDS	279				hypothetical protein
+FNGCNKCM_01053	gene	76				
+FNGCNKCM_01053	tRNA	76				tRNA-Lys(ttt)
+FNGCNKCM_01054	gene	76				
+FNGCNKCM_01054	tRNA	76				tRNA-Lys(ttt)
+FNGCNKCM_01055	gene	1620	macB			
+FNGCNKCM_01055	CDS	1620	macB	3.6.3.-		Macrolide export ATP-binding/permease protein MacB
+FNGCNKCM_01056	gene	714				
+FNGCNKCM_01056	CDS	714				hypothetical protein
+FNGCNKCM_01057	gene	270	rpsT			
+FNGCNKCM_01057	CDS	270	rpsT			30S ribosomal protein S20
+FNGCNKCM_01058	gene	657	adk			
+FNGCNKCM_01058	CDS	657	adk	2.7.4.3		Adenylate kinase
+FNGCNKCM_01059	gene	273				
+FNGCNKCM_01059	CDS	273				hypothetical protein
+FNGCNKCM_01060	gene	438				
+FNGCNKCM_01060	CDS	438				hypothetical protein
+FNGCNKCM_01061	gene	1704	lldP_2			
+FNGCNKCM_01061	CDS	1704	lldP_2			L-lactate permease
+FNGCNKCM_01062	gene	1173	adhB			
+FNGCNKCM_01062	CDS	1173	adhB	1.1.1.1		Alcohol dehydrogenase 2
+FNGCNKCM_01063	gene	501	argA			
+FNGCNKCM_01063	CDS	501	argA	2.3.1.1		Amino-acid acetyltransferase
+FNGCNKCM_01064	gene	795				
+FNGCNKCM_01064	CDS	795				hypothetical protein
+FNGCNKCM_01065	gene	846				
+FNGCNKCM_01065	CDS	846				hypothetical protein
+FNGCNKCM_01066	gene	339				
+FNGCNKCM_01066	CDS	339				hypothetical protein
+FNGCNKCM_01067	gene	288	prs			
+FNGCNKCM_01067	CDS	288	prs	2.7.6.1		Ribose-phosphate pyrophosphokinase
+FNGCNKCM_01068	gene	726	rplY			
+FNGCNKCM_01068	CDS	726	rplY			50S ribosomal protein L25
+FNGCNKCM_01069	gene	588	pth			
+FNGCNKCM_01069	CDS	588	pth	3.1.1.29		Peptidyl-tRNA hydrolase
+FNGCNKCM_01070	gene	381	panD_2			
+FNGCNKCM_01070	CDS	381	panD_2	4.1.1.11		Aspartate 1-decarboxylase precursor
+FNGCNKCM_01071	gene	309				
+FNGCNKCM_01071	CDS	309				hypothetical protein
+FNGCNKCM_01072	gene	552	orn			
+FNGCNKCM_01072	CDS	552	orn	3.1.-.-		Oligoribonuclease
+FNGCNKCM_01073	gene	1071	rsgA			
+FNGCNKCM_01073	CDS	1071	rsgA	3.6.1.-		Putative ribosome biogenesis GTPase RsgA
+FNGCNKCM_01074	gene	429	glpE			
+FNGCNKCM_01074	CDS	429	glpE	2.8.1.1		Thiosulfate sulfurtransferase GlpE
+FNGCNKCM_01075	gene	261	grxC			
+FNGCNKCM_01075	CDS	261	grxC			Glutaredoxin-3
+FNGCNKCM_01076	gene	594				
+FNGCNKCM_01076	CDS	594				hypothetical protein
+FNGCNKCM_01077	gene	366				
+FNGCNKCM_01077	CDS	366				hypothetical protein
+FNGCNKCM_01078	gene	1584	guaA			
+FNGCNKCM_01078	CDS	1584	guaA	6.3.5.2		GMP synthase [glutamine-hydrolyzing]
+FNGCNKCM_01079	gene	531	mrsA			
+FNGCNKCM_01079	CDS	531	mrsA	1.8.4.11		Peptide methionine sulfoxide reductase MsrA
+FNGCNKCM_01080	gene	738				
+FNGCNKCM_01080	CDS	738				hypothetical protein
+FNGCNKCM_01081	gene	492	moaE1			
+FNGCNKCM_01081	CDS	492	moaE1	2.8.1.12		Molybdopterin synthase catalytic subunit 1
+FNGCNKCM_01082	gene	912	ubiA			
+FNGCNKCM_01082	CDS	912	ubiA	2.5.1.-		4-hydroxybenzoate octaprenyltransferase
+FNGCNKCM_01083	gene	324	purN			
+FNGCNKCM_01083	CDS	324	purN	2.1.2.2		Phosphoribosylglycinamide formyltransferase
+FNGCNKCM_01084	gene	564				
+FNGCNKCM_01084	CDS	564				hypothetical protein
+FNGCNKCM_01085	gene	489				
+FNGCNKCM_01085	CDS	489				hypothetical protein
+FNGCNKCM_01086	gene	1401	ahcY			
+FNGCNKCM_01086	CDS	1401	ahcY	3.3.1.1		Adenosylhomocysteinase
+FNGCNKCM_01087	gene	810				
+FNGCNKCM_01087	CDS	810				hypothetical protein
+FNGCNKCM_01088	gene	1296				
+FNGCNKCM_01088	CDS	1296				hypothetical protein
+FNGCNKCM_01089	gene	939				
+FNGCNKCM_01089	CDS	939				hypothetical protein
+FNGCNKCM_01090	gene	77				
+FNGCNKCM_01090	tRNA	77				tRNA-Met(cat)
+FNGCNKCM_01091	gene	510	rimP			
+FNGCNKCM_01091	CDS	510	rimP			Ribosome maturation factor RimP
+FNGCNKCM_01092	gene	900				
+FNGCNKCM_01092	CDS	900				hypothetical protein
+FNGCNKCM_01093	gene	753				
+FNGCNKCM_01093	CDS	753				hypothetical protein
+FNGCNKCM_01094	gene	609	yceC_2			
+FNGCNKCM_01094	CDS	609	yceC_2			Stress response protein SCP2
+FNGCNKCM_01095	gene	210				
+FNGCNKCM_01095	CDS	210				hypothetical protein
+FNGCNKCM_01096	gene	222				
+FNGCNKCM_01096	CDS	222				hypothetical protein
+FNGCNKCM_01097	gene	801	tcdA			
+FNGCNKCM_01097	CDS	801	tcdA	6.1.-.-		tRNA threonylcarbamoyladenosine dehydratase
+FNGCNKCM_01098	gene	486	yjjV			
+FNGCNKCM_01098	CDS	486	yjjV	3.1.21.-		putative deoxyribonuclease YjjV
+FNGCNKCM_01099	gene	516				
+FNGCNKCM_01099	CDS	516				hypothetical protein
+FNGCNKCM_01100	gene	561	recO			
+FNGCNKCM_01100	CDS	561	recO			DNA repair protein RecO
+FNGCNKCM_01101	gene	750	pdxJ			
+FNGCNKCM_01101	CDS	750	pdxJ	2.6.99.2		Pyridoxine 5'-phosphate synthase
+FNGCNKCM_01102	gene	564				
+FNGCNKCM_01102	CDS	564				hypothetical protein
+FNGCNKCM_01103	gene	1158				
+FNGCNKCM_01103	CDS	1158				Outer membrane protein Omp38 precursor
+FNGCNKCM_01104	gene	978	fbp			
+FNGCNKCM_01104	CDS	978	fbp	3.1.3.11		Fructose-1,6-bisphosphatase class 1
+FNGCNKCM_01105	gene	1368	bioA			
+FNGCNKCM_01105	CDS	1368	bioA	2.6.1.62		Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+FNGCNKCM_01106	gene	459				
+FNGCNKCM_01106	CDS	459				hypothetical protein
+FNGCNKCM_01107	gene	135				
+FNGCNKCM_01107	CDS	135				hypothetical protein
+FNGCNKCM_01108	gene	738	tesB			
+FNGCNKCM_01108	CDS	738	tesB	3.1.2.-		Acyl-CoA thioesterase 2
+FNGCNKCM_01109	gene	474				
+FNGCNKCM_01109	CDS	474				hypothetical protein
+FNGCNKCM_01110	gene	1116	ribBA			
+FNGCNKCM_01110	CDS	1116	ribBA			Riboflavin biosynthesis protein RibBA
+FNGCNKCM_01111	gene	156				
+FNGCNKCM_01111	CDS	156				hypothetical protein
+FNGCNKCM_01112	gene	867	cysG			
+FNGCNKCM_01112	CDS	867	cysG			Siroheme synthase
+FNGCNKCM_01113	gene	552				
+FNGCNKCM_01113	CDS	552				hypothetical protein
+FNGCNKCM_01114	gene	585	narK			
+FNGCNKCM_01114	CDS	585	narK			Nitrate/nitrite transporter NarK
+FNGCNKCM_01115	gene	1290				
+FNGCNKCM_01115	CDS	1290				hypothetical protein
+FNGCNKCM_01116	gene	540	hisB			
+FNGCNKCM_01116	CDS	540	hisB	4.2.1.19		Imidazoleglycerol-phosphate dehydratase
+FNGCNKCM_01117	gene	489				
+FNGCNKCM_01117	CDS	489				hypothetical protein
+FNGCNKCM_01118	gene	411				
+FNGCNKCM_01118	CDS	411				hypothetical protein
+FNGCNKCM_01119	gene	900				
+FNGCNKCM_01119	CDS	900				hypothetical protein
+FNGCNKCM_01120	gene	231				
+FNGCNKCM_01120	CDS	231				hypothetical protein
+FNGCNKCM_01121	gene	1560	ddc			
+FNGCNKCM_01121	CDS	1560	ddc	4.1.1.86		L-2,4-diaminobutyrate decarboxylase
+FNGCNKCM_01122	gene	333				
+FNGCNKCM_01122	CDS	333				hypothetical protein
+FNGCNKCM_01123	gene	1734	msrAB_2			
+FNGCNKCM_01123	CDS	1734	msrAB_2			Peptide methionine sulfoxide reductase MsrA/MsrB
+FNGCNKCM_01124	gene	729	purC			
+FNGCNKCM_01124	CDS	729	purC	6.3.2.6		Phosphoribosylaminoimidazole-succinocarboxamide synthase
+FNGCNKCM_01125	gene	300				
+FNGCNKCM_01125	CDS	300				hypothetical protein
+FNGCNKCM_01126	gene	894	dapA			
+FNGCNKCM_01126	CDS	894	dapA	4.3.3.7		4-hydroxy-tetrahydrodipicolinate synthase
+FNGCNKCM_01127	gene	360				
+FNGCNKCM_01127	CDS	360				hypothetical protein
+FNGCNKCM_01128	gene	1998	bamA_1			
+FNGCNKCM_01128	CDS	1998	bamA_1			Outer membrane protein assembly factor BamA precursor
+FNGCNKCM_01129	gene	513				
+FNGCNKCM_01129	CDS	513				hypothetical protein
+FNGCNKCM_01130	gene	399				
+FNGCNKCM_01130	CDS	399				hypothetical protein
+FNGCNKCM_01131	gene	348				
+FNGCNKCM_01131	CDS	348				hypothetical protein
+FNGCNKCM_01132	gene	597	nsrR			
+FNGCNKCM_01132	CDS	597	nsrR			HTH-type transcriptional repressor NsrR
+FNGCNKCM_01133	gene	1161				
+FNGCNKCM_01133	CDS	1161				hypothetical protein
+FNGCNKCM_01134	gene	579				
+FNGCNKCM_01134	CDS	579				hypothetical protein
+FNGCNKCM_01135	gene	261				
+FNGCNKCM_01135	CDS	261				hypothetical protein
+FNGCNKCM_01136	gene	471	smpB			
+FNGCNKCM_01136	CDS	471	smpB			SsrA-binding protein
+FNGCNKCM_01137	gene	1257	secF			
+FNGCNKCM_01137	CDS	1257	secF			Protein-export membrane protein SecF
+FNGCNKCM_01138	gene	2355				
+FNGCNKCM_01138	CDS	2355				hypothetical protein
+FNGCNKCM_01139	gene	123				
+FNGCNKCM_01139	CDS	123				hypothetical protein
+FNGCNKCM_01140	gene	510	nuoE			
+FNGCNKCM_01140	CDS	510	nuoE	1.6.99.5		NADH-quinone oxidoreductase subunit E
+FNGCNKCM_01141	gene	1371	nuoC			
+FNGCNKCM_01141	CDS	1371	nuoC	1.6.99.5		NADH-quinone oxidoreductase subunit C/D
+FNGCNKCM_01142	gene	723				
+FNGCNKCM_01142	CDS	723				hypothetical protein
+FNGCNKCM_01143	gene	864	rluB			
+FNGCNKCM_01143	CDS	864	rluB	5.4.99.22		Ribosomal large subunit pseudouridine synthase B
+FNGCNKCM_01144	gene	867	acsA_2			
+FNGCNKCM_01144	CDS	867	acsA_2	6.2.1.1		Acetyl-coenzyme A synthetase
+FNGCNKCM_01145	gene	609				
+FNGCNKCM_01145	CDS	609				hypothetical protein
+FNGCNKCM_01146	gene	447				
+FNGCNKCM_01146	CDS	447				hypothetical protein
+FNGCNKCM_01147	gene	519	rppH_2			
+FNGCNKCM_01147	CDS	519	rppH_2	3.6.1.-		RNA pyrophosphohydrolase
+FNGCNKCM_01148	gene	1170				
+FNGCNKCM_01148	CDS	1170				hypothetical protein
+FNGCNKCM_01149	gene	189	leuB_2			
+FNGCNKCM_01149	CDS	189	leuB_2	1.1.1.85		3-isopropylmalate dehydrogenase
+FNGCNKCM_01150	gene	609	recR			
+FNGCNKCM_01150	CDS	609	recR			Recombination protein RecR
+FNGCNKCM_01151	gene	255				
+FNGCNKCM_01151	CDS	255				hypothetical protein
+FNGCNKCM_01152	gene	249				
+FNGCNKCM_01152	CDS	249				hypothetical protein
+FNGCNKCM_01153	gene	945				
+FNGCNKCM_01153	CDS	945				hypothetical protein
+FNGCNKCM_01154	gene	180				
+FNGCNKCM_01154	CDS	180				hypothetical protein
+FNGCNKCM_01155	gene	507	rutF			
+FNGCNKCM_01155	CDS	507	rutF	1.5.1.42		FMN reductase (NADH) RutF
+FNGCNKCM_01156	gene	882	xecA1			
+FNGCNKCM_01156	CDS	882	xecA1	4.4.1.23		2-hydroxypropyl-CoM lyase
+FNGCNKCM_01157	gene	1443				
+FNGCNKCM_01157	CDS	1443				hypothetical protein
+FNGCNKCM_01158	gene	549				
+FNGCNKCM_01158	CDS	549				hypothetical protein
+FNGCNKCM_01159	gene	819	gltD			
+FNGCNKCM_01159	CDS	819	gltD	1.4.1.13		Glutamate synthase [NADPH] small chain
+FNGCNKCM_01160	gene	351				
+FNGCNKCM_01160	CDS	351				hypothetical protein
+FNGCNKCM_01161	gene	360	rplT			
+FNGCNKCM_01161	CDS	360	rplT			50S ribosomal protein L20
+FNGCNKCM_01162	gene	192	rpmI			
+FNGCNKCM_01162	CDS	192	rpmI			50S ribosomal protein L35
+FNGCNKCM_01163	gene	273				
+FNGCNKCM_01163	CDS	273				hypothetical protein
+FNGCNKCM_01164	gene	846				
+FNGCNKCM_01164	CDS	846				hypothetical protein
+FNGCNKCM_01165	gene	186	fabI_2			
+FNGCNKCM_01165	CDS	186	fabI_2	1.3.1.9		Enoyl-[acyl-carrier-protein] reductase [NADH] FabI
+FNGCNKCM_01166	gene	672				
+FNGCNKCM_01166	CDS	672				hypothetical protein
+FNGCNKCM_01167	gene	207				
+FNGCNKCM_01167	CDS	207				hypothetical protein
+FNGCNKCM_01168	gene	861	phzF			
+FNGCNKCM_01168	CDS	861	phzF	5.3.3.17		Trans-2,3-dihydro-3-hydroxyanthranilate isomerase
+FNGCNKCM_01169	gene	783	rhaR_2			
+FNGCNKCM_01169	CDS	783	rhaR_2			HTH-type transcriptional activator RhaR
+FNGCNKCM_01170	gene	399	leuA_3			
+FNGCNKCM_01170	CDS	399	leuA_3	2.3.3.13		2-isopropylmalate synthase
+FNGCNKCM_01171	gene	1257	glnL			
+FNGCNKCM_01171	CDS	1257	glnL	2.7.13.3		Nitrogen regulation protein NR(II)
+FNGCNKCM_01172	gene	1764	msbA			
+FNGCNKCM_01172	CDS	1764	msbA	3.6.3.-		Lipid A export ATP-binding/permease protein MsbA
+FNGCNKCM_01173	gene	324				
+FNGCNKCM_01173	CDS	324				hypothetical protein
+FNGCNKCM_01174	gene	651	yiaD			
+FNGCNKCM_01174	CDS	651	yiaD			putative lipoprotein YiaD precursor
+FNGCNKCM_01175	gene	969	yihG			
+FNGCNKCM_01175	CDS	969	yihG	2.3.-.-		putative acyltransferase YihG
+FNGCNKCM_01176	gene	1194	carA			
+FNGCNKCM_01176	CDS	1194	carA	6.3.5.5		Carbamoyl-phosphate synthase small chain
+FNGCNKCM_01177	gene	234				
+FNGCNKCM_01177	CDS	234				hypothetical protein
+FNGCNKCM_01178	gene	213	copZ			
+FNGCNKCM_01178	CDS	213	copZ			Copper chaperone CopZ
+FNGCNKCM_01179	gene	729				
+FNGCNKCM_01179	CDS	729				hypothetical protein
+FNGCNKCM_01180	gene	321	ycgL			
+FNGCNKCM_01180	CDS	321	ycgL			Protein YcgL
+FNGCNKCM_01181	gene	456				
+FNGCNKCM_01181	CDS	456				hypothetical protein
+FNGCNKCM_01182	gene	903				
+FNGCNKCM_01182	CDS	903				hypothetical protein
+FNGCNKCM_01183	gene	1188				
+FNGCNKCM_01183	CDS	1188				hypothetical protein
+FNGCNKCM_01184	gene	585				
+FNGCNKCM_01184	CDS	585				hypothetical protein
+FNGCNKCM_01185	gene	201				
+FNGCNKCM_01185	CDS	201				hypothetical protein
+FNGCNKCM_01186	gene	1059	gcvP			
+FNGCNKCM_01186	CDS	1059	gcvP	1.4.4.2		Glycine dehydrogenase (decarboxylating)
+FNGCNKCM_01187	gene	1512	aldB_1			
+FNGCNKCM_01187	CDS	1512	aldB_1	1.2.1.-		Aldehyde dehydrogenase B
+FNGCNKCM_01188	gene	1293				
+FNGCNKCM_01188	CDS	1293				hypothetical protein
+FNGCNKCM_01189	gene	255				
+FNGCNKCM_01189	CDS	255				hypothetical protein
+FNGCNKCM_01190	gene	1020	hemH			
+FNGCNKCM_01190	CDS	1020	hemH	4.99.1.1		Ferrochelatase
+FNGCNKCM_01191	gene	411				
+FNGCNKCM_01191	CDS	411				hypothetical protein
+FNGCNKCM_01192	gene	1254	metX			
+FNGCNKCM_01192	CDS	1254	metX	2.3.1.31		Homoserine O-acetyltransferase
+FNGCNKCM_01193	gene	609				
+FNGCNKCM_01193	CDS	609				hypothetical protein
+FNGCNKCM_01194	gene	582				
+FNGCNKCM_01194	CDS	582				hypothetical protein
+FNGCNKCM_01195	gene	1071	katE			
+FNGCNKCM_01195	CDS	1071	katE	1.11.1.6		Catalase C
+FNGCNKCM_01196	gene	91				
+FNGCNKCM_01196	tRNA	91				tRNA-Ser(gga)
+FNGCNKCM_01197	gene	882				
+FNGCNKCM_01197	CDS	882				hypothetical protein
+FNGCNKCM_01198	gene	318	hin_2			
+FNGCNKCM_01198	CDS	318	hin_2			DNA-invertase hin
+FNGCNKCM_01199	gene	192				
+FNGCNKCM_01199	CDS	192				hypothetical protein
+FNGCNKCM_01200	gene	330				
+FNGCNKCM_01200	CDS	330				hypothetical protein
+FNGCNKCM_01201	gene	1503	pucI			
+FNGCNKCM_01201	CDS	1503	pucI			putative allantoin permease
+FNGCNKCM_01202	gene	723				
+FNGCNKCM_01202	CDS	723				hypothetical protein
+FNGCNKCM_01203	gene	705	ydfH			
+FNGCNKCM_01203	CDS	705	ydfH			putative HTH-type transcriptional regulator YdfH
+FNGCNKCM_01204	gene	996				
+FNGCNKCM_01204	CDS	996				hypothetical protein
+FNGCNKCM_01205	gene	1029	alc			
+FNGCNKCM_01205	CDS	1029	alc	3.5.3.4		allantoicase
+FNGCNKCM_01206	gene	528	allA			
+FNGCNKCM_01206	CDS	528	allA	4.3.2.3		Ureidoglycolate lyase
+FNGCNKCM_01207	gene	1326				
+FNGCNKCM_01207	CDS	1326				hypothetical protein
+FNGCNKCM_01208	gene	690	uacT			
+FNGCNKCM_01208	CDS	690	uacT			Uric acid transporter UacT
+FNGCNKCM_01209	gene	1710	sir			
+FNGCNKCM_01209	CDS	1710	sir	1.8.7.1		Sulfite reductase [ferredoxin]
+FNGCNKCM_01210	gene	1257	sat			
+FNGCNKCM_01210	CDS	1257	sat	2.7.7.4		Sulfate adenylyltransferase
+FNGCNKCM_01211	gene	741	cysA			
+FNGCNKCM_01211	CDS	741	cysA	3.6.3.25		Sulfate/thiosulfate import ATP-binding protein CysA
+FNGCNKCM_01212	gene	855	cysW			
+FNGCNKCM_01212	CDS	855	cysW			Sulfate transport system permease protein CysW
+FNGCNKCM_01213	gene	912	cysT			
+FNGCNKCM_01213	CDS	912	cysT			Sulfate transport system permease protein CysT
+FNGCNKCM_01214	gene	675	sbp_2			
+FNGCNKCM_01214	CDS	675	sbp_2			Sulfate-binding protein precursor
+FNGCNKCM_01215	gene	2055	relA			
+FNGCNKCM_01215	CDS	2055	relA	2.7.6.5		GTP pyrophosphokinase
+FNGCNKCM_01216	gene	483				
+FNGCNKCM_01216	CDS	483				hypothetical protein
+FNGCNKCM_01217	gene	1212	ftsY			
+FNGCNKCM_01217	CDS	1212	ftsY			Signal recognition particle receptor FtsY
+FNGCNKCM_01218	gene	1917	pta_2			
+FNGCNKCM_01218	CDS	1917	pta_2	2.3.1.8		Phosphate acetyltransferase
+FNGCNKCM_01219	gene	783	recF			
+FNGCNKCM_01219	CDS	783	recF			DNA replication and repair protein RecF
+FNGCNKCM_01220	gene	2493	gyrB			
+FNGCNKCM_01220	CDS	2493	gyrB	5.99.1.3		DNA gyrase subunit B
+FNGCNKCM_01221	gene	1845	gmr			
+FNGCNKCM_01221	CDS	1845	gmr	3.1.4.52		Cyclic di-GMP phosphodiesterase Gmr
+FNGCNKCM_01222	gene	447				
+FNGCNKCM_01222	CDS	447				hypothetical protein
+FNGCNKCM_01223	gene	411				
+FNGCNKCM_01223	CDS	411				hypothetical protein
+FNGCNKCM_01224	gene	2067	tgpA			
+FNGCNKCM_01224	CDS	2067	tgpA	2.3.2.13		Protein-glutamine gamma-glutamyltransferase
+FNGCNKCM_01225	gene	498				
+FNGCNKCM_01225	CDS	498				hypothetical protein
+FNGCNKCM_01226	gene	1035				
+FNGCNKCM_01226	CDS	1035				hypothetical protein
+FNGCNKCM_01227	gene	411	metH			
+FNGCNKCM_01227	CDS	411	metH	2.1.1.13		Methionine synthase
+FNGCNKCM_01228	gene	1230	amtB			
+FNGCNKCM_01228	CDS	1230	amtB			Ammonia channel precursor
+FNGCNKCM_01229	gene	432				
+FNGCNKCM_01229	CDS	432				hypothetical protein
+FNGCNKCM_01230	gene	2652	lon_2			
+FNGCNKCM_01230	CDS	2652	lon_2	3.4.21.53		Lon protease
+FNGCNKCM_01231	gene	534	ogt			
+FNGCNKCM_01231	CDS	534	ogt	2.1.1.63		Methylated-DNA--protein-cysteine methyltransferase, constitutive
+FNGCNKCM_01232	gene	1122				
+FNGCNKCM_01232	CDS	1122				hypothetical protein
+FNGCNKCM_01233	gene	1422	dnaB			
+FNGCNKCM_01233	CDS	1422	dnaB	3.6.4.12		Replicative DNA helicase
+FNGCNKCM_01234	gene	459	rplI			
+FNGCNKCM_01234	CDS	459	rplI			50S ribosomal protein L9
+FNGCNKCM_01235	gene	228	rpsR			
+FNGCNKCM_01235	CDS	228	rpsR			30S ribosomal protein S18
+FNGCNKCM_01236	gene	429	rpsF			
+FNGCNKCM_01236	CDS	429	rpsF			30S ribosomal protein S6
+FNGCNKCM_01237	gene	369				
+FNGCNKCM_01237	CDS	369				hypothetical protein
+FNGCNKCM_01238	gene	222				
+FNGCNKCM_01238	CDS	222				hypothetical protein
+FNGCNKCM_01239	gene	1140				
+FNGCNKCM_01239	CDS	1140				hypothetical protein
+FNGCNKCM_01240	gene	525	yraA			
+FNGCNKCM_01240	CDS	525	yraA	3.2.-.-		Putative cysteine protease YraA
+FNGCNKCM_01241	gene	186				
+FNGCNKCM_01241	CDS	186				hypothetical protein
+FNGCNKCM_01242	gene	267	rpsO			
+FNGCNKCM_01242	CDS	267	rpsO			30S ribosomal protein S15
+FNGCNKCM_01243	gene	129				
+FNGCNKCM_01243	CDS	129				hypothetical protein
+FNGCNKCM_01244	gene	528				
+FNGCNKCM_01244	CDS	528				hypothetical protein
+FNGCNKCM_01245	gene	549				
+FNGCNKCM_01245	CDS	549				hypothetical protein
+FNGCNKCM_01246	gene	639				
+FNGCNKCM_01246	CDS	639				hypothetical protein
+FNGCNKCM_01247	gene	1353	cysS			
+FNGCNKCM_01247	CDS	1353	cysS	6.1.1.16		Cysteine--tRNA ligase
+FNGCNKCM_01248	gene	426	yqaA_2			
+FNGCNKCM_01248	CDS	426	yqaA_2			Inner membrane protein YqaA
+FNGCNKCM_01249	gene	384				
+FNGCNKCM_01249	CDS	384				hypothetical protein
+FNGCNKCM_01250	gene	552				
+FNGCNKCM_01250	CDS	552				hypothetical protein
+FNGCNKCM_01251	gene	546				
+FNGCNKCM_01251	CDS	546				hypothetical protein
+FNGCNKCM_01252	gene	822	paaG			
+FNGCNKCM_01252	CDS	822	paaG	5.3.3.18		1,2-epoxyphenylacetyl-CoA isomerase
+FNGCNKCM_01253	gene	810	rsxB			
+FNGCNKCM_01253	CDS	810	rsxB			Electron transport complex subunit RsxB
+FNGCNKCM_01254	gene	810	nudC			
+FNGCNKCM_01254	CDS	810	nudC	3.6.1.22		NADH pyrophosphatase
+FNGCNKCM_01255	gene	546				
+FNGCNKCM_01255	CDS	546				hypothetical protein
+FNGCNKCM_01256	gene	642	rnhA			
+FNGCNKCM_01256	CDS	642	rnhA	3.1.26.4		Ribonuclease H
+FNGCNKCM_01257	gene	1149	polC_2			
+FNGCNKCM_01257	CDS	1149	polC_2	2.7.7.7		DNA polymerase III PolC-type
+FNGCNKCM_01258	gene	375	acrC			
+FNGCNKCM_01258	CDS	375	acrC	1.3.1.95		Acryloyl-CoA reductase (NADH)
+FNGCNKCM_01259	gene	1014	iolC			
+FNGCNKCM_01259	CDS	1014	iolC	2.7.1.92		5-dehydro-2-deoxygluconokinase
+FNGCNKCM_01260	gene	990	yflS			
+FNGCNKCM_01260	CDS	990	yflS			Putative malate transporter YflS
+FNGCNKCM_01261	gene	909				
+FNGCNKCM_01261	CDS	909				hypothetical protein
+FNGCNKCM_01262	gene	504				
+FNGCNKCM_01262	CDS	504				hypothetical protein
+FNGCNKCM_01263	gene	276				
+FNGCNKCM_01263	CDS	276				hypothetical protein
+FNGCNKCM_01264	gene	681				
+FNGCNKCM_01264	CDS	681				hypothetical protein
+FNGCNKCM_01265	gene	408				
+FNGCNKCM_01265	CDS	408				hypothetical protein
+FNGCNKCM_01266	gene	555				
+FNGCNKCM_01266	CDS	555				hypothetical protein
+FNGCNKCM_01267	gene	1257				
+FNGCNKCM_01267	CDS	1257				hypothetical protein
+FNGCNKCM_01268	gene	543				
+FNGCNKCM_01268	CDS	543		1.11.1.15		peroxiredoxin
+FNGCNKCM_01269	gene	834				
+FNGCNKCM_01269	CDS	834				hypothetical protein
+FNGCNKCM_01270	gene	2247	rlmL			
+FNGCNKCM_01270	CDS	2247	rlmL			Ribosomal RNA large subunit methyltransferase K/L
+FNGCNKCM_01271	gene	1119				
+FNGCNKCM_01271	CDS	1119				hypothetical protein
+FNGCNKCM_01272	gene	1473				
+FNGCNKCM_01272	CDS	1473				hypothetical protein
+FNGCNKCM_01273	gene	1326	nasD_2			
+FNGCNKCM_01273	CDS	1326	nasD_2	1.7.1.4		Nitrite reductase [NAD(P)H]
+FNGCNKCM_01274	gene	2772	nasA			
+FNGCNKCM_01274	CDS	2772	nasA	1.7.99.4		Nitrate reductase
+FNGCNKCM_01275	gene	390				
+FNGCNKCM_01275	CDS	390				hypothetical protein
+FNGCNKCM_01276	gene	1473	fixN			
+FNGCNKCM_01276	CDS	1473	fixN	1.9.3.1		Cytochrome c oxidase subunit 1 , bacteroid
+FNGCNKCM_01277	gene	972				
+FNGCNKCM_01277	CDS	972				hypothetical protein
+FNGCNKCM_01278	gene	267				
+FNGCNKCM_01278	CDS	267				hypothetical protein
+FNGCNKCM_01279	gene	402	exbD_2			
+FNGCNKCM_01279	CDS	402	exbD_2			Biopolymer transport protein ExbD
+FNGCNKCM_01280	gene	666				
+FNGCNKCM_01280	CDS	666				hypothetical protein
+FNGCNKCM_01281	gene	546				
+FNGCNKCM_01281	CDS	546				hypothetical protein
+FNGCNKCM_01282	gene	597	rcsC_2			
+FNGCNKCM_01282	CDS	597	rcsC_2	2.7.13.3		Sensor histidine kinase RcsC
+FNGCNKCM_01283	gene	951	cheB			
+FNGCNKCM_01283	CDS	951	cheB	3.1.1.61		Chemotaxis response regulator protein-glutamate methylesterase
+FNGCNKCM_01284	gene	564				
+FNGCNKCM_01284	CDS	564				hypothetical protein
+FNGCNKCM_01285	gene	558	yceJ			
+FNGCNKCM_01285	CDS	558	yceJ			Cytochrome b561 
+FNGCNKCM_01286	gene	141	minE_1			
+FNGCNKCM_01286	CDS	141	minE_1			Cell division topological specificity factor
+FNGCNKCM_01287	gene	927				
+FNGCNKCM_01287	CDS	927				hypothetical protein
+FNGCNKCM_01288	gene	330	fis			
+FNGCNKCM_01288	CDS	330	fis			DNA-binding protein Fis
+FNGCNKCM_01289	gene	348				
+FNGCNKCM_01289	CDS	348				hypothetical protein
+FNGCNKCM_01290	gene	1155	macA			
+FNGCNKCM_01290	CDS	1155	macA			Macrolide export protein MacA
+FNGCNKCM_01291	gene	321				
+FNGCNKCM_01291	CDS	321				hypothetical protein
+FNGCNKCM_01292	gene	417				
+FNGCNKCM_01292	CDS	417				hypothetical protein
+FNGCNKCM_01293	gene	1371	gor			
+FNGCNKCM_01293	CDS	1371	gor	1.8.1.7		Glutathione reductase
+FNGCNKCM_01294	gene	1152	potD			
+FNGCNKCM_01294	CDS	1152	potD			Spermidine/putrescine-binding periplasmic protein precursor
+FNGCNKCM_01295	gene	804	ydcV			
+FNGCNKCM_01295	CDS	804	ydcV			Inner membrane ABC transporter permease protein YdcV
+FNGCNKCM_01296	gene	933	potB			
+FNGCNKCM_01296	CDS	933	potB			Spermidine/putrescine transport system permease protein PotB
+FNGCNKCM_01297	gene	384				
+FNGCNKCM_01297	CDS	384				hypothetical protein
+FNGCNKCM_01298	gene	219				
+FNGCNKCM_01298	CDS	219				hypothetical protein
+FNGCNKCM_01299	gene	627				
+FNGCNKCM_01299	CDS	627				hypothetical protein
+FNGCNKCM_01300	gene	76				
+FNGCNKCM_01300	tRNA	76				tRNA-Ala(ggc)
+FNGCNKCM_01301	gene	76				
+FNGCNKCM_01301	tRNA	76				tRNA-Glu(ttc)
+FNGCNKCM_01302	gene	720				
+FNGCNKCM_01302	CDS	720				hypothetical protein
+FNGCNKCM_01303	gene	1566	cls_3			
+FNGCNKCM_01303	CDS	1566	cls_3			Cardiolipin synthase
+FNGCNKCM_01304	gene	339				
+FNGCNKCM_01304	CDS	339				hypothetical protein
+FNGCNKCM_01305	gene	507	ftsL			
+FNGCNKCM_01305	CDS	507	ftsL			Cell division protein FtsL
+FNGCNKCM_01306	gene	534	rsmH			
+FNGCNKCM_01306	CDS	534	rsmH	2.1.1.199		Ribosomal RNA small subunit methyltransferase H
+FNGCNKCM_01307	gene	1782				
+FNGCNKCM_01307	CDS	1782		3.6.3.-		Putative multidrug export ATP-binding/permease protein
+FNGCNKCM_01308	gene	507				
+FNGCNKCM_01308	CDS	507				hypothetical protein
+FNGCNKCM_01309	gene	705				
+FNGCNKCM_01309	CDS	705				hypothetical protein
+FNGCNKCM_01310	gene	1206	ubiB_3			
+FNGCNKCM_01310	CDS	1206	ubiB_3	2.7.-.-		putative protein kinase UbiB
+FNGCNKCM_01311	gene	1929	dnaG			
+FNGCNKCM_01311	CDS	1929	dnaG			DNA primase
+FNGCNKCM_01312	gene	600				
+FNGCNKCM_01312	CDS	600				hypothetical protein
+FNGCNKCM_01313	gene	303	gatC			
+FNGCNKCM_01313	CDS	303	gatC	6.3.5.-		Glutamyl-tRNA(Gln) amidotransferase subunit C
+FNGCNKCM_01314	gene	1497	gatA			
+FNGCNKCM_01314	CDS	1497	gatA	6.3.5.-		Glutamyl-tRNA(Gln) amidotransferase subunit A
+FNGCNKCM_01315	gene	1497	gatB			
+FNGCNKCM_01315	CDS	1497	gatB	6.3.5.-		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+FNGCNKCM_01316	gene	77				
+FNGCNKCM_01316	tRNA	77				tRNA-Pro(ggg)
+FNGCNKCM_01317	gene	498				
+FNGCNKCM_01317	CDS	498				hypothetical protein
+FNGCNKCM_01318	gene	609				
+FNGCNKCM_01318	CDS	609				hypothetical protein
+FNGCNKCM_01319	gene	507				
+FNGCNKCM_01319	CDS	507				hypothetical protein
+FNGCNKCM_01320	gene	372				
+FNGCNKCM_01320	CDS	372				hypothetical protein
+FNGCNKCM_01321	gene	1041	ackA			
+FNGCNKCM_01321	CDS	1041	ackA	2.7.2.1		Acetate kinase
+FNGCNKCM_01322	gene	738	yycF_2			
+FNGCNKCM_01322	CDS	738	yycF_2			Transcriptional regulatory protein YycF
+FNGCNKCM_01323	gene	648	trpA			
+FNGCNKCM_01323	CDS	648	trpA	4.2.1.20		Tryptophan synthase alpha chain
+FNGCNKCM_01324	gene	1332	bamA_2			
+FNGCNKCM_01324	CDS	1332	bamA_2			Outer membrane protein assembly factor BamA
+FNGCNKCM_01325	gene	243				
+FNGCNKCM_01325	CDS	243				hypothetical protein
+FNGCNKCM_01326	gene	210				
+FNGCNKCM_01326	CDS	210				hypothetical protein
+FNGCNKCM_01327	gene	792	ccmC			
+FNGCNKCM_01327	CDS	792	ccmC			Heme exporter protein C
+FNGCNKCM_01328	gene	669	ccmB			
+FNGCNKCM_01328	CDS	669	ccmB			Heme exporter protein B
+FNGCNKCM_01329	gene	699	phoB			
+FNGCNKCM_01329	CDS	699	phoB			Phosphate regulon transcriptional regulatory protein PhoB
+FNGCNKCM_01330	gene	729	pyrH_2			
+FNGCNKCM_01330	CDS	729	pyrH_2	2.7.4.22		Uridylate kinase
+FNGCNKCM_01331	gene	555	frr			
+FNGCNKCM_01331	CDS	555	frr			Ribosome-recycling factor
+FNGCNKCM_01332	gene	741	ispU			
+FNGCNKCM_01332	CDS	741	ispU	2.5.1.31		Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+FNGCNKCM_01333	gene	1869	ppiD			
+FNGCNKCM_01333	CDS	1869	ppiD	5.2.1.8		Peptidyl-prolyl cis-trans isomerase D
+FNGCNKCM_01334	gene	1656	tmk			
+FNGCNKCM_01334	CDS	1656	tmk	2.7.4.9		Thymidylate kinase
+FNGCNKCM_01335	gene	699				
+FNGCNKCM_01335	CDS	699				hypothetical protein
+FNGCNKCM_01336	gene	1032	ubiE			
+FNGCNKCM_01336	CDS	1032	ubiE	2.1.1.163		Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+FNGCNKCM_01337	gene	168	hupB			
+FNGCNKCM_01337	CDS	168	hupB			DNA-binding protein HU-beta
+FNGCNKCM_01338	gene	2259				
+FNGCNKCM_01338	CDS	2259				hypothetical protein
+FNGCNKCM_01339	gene	1350	pepP_2			
+FNGCNKCM_01339	CDS	1350	pepP_2	3.4.11.9		Xaa-Pro aminopeptidase
+FNGCNKCM_01340	gene	1119	argE			
+FNGCNKCM_01340	CDS	1119	argE	3.5.1.16		Acetylornithine deacetylase
+FNGCNKCM_01341	gene	858	alsT_2			
+FNGCNKCM_01341	CDS	858	alsT_2			Amino-acid carrier protein AlsT
+FNGCNKCM_01342	gene	462	lrp_3			
+FNGCNKCM_01342	CDS	462	lrp_3			Leucine-responsive regulatory protein
+FNGCNKCM_01343	gene	288				
+FNGCNKCM_01343	CDS	288				hypothetical protein
+FNGCNKCM_01344	gene	294				
+FNGCNKCM_01344	CDS	294				hypothetical protein
+FNGCNKCM_01345	gene	864	kdsA			
+FNGCNKCM_01345	CDS	864	kdsA	2.5.1.55		2-dehydro-3-deoxyphosphooctonate aldolase
+FNGCNKCM_01346	gene	243	pyrG			
+FNGCNKCM_01346	CDS	243	pyrG	6.3.4.2		CTP synthase
+FNGCNKCM_01347	gene	1818	argS			
+FNGCNKCM_01347	CDS	1818	argS	6.1.1.19		Arginine--tRNA ligase
+FNGCNKCM_01348	gene	219				
+FNGCNKCM_01348	CDS	219				hypothetical protein
+FNGCNKCM_01349	gene	387	cmoB			
+FNGCNKCM_01349	CDS	387	cmoB	2.1.1.-		tRNA (mo5U34)-methyltransferase
+FNGCNKCM_01350	gene	1317	hemL			
+FNGCNKCM_01350	CDS	1317	hemL	5.4.3.8		Glutamate-1-semialdehyde 2,1-aminomutase
+FNGCNKCM_01351	gene	732	rluA			
+FNGCNKCM_01351	CDS	732	rluA	5.4.99.28		Ribosomal large subunit pseudouridine synthase A
+FNGCNKCM_01352	gene	399				
+FNGCNKCM_01352	CDS	399				hypothetical protein
+FNGCNKCM_01353	gene	1077				
+FNGCNKCM_01353	CDS	1077				hypothetical protein
+FNGCNKCM_01354	gene	789	znuC			
+FNGCNKCM_01354	CDS	789	znuC	3.6.3.-		Zinc import ATP-binding protein ZnuC
+FNGCNKCM_01355	gene	879	znuB			
+FNGCNKCM_01355	CDS	879	znuB			High-affinity zinc uptake system membrane protein ZnuB
+FNGCNKCM_01356	gene	1410				
+FNGCNKCM_01356	CDS	1410				hypothetical protein
+FNGCNKCM_01357	gene	1011	dapL			
+FNGCNKCM_01357	CDS	1011	dapL	2.6.1.83		LL-diaminopimelate aminotransferase
+FNGCNKCM_01358	gene	387				
+FNGCNKCM_01358	CDS	387				hypothetical protein
+FNGCNKCM_01359	gene	822	mshB			
+FNGCNKCM_01359	CDS	822	mshB	3.5.1.103		1D-myo-inositol 2-acetamido-2-deoxy-alpha-D-glucopyranoside deacetylase
+FNGCNKCM_01360	gene	603				
+FNGCNKCM_01360	CDS	603				hypothetical protein
+FNGCNKCM_01361	gene	732				
+FNGCNKCM_01361	CDS	732				hypothetical protein
+FNGCNKCM_01362	gene	213	cspV			
+FNGCNKCM_01362	CDS	213	cspV			Cold shock protein CspV
+FNGCNKCM_01363	gene	309	regA			
+FNGCNKCM_01363	CDS	309	regA			Photosynthetic apparatus regulatory protein RegA
+FNGCNKCM_01364	gene	804				
+FNGCNKCM_01364	CDS	804				hypothetical protein
+FNGCNKCM_01365	gene	456				
+FNGCNKCM_01365	CDS	456				hypothetical protein
+FNGCNKCM_01366	gene	156	rpmG			
+FNGCNKCM_01366	CDS	156	rpmG			50S ribosomal protein L33
+FNGCNKCM_01367	gene	237	rpmB			
+FNGCNKCM_01367	CDS	237	rpmB			50S ribosomal protein L28
+FNGCNKCM_01368	gene	702	bioD			
+FNGCNKCM_01368	CDS	702	bioD	6.3.3.3		ATP-dependent dethiobiotin synthetase BioD
+FNGCNKCM_01369	gene	1089	lipA			
+FNGCNKCM_01369	CDS	1089	lipA	2.8.1.8		Lipoyl synthase
+FNGCNKCM_01370	gene	372	rplL			
+FNGCNKCM_01370	CDS	372	rplL			50S ribosomal protein L7/L12
+FNGCNKCM_01371	gene	510	rplJ			
+FNGCNKCM_01371	CDS	510	rplJ			50S ribosomal protein L10
+FNGCNKCM_01372	gene	699	rplA			
+FNGCNKCM_01372	CDS	699	rplA			50S ribosomal protein L1
+FNGCNKCM_01373	gene	432	rplK			
+FNGCNKCM_01373	CDS	432	rplK			50S ribosomal protein L11
+FNGCNKCM_01374	gene	531	nusG			
+FNGCNKCM_01374	CDS	531	nusG			Transcription termination/antitermination protein NusG
+FNGCNKCM_01375	gene	468	secE			
+FNGCNKCM_01375	CDS	468	secE			Protein translocase subunit SecE
+FNGCNKCM_01376	gene	76				
+FNGCNKCM_01376	tRNA	76				tRNA-Trp(cca)
+FNGCNKCM_01377	gene	513				
+FNGCNKCM_01377	CDS	513				hypothetical protein
+FNGCNKCM_01378	gene	1221				
+FNGCNKCM_01378	CDS	1221				hypothetical protein
+FNGCNKCM_01379	gene	1263	folC			
+FNGCNKCM_01379	CDS	1263	folC			Bifunctional protein FolC
+FNGCNKCM_01380	gene	573	accD			
+FNGCNKCM_01380	CDS	573	accD	6.4.1.2		Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta
+FNGCNKCM_01381	gene	684				
+FNGCNKCM_01381	CDS	684				hypothetical protein
+FNGCNKCM_01382	gene	231				
+FNGCNKCM_01382	CDS	231				hypothetical protein
+FNGCNKCM_01383	gene	948	leuO			
+FNGCNKCM_01383	CDS	948	leuO			HTH-type transcriptional regulator LeuO
+FNGCNKCM_01384	gene	618	gmk			
+FNGCNKCM_01384	CDS	618	gmk	2.7.4.8		Guanylate kinase
+FNGCNKCM_01385	gene	969	ispH			
+FNGCNKCM_01385	CDS	969	ispH	1.17.1.2		4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+FNGCNKCM_01386	gene	1179	ccoP2			
+FNGCNKCM_01386	CDS	1179	ccoP2			Cbb3-type cytochrome c oxidase subunit CcoP2
+FNGCNKCM_01387	gene	174				
+FNGCNKCM_01387	CDS	174				hypothetical protein
+FNGCNKCM_01388	gene	618				
+FNGCNKCM_01388	CDS	618				hypothetical protein
+FNGCNKCM_01389	gene	1149	hemN			
+FNGCNKCM_01389	CDS	1149	hemN	1.3.99.22		Oxygen-independent coproporphyrinogen-III oxidase 1
+FNGCNKCM_01390	gene	786	ycfH			
+FNGCNKCM_01390	CDS	786	ycfH	3.1.21.-		putative deoxyribonuclease YcfH
+FNGCNKCM_01391	gene	702				
+FNGCNKCM_01391	CDS	702				hypothetical protein
+FNGCNKCM_01392	gene	663				
+FNGCNKCM_01392	CDS	663				hypothetical protein
+FNGCNKCM_01393	gene	441				
+FNGCNKCM_01393	CDS	441				hypothetical protein
+FNGCNKCM_01394	gene	642	tktA			
+FNGCNKCM_01394	CDS	642	tktA	2.2.1.1		Transketolase 1
+FNGCNKCM_01395	gene	738				
+FNGCNKCM_01395	CDS	738				hypothetical protein
+FNGCNKCM_01396	gene	786	lpxH			
+FNGCNKCM_01396	CDS	786	lpxH	3.6.1.54		UDP-2,3-diacylglucosamine hydrolase
+FNGCNKCM_01397	gene	270				
+FNGCNKCM_01397	CDS	270				hypothetical protein
+FNGCNKCM_01398	gene	330	yafQ			
+FNGCNKCM_01398	CDS	330	yafQ	3.1.-.-		mRNA interferase YafQ
+FNGCNKCM_01399	gene	273				
+FNGCNKCM_01399	CDS	273				hypothetical protein
+FNGCNKCM_01400	gene	1221	tyrS			
+FNGCNKCM_01400	CDS	1221	tyrS	6.1.1.1		Tyrosine--tRNA ligase
+FNGCNKCM_01401	gene	339	glnB			
+FNGCNKCM_01401	CDS	339	glnB			Nitrogen regulatory protein P-II
+FNGCNKCM_01402	gene	1461	murD			
+FNGCNKCM_01402	CDS	1461	murD	6.3.2.9		UDP-N-acetylmuramoylalanine--D-glutamate ligase
+FNGCNKCM_01403	gene	1101				
+FNGCNKCM_01403	CDS	1101				hypothetical protein
+FNGCNKCM_01404	gene	507				
+FNGCNKCM_01404	CDS	507				hypothetical protein
+FNGCNKCM_01405	gene	414				
+FNGCNKCM_01405	CDS	414				hypothetical protein
+FNGCNKCM_01406	gene	264	fdx			
+FNGCNKCM_01406	CDS	264	fdx			Ferredoxin
+FNGCNKCM_01407	gene	525	coaD			
+FNGCNKCM_01407	CDS	525	coaD	2.7.7.3		Phosphopantetheine adenylyltransferase
+FNGCNKCM_01408	gene	723	efeM			
+FNGCNKCM_01408	CDS	723	efeM			putative iron uptake system component EfeM precursor
+FNGCNKCM_01409	gene	261				
+FNGCNKCM_01409	CDS	261				hypothetical protein
+FNGCNKCM_01410	gene	420	trmB_2			
+FNGCNKCM_01410	CDS	420	trmB_2	2.1.1.33		tRNA (guanine-N(7)-)-methyltransferase
+FNGCNKCM_01411	gene	945				
+FNGCNKCM_01411	CDS	945				hypothetical protein
+FNGCNKCM_01412	gene	756	iclR			
+FNGCNKCM_01412	CDS	756	iclR			Acetate operon repressor
+FNGCNKCM_01413	gene	279				
+FNGCNKCM_01413	CDS	279				Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+FNGCNKCM_01414	gene	1155				
+FNGCNKCM_01414	CDS	1155				hypothetical protein
+FNGCNKCM_01415	gene	255				
+FNGCNKCM_01415	CDS	255				hypothetical protein
+FNGCNKCM_01416	gene	393				
+FNGCNKCM_01416	CDS	393				hypothetical protein
+FNGCNKCM_01417	gene	438				
+FNGCNKCM_01417	CDS	438				hypothetical protein
+FNGCNKCM_01418	gene	1332				
+FNGCNKCM_01418	CDS	1332				hypothetical protein
+FNGCNKCM_01419	gene	681	lipB			
+FNGCNKCM_01419	CDS	681	lipB	2.3.1.181		Octanoyltransferase
+FNGCNKCM_01420	gene	99				
+FNGCNKCM_01420	CDS	99				hypothetical protein
+FNGCNKCM_01421	gene	969				
+FNGCNKCM_01421	CDS	969				hypothetical protein
+FNGCNKCM_01422	gene	1713	aroA			
+FNGCNKCM_01422	CDS	1713	aroA	2.5.1.19		3-phosphoshikimate 1-carboxyvinyltransferase
+FNGCNKCM_01423	gene	276	minE_2			
+FNGCNKCM_01423	CDS	276	minE_2			Cell division topological specificity factor
+FNGCNKCM_01424	gene	813	minD			
+FNGCNKCM_01424	CDS	813	minD			Septum site-determining protein MinD
+FNGCNKCM_01425	gene	1005	minC			
+FNGCNKCM_01425	CDS	1005	minC			septum site-determining protein MinC
+FNGCNKCM_01426	gene	1062				
+FNGCNKCM_01426	CDS	1062				hypothetical protein
+FNGCNKCM_01427	gene	933				
+FNGCNKCM_01427	CDS	933				hypothetical protein
+FNGCNKCM_01428	gene	1074	lpxB			
+FNGCNKCM_01428	CDS	1074	lpxB	2.4.1.182		Lipid-A-disaccharide synthase
+FNGCNKCM_01429	gene	762	thiF			
+FNGCNKCM_01429	CDS	762	thiF	2.7.7.73		Sulfur carrier protein ThiS adenylyltransferase
+FNGCNKCM_01430	gene	510	prmC			
+FNGCNKCM_01430	CDS	510	prmC	2.1.1.-		Release factor glutamine methyltransferase
+FNGCNKCM_01431	gene	669	estB			
+FNGCNKCM_01431	CDS	669	estB	3.1.1.1		Carboxylesterase 2
+FNGCNKCM_01432	gene	423				
+FNGCNKCM_01432	CDS	423				hypothetical protein
+FNGCNKCM_01433	gene	606				
+FNGCNKCM_01433	CDS	606		1.6.5.2		NAD(P)H dehydrogenase (quinone)
+FNGCNKCM_01434	gene	687				
+FNGCNKCM_01434	CDS	687				hypothetical protein
+FNGCNKCM_01435	gene	564	ureE			
+FNGCNKCM_01435	CDS	564	ureE			Urease accessory protein UreE
+FNGCNKCM_01436	gene	2121	ureC1			
+FNGCNKCM_01436	CDS	2121	ureC1	3.5.1.5		Urease subunit alpha 1
+FNGCNKCM_01437	gene	303	ureA			
+FNGCNKCM_01437	CDS	303	ureA	3.5.1.5		Urease subunit gamma
+FNGCNKCM_01438	gene	378	ureD			
+FNGCNKCM_01438	CDS	378	ureD			Urease accessory protein UreD
+FNGCNKCM_01439	gene	762				
+FNGCNKCM_01439	CDS	762				hypothetical protein
+FNGCNKCM_01440	gene	936	pabC			
+FNGCNKCM_01440	CDS	936	pabC	4.1.3.38		Aminodeoxychorismate lyase
+FNGCNKCM_01441	gene	147				
+FNGCNKCM_01441	CDS	147				hypothetical protein
+FNGCNKCM_01442	gene	756				
+FNGCNKCM_01442	CDS	756				hypothetical protein
+FNGCNKCM_01443	gene	501				
+FNGCNKCM_01443	CDS	501				hypothetical protein
+FNGCNKCM_01444	gene	231				
+FNGCNKCM_01444	CDS	231				hypothetical protein
+FNGCNKCM_01445	gene	447				
+FNGCNKCM_01445	CDS	447				hypothetical protein
+FNGCNKCM_01446	gene	2823	glnE			
+FNGCNKCM_01446	CDS	2823	glnE	2.7.7.42		Glutamate-ammonia-ligase adenylyltransferase
+FNGCNKCM_01447	gene	717				
+FNGCNKCM_01447	CDS	717				hypothetical protein
+FNGCNKCM_01448	gene	2235	plsB			
+FNGCNKCM_01448	CDS	2235	plsB	2.3.1.15		Glycerol-3-phosphate acyltransferase
+FNGCNKCM_01449	gene	339				
+FNGCNKCM_01449	CDS	339				hypothetical protein
+FNGCNKCM_01450	gene	777	rlmB_2			
+FNGCNKCM_01450	CDS	777	rlmB_2	2.1.1.185		23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+FNGCNKCM_01451	gene	660				
+FNGCNKCM_01451	CDS	660				hypothetical protein
+FNGCNKCM_01452	gene	111				
+FNGCNKCM_01452	CDS	111				hypothetical protein
+FNGCNKCM_01453	gene	1398	ktrB			
+FNGCNKCM_01453	CDS	1398	ktrB			Ktr system potassium uptake protein B
+FNGCNKCM_01454	gene	495	folK			
+FNGCNKCM_01454	CDS	495	folK	2.7.6.3		2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase
+FNGCNKCM_01455	gene	882	panB			
+FNGCNKCM_01455	CDS	882	panB	2.1.2.11		3-methyl-2-oxobutanoate hydroxymethyltransferase
+FNGCNKCM_01456	gene	420				
+FNGCNKCM_01456	CDS	420				hypothetical protein
+FNGCNKCM_01457	gene	267				
+FNGCNKCM_01457	CDS	267				hypothetical protein
+FNGCNKCM_01458	gene	219				
+FNGCNKCM_01458	CDS	219				hypothetical protein
+FNGCNKCM_01459	gene	243				
+FNGCNKCM_01459	CDS	243				hypothetical protein
+FNGCNKCM_01460	gene	1074	queA			
+FNGCNKCM_01460	CDS	1074	queA	2.4.99.17		S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+FNGCNKCM_01461	gene	342				
+FNGCNKCM_01461	CDS	342				hypothetical protein
+FNGCNKCM_01462	gene	1821	recD2			
+FNGCNKCM_01462	CDS	1821	recD2	3.6.4.12		ATP-dependent RecD-like DNA helicase
+FNGCNKCM_01463	gene	288				
+FNGCNKCM_01463	CDS	288				hypothetical protein
+FNGCNKCM_01464	gene	981				
+FNGCNKCM_01464	CDS	981				hypothetical protein
+FNGCNKCM_01465	gene	420	accB			
+FNGCNKCM_01465	CDS	420	accB			Biotin carboxyl carrier protein of acetyl-CoA carboxylase
+FNGCNKCM_01466	gene	1545	pnp			
+FNGCNKCM_01466	CDS	1545	pnp	2.7.7.8		Polyribonucleotide nucleotidyltransferase
+FNGCNKCM_01467	gene	501				
+FNGCNKCM_01467	CDS	501				hypothetical protein
+FNGCNKCM_01468	gene	426				
+FNGCNKCM_01468	CDS	426				hypothetical protein
+FNGCNKCM_01469	gene	348	dsbC			
+FNGCNKCM_01469	CDS	348	dsbC			Thiol:disulfide interchange protein DsbC precursor
+FNGCNKCM_01470	gene	549				
+FNGCNKCM_01470	CDS	549				hypothetical protein
+FNGCNKCM_01471	gene	252				
+FNGCNKCM_01471	CDS	252				hypothetical protein
+FNGCNKCM_01472	gene	2349	mrcB			
+FNGCNKCM_01472	CDS	2349	mrcB			Penicillin-binding protein 1B
+FNGCNKCM_01473	gene	117				
+FNGCNKCM_01473	CDS	117				hypothetical protein
+FNGCNKCM_01474	gene	918				
+FNGCNKCM_01474	CDS	918		3.5.4.2		Adenine deaminase
+FNGCNKCM_01475	gene	2904	mutS			
+FNGCNKCM_01475	CDS	2904	mutS			DNA mismatch repair protein MutS
+FNGCNKCM_01476	gene	324				
+FNGCNKCM_01476	CDS	324				Ferredoxin 1
+FNGCNKCM_01477	gene	1242				
+FNGCNKCM_01477	CDS	1242				hypothetical protein
+FNGCNKCM_01478	gene	345				
+FNGCNKCM_01478	CDS	345				hypothetical protein
+FNGCNKCM_01479	gene	636				
+FNGCNKCM_01479	CDS	636				hypothetical protein
+FNGCNKCM_01480	gene	198				
+FNGCNKCM_01480	CDS	198				hypothetical protein
+FNGCNKCM_01481	gene	930				
+FNGCNKCM_01481	CDS	930				hypothetical protein
+FNGCNKCM_01482	gene	888	rlmJ			
+FNGCNKCM_01482	CDS	888	rlmJ	2.1.1.266		Ribosomal RNA large subunit methyltransferase J
+FNGCNKCM_01483	gene	615				
+FNGCNKCM_01483	CDS	615				hypothetical protein
+FNGCNKCM_01484	gene	528	argO			
+FNGCNKCM_01484	CDS	528	argO			Arginine exporter protein ArgO
+FNGCNKCM_01485	gene	504	lolD			
+FNGCNKCM_01485	CDS	504	lolD	3.6.3.-		Lipoprotein-releasing system ATP-binding protein LolD
+FNGCNKCM_01486	gene	825				
+FNGCNKCM_01486	CDS	825				hypothetical protein
+FNGCNKCM_01487	gene	165				
+FNGCNKCM_01487	CDS	165				hypothetical protein
+FNGCNKCM_01488	gene	813				
+FNGCNKCM_01488	CDS	813				hypothetical protein
+FNGCNKCM_01489	gene	546	pilT_1			
+FNGCNKCM_01489	CDS	546	pilT_1			Twitching mobility protein
+FNGCNKCM_01490	gene	1152	pilT_2			
+FNGCNKCM_01490	CDS	1152	pilT_2			Twitching mobility protein
+FNGCNKCM_01491	gene	405	ywnH			
+FNGCNKCM_01491	CDS	405	ywnH	2.3.1.183		Putative phosphinothricin acetyltransferase YwnH
+FNGCNKCM_01492	gene	1773	proS			
+FNGCNKCM_01492	CDS	1773	proS	6.1.1.15		Proline--tRNA ligase
+FNGCNKCM_01493	gene	705				
+FNGCNKCM_01493	CDS	705				hypothetical protein
+FNGCNKCM_01494	gene	597	cas6f			
+FNGCNKCM_01494	CDS	597	cas6f	3.1.-.-		CRISPR-associated endonuclease Cas6/Csy4
+FNGCNKCM_01495	gene	1023				
+FNGCNKCM_01495	CDS	1023				hypothetical protein
+FNGCNKCM_01496	gene	372				
+FNGCNKCM_01496	CDS	372				hypothetical protein
+FNGCNKCM_01497	gene	1341	yhjE			
+FNGCNKCM_01497	CDS	1341	yhjE			Inner membrane metabolite transport protein YhjE
+FNGCNKCM_01498	gene	336	aldB_2			
+FNGCNKCM_01498	CDS	336	aldB_2	1.2.1.-		Aldehyde dehydrogenase B
+FNGCNKCM_01499	gene	987	lldD			
+FNGCNKCM_01499	CDS	987	lldD	1.1.2.3		L-lactate dehydrogenase [cytochrome]
+FNGCNKCM_01500	gene	1440	pld			
+FNGCNKCM_01500	CDS	1440	pld	3.1.4.4		Phospholipase D precursor
+FNGCNKCM_01501	gene	1479				
+FNGCNKCM_01501	CDS	1479		1.5.5.1		Electron transfer flavoprotein-ubiquinone oxidoreductase
+FNGCNKCM_01502	gene	1230				
+FNGCNKCM_01502	CDS	1230				hypothetical protein
+FNGCNKCM_01503	gene	555	purK			
+FNGCNKCM_01503	CDS	555	purK	6.3.4.18		N5-carboxyaminoimidazole ribonucleotide synthase
+FNGCNKCM_01504	gene	579				
+FNGCNKCM_01504	CDS	579				hypothetical protein
+FNGCNKCM_01505	gene	963	queG			
+FNGCNKCM_01505	CDS	963	queG	1.1.-.-		Epoxyqueuosine reductase
+FNGCNKCM_01506	gene	180				
+FNGCNKCM_01506	CDS	180				hypothetical protein
+FNGCNKCM_01507	gene	417				
+FNGCNKCM_01507	CDS	417				hypothetical protein
+FNGCNKCM_01508	gene	654	ppaX			
+FNGCNKCM_01508	CDS	654	ppaX	3.6.1.1		Pyrophosphatase PpaX

@@ -1,0 +1,2846 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+NJJMJPJC_00001	gene	1305	lysC_1			
+NJJMJPJC_00001	CDS	1305	lysC_1	2.7.2.4		Aspartokinase 2
+NJJMJPJC_00002	gene	153	asd_1			
+NJJMJPJC_00002	CDS	153	asd_1	1.2.1.11		Aspartate-semialdehyde dehydrogenase
+NJJMJPJC_00003	gene	447				
+NJJMJPJC_00003	CDS	447				hypothetical protein
+NJJMJPJC_00004	gene	933				
+NJJMJPJC_00004	CDS	933				hypothetical protein
+NJJMJPJC_00005	gene	480				
+NJJMJPJC_00005	CDS	480				hypothetical protein
+NJJMJPJC_00006	gene	972				
+NJJMJPJC_00006	CDS	972				hypothetical protein
+NJJMJPJC_00007	gene	762				
+NJJMJPJC_00007	CDS	762				hypothetical protein
+NJJMJPJC_00008	gene	939				
+NJJMJPJC_00008	CDS	939				hypothetical protein
+NJJMJPJC_00009	gene	903				
+NJJMJPJC_00009	CDS	903				hypothetical protein
+NJJMJPJC_00010	gene	900				
+NJJMJPJC_00010	CDS	900				hypothetical protein
+NJJMJPJC_00011	gene	723				
+NJJMJPJC_00011	CDS	723				hypothetical protein
+NJJMJPJC_00012	gene	864	htrB_1			
+NJJMJPJC_00012	CDS	864	htrB_1	2.3.1.-		Lipid A biosynthesis lauroyl acyltransferase
+NJJMJPJC_00013	gene	951				
+NJJMJPJC_00013	CDS	951				hypothetical protein
+NJJMJPJC_00014	gene	576				
+NJJMJPJC_00014	CDS	576				hypothetical protein
+NJJMJPJC_00015	gene	567				
+NJJMJPJC_00015	CDS	567				hypothetical protein
+NJJMJPJC_00016	gene	615	dsbA_1			
+NJJMJPJC_00016	CDS	615	dsbA_1			Thiol:disulfide interchange protein DsbA precursor
+NJJMJPJC_00017	gene	132				
+NJJMJPJC_00017	CDS	132				hypothetical protein
+NJJMJPJC_00018	gene	174				
+NJJMJPJC_00018	CDS	174				hypothetical protein
+NJJMJPJC_00019	gene	339				
+NJJMJPJC_00019	CDS	339				hypothetical protein
+NJJMJPJC_00020	gene	369				
+NJJMJPJC_00020	CDS	369				hypothetical protein
+NJJMJPJC_00021	gene	486				
+NJJMJPJC_00021	CDS	486				hypothetical protein
+NJJMJPJC_00022	gene	279				
+NJJMJPJC_00022	CDS	279				hypothetical protein
+NJJMJPJC_00023	gene	792	rbn			
+NJJMJPJC_00023	CDS	792	rbn	3.1.-.-		Ribonuclease BN
+NJJMJPJC_00024	gene	510				
+NJJMJPJC_00024	CDS	510				hypothetical protein
+NJJMJPJC_00025	gene	111				
+NJJMJPJC_00025	CDS	111				hypothetical protein
+NJJMJPJC_00026	gene	228				
+NJJMJPJC_00026	CDS	228				hypothetical protein
+NJJMJPJC_00027	gene	213				
+NJJMJPJC_00027	CDS	213				hypothetical protein
+NJJMJPJC_00028	gene	171				
+NJJMJPJC_00028	CDS	171				hypothetical protein
+NJJMJPJC_00029	gene	261				
+NJJMJPJC_00029	CDS	261				hypothetical protein
+NJJMJPJC_00030	gene	270				
+NJJMJPJC_00030	CDS	270				hypothetical protein
+NJJMJPJC_00031	gene	468				
+NJJMJPJC_00031	CDS	468				hypothetical protein
+NJJMJPJC_00032	gene	432				
+NJJMJPJC_00032	CDS	432				hypothetical protein
+NJJMJPJC_00033	gene	171				
+NJJMJPJC_00033	CDS	171				hypothetical protein
+NJJMJPJC_00034	gene	999				
+NJJMJPJC_00034	CDS	999				Zinc-type alcohol dehydrogenase-like protein
+NJJMJPJC_00035	gene	285				
+NJJMJPJC_00035	CDS	285				hypothetical protein
+NJJMJPJC_00036	gene	201				
+NJJMJPJC_00036	CDS	201				hypothetical protein
+NJJMJPJC_00037	gene	720				
+NJJMJPJC_00037	CDS	720				hypothetical protein
+NJJMJPJC_00038	gene	204				
+NJJMJPJC_00038	CDS	204				hypothetical protein
+NJJMJPJC_00039	gene	291				
+NJJMJPJC_00039	CDS	291				hypothetical protein
+NJJMJPJC_00040	gene	324				
+NJJMJPJC_00040	CDS	324				hypothetical protein
+NJJMJPJC_00041	gene	423				
+NJJMJPJC_00041	CDS	423				hypothetical protein
+NJJMJPJC_00042	gene	327				
+NJJMJPJC_00042	CDS	327				hypothetical protein
+NJJMJPJC_00043	gene	246	relB_1			
+NJJMJPJC_00043	CDS	246	relB_1			Antitoxin RelB
+NJJMJPJC_00044	gene	294	relE_1			
+NJJMJPJC_00044	CDS	294	relE_1	3.1.-.-		mRNA interferase RelE
+NJJMJPJC_00045	gene	384				
+NJJMJPJC_00045	CDS	384				hypothetical protein
+NJJMJPJC_00046	gene	432	atpC			
+NJJMJPJC_00046	CDS	432	atpC			ATP synthase epsilon chain
+NJJMJPJC_00047	gene	1398	atpD			
+NJJMJPJC_00047	CDS	1398	atpD	3.6.3.14		ATP synthase subunit beta
+NJJMJPJC_00048	gene	891	atpG			
+NJJMJPJC_00048	CDS	891	atpG			ATP synthase gamma chain
+NJJMJPJC_00049	gene	1575	atpA			
+NJJMJPJC_00049	CDS	1575	atpA	3.6.3.14		ATP synthase subunit alpha
+NJJMJPJC_00050	gene	543	atpH_1			
+NJJMJPJC_00050	CDS	543	atpH_1			ATP synthase subunit delta
+NJJMJPJC_00051	gene	471	atpF			
+NJJMJPJC_00051	CDS	471	atpF			ATP synthase subunit b
+NJJMJPJC_00052	gene	228	atpH_2			
+NJJMJPJC_00052	CDS	228	atpH_2			ATP synthase subunit c
+NJJMJPJC_00053	gene	855	atpB			
+NJJMJPJC_00053	CDS	855	atpB			ATP synthase subunit a
+NJJMJPJC_00054	gene	357				
+NJJMJPJC_00054	CDS	357				hypothetical protein
+NJJMJPJC_00055	gene	669	rsmG			
+NJJMJPJC_00055	CDS	669	rsmG	2.1.1.170		Ribosomal RNA small subunit methyltransferase G
+NJJMJPJC_00056	gene	1908	mnmG			
+NJJMJPJC_00056	CDS	1908	mnmG			tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+NJJMJPJC_00057	gene	76				
+NJJMJPJC_00057	tRNA	76				tRNA-Thr(tgt)
+NJJMJPJC_00058	gene	85				
+NJJMJPJC_00058	tRNA	85				tRNA-Leu(tag)
+NJJMJPJC_00059	gene	85				
+NJJMJPJC_00059	tRNA	85				tRNA-Leu(caa)
+NJJMJPJC_00060	gene	270				
+NJJMJPJC_00060	CDS	270				hypothetical protein
+NJJMJPJC_00061	gene	906	rsmI_1			
+NJJMJPJC_00061	CDS	906	rsmI_1	2.1.1.198		Ribosomal RNA small subunit methyltransferase I
+NJJMJPJC_00062	gene	354				
+NJJMJPJC_00062	CDS	354				hypothetical protein
+NJJMJPJC_00063	gene	606	gmhA			
+NJJMJPJC_00063	CDS	606	gmhA	5.3.1.28		Phosphoheptose isomerase
+NJJMJPJC_00064	gene	660				
+NJJMJPJC_00064	CDS	660				hypothetical protein
+NJJMJPJC_00065	gene	492				
+NJJMJPJC_00065	CDS	492				hypothetical protein
+NJJMJPJC_00066	gene	1317				
+NJJMJPJC_00066	CDS	1317				hypothetical protein
+NJJMJPJC_00067	gene	753	rsmE			
+NJJMJPJC_00067	CDS	753	rsmE	2.1.1.193		Ribosomal RNA small subunit methyltransferase E
+NJJMJPJC_00068	gene	1635	mnmC			
+NJJMJPJC_00068	CDS	1635	mnmC	2.1.1.61		tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+NJJMJPJC_00069	gene	2199				
+NJJMJPJC_00069	CDS	2199				hypothetical protein
+NJJMJPJC_00070	gene	1119	asd_2			
+NJJMJPJC_00070	CDS	1119	asd_2	1.2.1.11		Aspartate-semialdehyde dehydrogenase
+NJJMJPJC_00071	gene	1743	ptsI			
+NJJMJPJC_00071	CDS	1743	ptsI	2.7.3.9		Phosphoenolpyruvate-protein phosphotransferase
+NJJMJPJC_00072	gene	267	ptsH			
+NJJMJPJC_00072	CDS	267	ptsH	2.7.11.-		Phosphocarrier protein HPr
+NJJMJPJC_00073	gene	417				
+NJJMJPJC_00073	CDS	417				hypothetical protein
+NJJMJPJC_00074	gene	546	hpt			
+NJJMJPJC_00074	CDS	546	hpt	2.4.2.8		Hypoxanthine-guanine phosphoribosyltransferase
+NJJMJPJC_00075	gene	711	minC			
+NJJMJPJC_00075	CDS	711	minC			septum site-determining protein MinC
+NJJMJPJC_00076	gene	816	minD			
+NJJMJPJC_00076	CDS	816	minD			Septum site-determining protein MinD
+NJJMJPJC_00077	gene	285	minE			
+NJJMJPJC_00077	CDS	285	minE			Cell division topological specificity factor
+NJJMJPJC_00078	gene	1014	ilvC_1			
+NJJMJPJC_00078	CDS	1014	ilvC_1	1.1.1.86		Ketol-acid reductoisomerase
+NJJMJPJC_00079	gene	495	ilvH			
+NJJMJPJC_00079	CDS	495	ilvH	2.2.1.6		Acetolactate synthase isozyme 3 small subunit
+NJJMJPJC_00080	gene	1641	ilvI			
+NJJMJPJC_00080	CDS	1641	ilvI	2.2.1.6		Acetolactate synthase isozyme 3 large subunit
+NJJMJPJC_00081	gene	93				
+NJJMJPJC_00081	CDS	93				hypothetical protein
+NJJMJPJC_00082	gene	441				
+NJJMJPJC_00082	CDS	441				hypothetical protein
+NJJMJPJC_00083	gene	606	sspA			
+NJJMJPJC_00083	CDS	606	sspA			Stringent starvation protein A
+NJJMJPJC_00084	gene	810				
+NJJMJPJC_00084	CDS	810		3.5.4.16		Putative GTP cyclohydrolase 1 type 2
+NJJMJPJC_00085	gene	1146				
+NJJMJPJC_00085	CDS	1146				hypothetical protein
+NJJMJPJC_00086	gene	156				
+NJJMJPJC_00086	CDS	156				hypothetical protein
+NJJMJPJC_00087	gene	570				
+NJJMJPJC_00087	CDS	570				hypothetical protein
+NJJMJPJC_00088	gene	91				
+NJJMJPJC_00088	tRNA	91				tRNA-Leu(taa)
+NJJMJPJC_00089	gene	74				
+NJJMJPJC_00089	tRNA	74				tRNA-Cys(gca)
+NJJMJPJC_00090	gene	1653				
+NJJMJPJC_00090	CDS	1653				hypothetical protein
+NJJMJPJC_00091	gene	76				
+NJJMJPJC_00091	tRNA	76				tRNA-Gly(gcc)
+NJJMJPJC_00092	gene	1362	purA			
+NJJMJPJC_00092	CDS	1362	purA	6.3.4.4		Adenylosuccinate synthetase
+NJJMJPJC_00093	gene	354				
+NJJMJPJC_00093	CDS	354				hypothetical protein
+NJJMJPJC_00094	gene	378				
+NJJMJPJC_00094	CDS	378				hypothetical protein
+NJJMJPJC_00095	gene	828	dapD			
+NJJMJPJC_00095	CDS	828	dapD	2.3.1.117		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase
+NJJMJPJC_00096	gene	360	ssrA			
+NJJMJPJC_00096	tmRNA	360	ssrA			transfer-messenger RNA, SsrA
+NJJMJPJC_00097	gene	264				
+NJJMJPJC_00097	CDS	264				hypothetical protein
+NJJMJPJC_00098	gene	126				
+NJJMJPJC_00098	CDS	126				hypothetical protein
+NJJMJPJC_00099	gene	492				
+NJJMJPJC_00099	CDS	492				hypothetical protein
+NJJMJPJC_00100	gene	183				
+NJJMJPJC_00100	CDS	183				hypothetical protein
+NJJMJPJC_00101	gene	231				
+NJJMJPJC_00101	CDS	231				hypothetical protein
+NJJMJPJC_00102	gene	756				
+NJJMJPJC_00102	CDS	756				hypothetical protein
+NJJMJPJC_00103	gene	999				
+NJJMJPJC_00103	CDS	999				hypothetical protein
+NJJMJPJC_00104	gene	300				
+NJJMJPJC_00104	CDS	300				hypothetical protein
+NJJMJPJC_00105	gene	534	ppa			
+NJJMJPJC_00105	CDS	534	ppa	3.6.1.1		Inorganic pyrophosphatase
+NJJMJPJC_00106	gene	1248	glyA2			
+NJJMJPJC_00106	CDS	1248	glyA2	2.1.2.1		Serine hydroxymethyltransferase 2
+NJJMJPJC_00107	gene	681	rpiA			
+NJJMJPJC_00107	CDS	681	rpiA	5.3.1.6		Ribose-5-phosphate isomerase A
+NJJMJPJC_00108	gene	510				
+NJJMJPJC_00108	CDS	510				hypothetical protein
+NJJMJPJC_00109	gene	642	nth			
+NJJMJPJC_00109	CDS	642	nth	4.2.99.18		Endonuclease III
+NJJMJPJC_00110	gene	1416	mucD			
+NJJMJPJC_00110	CDS	1416	mucD	3.4.21.107		putative periplasmic serine endoprotease DegP-like precursor
+NJJMJPJC_00111	gene	1086	nagZ			
+NJJMJPJC_00111	CDS	1086	nagZ	3.2.1.52		Beta-hexosaminidase
+NJJMJPJC_00112	gene	1719	argS			
+NJJMJPJC_00112	CDS	1719	argS	6.1.1.19		Arginine--tRNA ligase
+NJJMJPJC_00113	gene	360				
+NJJMJPJC_00113	CDS	360				hypothetical protein
+NJJMJPJC_00114	gene	417				
+NJJMJPJC_00114	CDS	417				hypothetical protein
+NJJMJPJC_00115	gene	1314	folC			
+NJJMJPJC_00115	CDS	1314	folC			Bifunctional protein FolC
+NJJMJPJC_00116	gene	678				
+NJJMJPJC_00116	CDS	678				hypothetical protein
+NJJMJPJC_00117	gene	108				
+NJJMJPJC_00117	CDS	108				hypothetical protein
+NJJMJPJC_00118	gene	489				
+NJJMJPJC_00118	CDS	489				hypothetical protein
+NJJMJPJC_00119	gene	1452	purF			
+NJJMJPJC_00119	CDS	1452	purF	2.4.2.14		Amidophosphoribosyltransferase
+NJJMJPJC_00120	gene	423	nudL			
+NJJMJPJC_00120	CDS	423	nudL			putative Nudix hydrolase NudL
+NJJMJPJC_00121	gene	312	grxD			
+NJJMJPJC_00121	CDS	312	grxD			Glutaredoxin-4
+NJJMJPJC_00122	gene	693				
+NJJMJPJC_00122	CDS	693				hypothetical protein
+NJJMJPJC_00123	gene	585	purN			
+NJJMJPJC_00123	CDS	585	purN	2.1.2.2		Phosphoribosylglycinamide formyltransferase
+NJJMJPJC_00124	gene	840				
+NJJMJPJC_00124	CDS	840				hypothetical protein
+NJJMJPJC_00125	gene	2739	polA			
+NJJMJPJC_00125	CDS	2739	polA	2.7.7.7		DNA polymerase I
+NJJMJPJC_00126	gene	762	tpiA			
+NJJMJPJC_00126	CDS	762	tpiA	5.3.1.1		Triosephosphate isomerase
+NJJMJPJC_00127	gene	795				
+NJJMJPJC_00127	CDS	795				hypothetical protein
+NJJMJPJC_00128	gene	87				
+NJJMJPJC_00128	tRNA	87				tRNA-Leu(gag)
+NJJMJPJC_00129	gene	177				
+NJJMJPJC_00129	CDS	177				hypothetical protein
+NJJMJPJC_00130	gene	150				
+NJJMJPJC_00130	CDS	150				hypothetical protein
+NJJMJPJC_00131	gene	105				
+NJJMJPJC_00131	CDS	105				hypothetical protein
+NJJMJPJC_00132	gene	357	ndhC			
+NJJMJPJC_00132	CDS	357	ndhC	1.6.5.-		NAD(P)H-quinone oxidoreductase subunit 3
+NJJMJPJC_00133	gene	480	nuoB			
+NJJMJPJC_00133	CDS	480	nuoB	1.6.99.5		NADH-quinone oxidoreductase subunit B
+NJJMJPJC_00134	gene	594	nuoC1			
+NJJMJPJC_00134	CDS	594	nuoC1	1.6.99.5		NADH-quinone oxidoreductase subunit C 1
+NJJMJPJC_00135	gene	1254	nuoD			
+NJJMJPJC_00135	CDS	1254	nuoD	1.6.99.5		NADH-quinone oxidoreductase subunit D
+NJJMJPJC_00136	gene	474	nqo2			
+NJJMJPJC_00136	CDS	474	nqo2	1.6.99.5		NADH-quinone oxidoreductase subunit 2
+NJJMJPJC_00137	gene	1302	nqo1			
+NJJMJPJC_00137	CDS	1302	nqo1	1.6.99.5		NADH-quinone oxidoreductase subunit 1
+NJJMJPJC_00138	gene	2277	nqo3			
+NJJMJPJC_00138	CDS	2277	nqo3	1.6.99.5		NADH-quinone oxidoreductase chain 3
+NJJMJPJC_00139	gene	1041	nuoH			
+NJJMJPJC_00139	CDS	1041	nuoH	1.6.99.5		NADH-quinone oxidoreductase subunit H
+NJJMJPJC_00140	gene	522	nuoI			
+NJJMJPJC_00140	CDS	522	nuoI	1.6.99.5		NADH-quinone oxidoreductase subunit I
+NJJMJPJC_00141	gene	708				
+NJJMJPJC_00141	CDS	708				hypothetical protein
+NJJMJPJC_00142	gene	309	nuoK			
+NJJMJPJC_00142	CDS	309	nuoK	1.6.99.5		NADH-quinone oxidoreductase subunit K
+NJJMJPJC_00143	gene	2037	ndhB			
+NJJMJPJC_00143	CDS	2037	ndhB	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit 2, chloroplastic
+NJJMJPJC_00144	gene	1494	ndhD1			
+NJJMJPJC_00144	CDS	1494	ndhD1	1.6.5.-		NAD(P)H-quinone oxidoreductase chain 4 1
+NJJMJPJC_00145	gene	1521	nuoN			
+NJJMJPJC_00145	CDS	1521	nuoN	1.6.99.5		NADH-quinone oxidoreductase subunit N
+NJJMJPJC_00146	gene	738	lptB			
+NJJMJPJC_00146	CDS	738	lptB	3.6.3.-		Lipopolysaccharide export system ATP-binding protein LptB
+NJJMJPJC_00147	gene	303				
+NJJMJPJC_00147	CDS	303				hypothetical protein
+NJJMJPJC_00148	gene	384				
+NJJMJPJC_00148	CDS	384				hypothetical protein
+NJJMJPJC_00149	gene	555	kdsC			
+NJJMJPJC_00149	CDS	555	kdsC	3.1.3.45		3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+NJJMJPJC_00150	gene	987	kdsD			
+NJJMJPJC_00150	CDS	987	kdsD	5.3.1.13		Arabinose 5-phosphate isomerase KdsD
+NJJMJPJC_00151	gene	1323	aroA			
+NJJMJPJC_00151	CDS	1323	aroA	2.5.1.19		3-phosphoshikimate 1-carboxyvinyltransferase
+NJJMJPJC_00152	gene	1161				
+NJJMJPJC_00152	CDS	1161				hypothetical protein
+NJJMJPJC_00153	gene	2580	clpB			
+NJJMJPJC_00153	CDS	2580	clpB			Chaperone protein ClpB
+NJJMJPJC_00154	gene	411	apxIB			
+NJJMJPJC_00154	CDS	411	apxIB			Toxin RTX-I translocation ATP-binding protein
+NJJMJPJC_00155	gene	1173				
+NJJMJPJC_00155	CDS	1173		3.6.3.-		Putative multidrug export ATP-binding/permease protein
+NJJMJPJC_00156	gene	2001				
+NJJMJPJC_00156	CDS	2001				hypothetical protein
+NJJMJPJC_00157	gene	204				
+NJJMJPJC_00157	CDS	204				hypothetical protein
+NJJMJPJC_00158	gene	153				
+NJJMJPJC_00158	CDS	153				hypothetical protein
+NJJMJPJC_00159	gene	153				
+NJJMJPJC_00159	CDS	153				hypothetical protein
+NJJMJPJC_00160	gene	1299				
+NJJMJPJC_00160	CDS	1299				hypothetical protein
+NJJMJPJC_00161	gene	567	rmlC			
+NJJMJPJC_00161	CDS	567	rmlC	5.1.3.13		dTDP-4-dehydrorhamnose 3,5-epimerase
+NJJMJPJC_00162	gene	1017	rfbB			
+NJJMJPJC_00162	CDS	1017	rfbB	4.2.1.46		dTDP-glucose 4,6-dehydratase
+NJJMJPJC_00163	gene	258				
+NJJMJPJC_00163	CDS	258				hypothetical protein
+NJJMJPJC_00164	gene	951	rihA			
+NJJMJPJC_00164	CDS	951	rihA	3.2.-.-		Pyrimidine-specific ribonucleoside hydrolase RihA
+NJJMJPJC_00165	gene	2760	secA			
+NJJMJPJC_00165	CDS	2760	secA			Protein translocase subunit SecA
+NJJMJPJC_00166	gene	546	yajL			
+NJJMJPJC_00166	CDS	546	yajL			Chaperone protein YajL
+NJJMJPJC_00167	gene	429	pasT			
+NJJMJPJC_00167	CDS	429	pasT			Persistence and stress-resistance toxin PasT
+NJJMJPJC_00168	gene	291	pasI			
+NJJMJPJC_00168	CDS	291	pasI			Persistence and stress-resistance antitoxin PasI
+NJJMJPJC_00169	gene	591	pth			
+NJJMJPJC_00169	CDS	591	pth	3.1.1.29		Peptidyl-tRNA hydrolase
+NJJMJPJC_00170	gene	798				
+NJJMJPJC_00170	CDS	798		2.1.1.-		putative tRNA/rRNA methyltransferase
+NJJMJPJC_00171	gene	801	suhB			
+NJJMJPJC_00171	CDS	801	suhB	3.1.3.25		Inositol-1-monophosphatase
+NJJMJPJC_00172	gene	204	cspA			
+NJJMJPJC_00172	CDS	204	cspA			Cold shock-like protein CspA
+NJJMJPJC_00173	gene	1839	btuD_1			
+NJJMJPJC_00173	CDS	1839	btuD_1	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+NJJMJPJC_00174	gene	621				
+NJJMJPJC_00174	CDS	621				hypothetical protein
+NJJMJPJC_00175	gene	1008				
+NJJMJPJC_00175	CDS	1008				hypothetical protein
+NJJMJPJC_00176	gene	1968	speA			
+NJJMJPJC_00176	CDS	1968	speA	4.1.1.19		Biosynthetic arginine decarboxylase
+NJJMJPJC_00177	gene	918	speB			
+NJJMJPJC_00177	CDS	918	speB	3.5.3.11		Agmatinase
+NJJMJPJC_00178	gene	264	rpsP			
+NJJMJPJC_00178	CDS	264	rpsP			30S ribosomal protein S16
+NJJMJPJC_00179	gene	513	rimM			
+NJJMJPJC_00179	CDS	513	rimM			Ribosome maturation factor RimM
+NJJMJPJC_00180	gene	273	trmD_1			
+NJJMJPJC_00180	CDS	273	trmD_1	2.1.1.228		tRNA (guanine-N(1)-)-methyltransferase
+NJJMJPJC_00181	gene	420	trmD_2			
+NJJMJPJC_00181	CDS	420	trmD_2	2.1.1.228		tRNA (guanine-N(1)-)-methyltransferase
+NJJMJPJC_00182	gene	378	rplS			
+NJJMJPJC_00182	CDS	378	rplS			50S ribosomal protein L19
+NJJMJPJC_00183	gene	1113	proB			
+NJJMJPJC_00183	CDS	1113	proB	2.7.2.11		Glutamate 5-kinase
+NJJMJPJC_00184	gene	240	rpsU			
+NJJMJPJC_00184	CDS	240	rpsU			30S ribosomal protein S21
+NJJMJPJC_00185	gene	1845	dnaG			
+NJJMJPJC_00185	CDS	1845	dnaG			DNA primase
+NJJMJPJC_00186	gene	1959	rpoD			
+NJJMJPJC_00186	CDS	1959	rpoD			RNA polymerase sigma factor RpoD
+NJJMJPJC_00187	gene	366				
+NJJMJPJC_00187	CDS	366				hypothetical protein
+NJJMJPJC_00188	gene	1317	hom			
+NJJMJPJC_00188	CDS	1317	hom	1.1.1.3		Homoserine dehydrogenase
+NJJMJPJC_00189	gene	819				
+NJJMJPJC_00189	CDS	819				hypothetical protein
+NJJMJPJC_00190	gene	585	nudF			
+NJJMJPJC_00190	CDS	585	nudF	3.6.1.13		ADP-ribose pyrophosphatase
+NJJMJPJC_00191	gene	786	ugpQ			
+NJJMJPJC_00191	CDS	786	ugpQ	3.1.4.46		Glycerophosphoryl diester phosphodiesterase
+NJJMJPJC_00192	gene	1329	ugpB			
+NJJMJPJC_00192	CDS	1329	ugpB			sn-glycerol-3-phosphate-binding periplasmic protein UgpB precursor
+NJJMJPJC_00193	gene	885	ugpA			
+NJJMJPJC_00193	CDS	885	ugpA			sn-glycerol-3-phosphate transport system permease protein UgpA
+NJJMJPJC_00194	gene	843	araQ			
+NJJMJPJC_00194	CDS	843	araQ			L-arabinose transport system permease protein AraQ
+NJJMJPJC_00195	gene	1080	ugpC			
+NJJMJPJC_00195	CDS	1080	ugpC	3.6.3.20		sn-glycerol-3-phosphate import ATP-binding protein UgpC
+NJJMJPJC_00196	gene	828	czcD			
+NJJMJPJC_00196	CDS	828	czcD			Cadmium, cobalt and zinc/H(+)-K(+) antiporter
+NJJMJPJC_00197	gene	1815	typA			
+NJJMJPJC_00197	CDS	1815	typA			GTP-binding protein TypA/BipA
+NJJMJPJC_00198	gene	78				
+NJJMJPJC_00198	tRNA	78				tRNA-Pro(tgg)
+NJJMJPJC_00199	gene	77				
+NJJMJPJC_00199	tRNA	77				tRNA-Arg(tct)
+NJJMJPJC_00200	gene	76				
+NJJMJPJC_00200	tRNA	76				tRNA-His(gtg)
+NJJMJPJC_00201	gene	1347	dgt			
+NJJMJPJC_00201	CDS	1347	dgt	3.1.5.1		Deoxyguanosinetriphosphate triphosphohydrolase
+NJJMJPJC_00202	gene	1254	lysC_2			
+NJJMJPJC_00202	CDS	1254	lysC_2	2.7.2.4		Aspartokinase
+NJJMJPJC_00203	gene	735				
+NJJMJPJC_00203	CDS	735		1.11.1.15		Hybrid peroxiredoxin hyPrx5
+NJJMJPJC_00204	gene	1389	pdhD			
+NJJMJPJC_00204	CDS	1389	pdhD	1.8.1.4		Dihydrolipoyl dehydrogenase
+NJJMJPJC_00205	gene	3951				
+NJJMJPJC_00205	CDS	3951				hypothetical protein
+NJJMJPJC_00206	gene	414	hslR			
+NJJMJPJC_00206	CDS	414	hslR			Heat shock protein 15
+NJJMJPJC_00207	gene	543	orn			
+NJJMJPJC_00207	CDS	543	orn	3.1.-.-		Oligoribonuclease
+NJJMJPJC_00208	gene	1827	aspS			
+NJJMJPJC_00208	CDS	1827	aspS	6.1.1.12		Aspartate--tRNA ligase
+NJJMJPJC_00209	gene	195				
+NJJMJPJC_00209	CDS	195				hypothetical protein
+NJJMJPJC_00210	gene	276	rpsT			
+NJJMJPJC_00210	CDS	276	rpsT			30S ribosomal protein S20
+NJJMJPJC_00211	gene	756				
+NJJMJPJC_00211	CDS	756				hypothetical protein
+NJJMJPJC_00212	gene	882	htrB_2			
+NJJMJPJC_00212	CDS	882	htrB_2	2.3.1.-		Lipid A biosynthesis lauroyl acyltransferase
+NJJMJPJC_00213	gene	1152	metK			
+NJJMJPJC_00213	CDS	1152	metK	2.5.1.6		S-adenosylmethionine synthase
+NJJMJPJC_00214	gene	996				
+NJJMJPJC_00214	CDS	996				hypothetical protein
+NJJMJPJC_00215	gene	702	pcs_1			
+NJJMJPJC_00215	CDS	702	pcs_1	2.7.8.24		Phosphatidylcholine synthase
+NJJMJPJC_00216	gene	144				
+NJJMJPJC_00216	CDS	144				hypothetical protein
+NJJMJPJC_00217	gene	837	serB			
+NJJMJPJC_00217	CDS	837	serB	3.1.3.3		Phosphoserine phosphatase
+NJJMJPJC_00218	gene	288	groS			
+NJJMJPJC_00218	CDS	288	groS			10 kDa chaperonin
+NJJMJPJC_00219	gene	1656	groL			
+NJJMJPJC_00219	CDS	1656	groL			60 kDa chaperonin
+NJJMJPJC_00220	gene	426				
+NJJMJPJC_00220	CDS	426				hypothetical protein
+NJJMJPJC_00221	gene	729	pdxJ			
+NJJMJPJC_00221	CDS	729	pdxJ	2.6.99.2		Pyridoxine 5'-phosphate synthase
+NJJMJPJC_00222	gene	723	recO			
+NJJMJPJC_00222	CDS	723	recO			DNA repair protein RecO
+NJJMJPJC_00223	gene	1317				
+NJJMJPJC_00223	CDS	1317				hypothetical protein
+NJJMJPJC_00224	gene	465				
+NJJMJPJC_00224	CDS	465				hypothetical protein
+NJJMJPJC_00225	gene	453				
+NJJMJPJC_00225	CDS	453				hypothetical protein
+NJJMJPJC_00226	gene	414				
+NJJMJPJC_00226	CDS	414				hypothetical protein
+NJJMJPJC_00227	gene	936	cysK			
+NJJMJPJC_00227	CDS	936	cysK	2.5.1.47		Cysteine synthase
+NJJMJPJC_00228	gene	534				
+NJJMJPJC_00228	CDS	534				hypothetical protein
+NJJMJPJC_00229	gene	1350	sad			
+NJJMJPJC_00229	CDS	1350	sad	1.2.1.16		Succinate semialdehyde dehydrogenase [NAD(P)+] Sad
+NJJMJPJC_00230	gene	1005				
+NJJMJPJC_00230	CDS	1005				hypothetical protein
+NJJMJPJC_00231	gene	1710	recJ			
+NJJMJPJC_00231	CDS	1710	recJ	3.1.-.-		Single-stranded-DNA-specific exonuclease RecJ
+NJJMJPJC_00232	gene	75				
+NJJMJPJC_00232	tRNA	75				tRNA-Lys(ttt)
+NJJMJPJC_00233	gene	789	carC			
+NJJMJPJC_00233	CDS	789	carC	3.7.1.13		2-hydroxy-6-oxo-6-(2'-aminophenyl)hexa-2,4-dienoic acid hydrolase
+NJJMJPJC_00234	gene	76				
+NJJMJPJC_00234	tRNA	76				tRNA-Met(cat)
+NJJMJPJC_00235	gene	618				
+NJJMJPJC_00235	CDS	618				hypothetical protein
+NJJMJPJC_00236	gene	1380	hcaB			
+NJJMJPJC_00236	CDS	1380	hcaB	1.3.1.87		3-phenylpropionate-dihydrodiol/cinnamic acid-dihydrodiol dehydrogenase
+NJJMJPJC_00237	gene	1452	trkA			
+NJJMJPJC_00237	CDS	1452	trkA			Trk system potassium uptake protein TrkA
+NJJMJPJC_00238	gene	966	rfaE			
+NJJMJPJC_00238	CDS	966	rfaE	2.7.1.167		D-beta-D-heptose 7-phosphate kinase
+NJJMJPJC_00239	gene	771	pyrF			
+NJJMJPJC_00239	CDS	771	pyrF	4.1.1.23		Orotidine 5'-phosphate decarboxylase
+NJJMJPJC_00240	gene	1203				
+NJJMJPJC_00240	CDS	1203				hypothetical protein
+NJJMJPJC_00241	gene	309				
+NJJMJPJC_00241	CDS	309				hypothetical protein
+NJJMJPJC_00242	gene	921	ilvE			
+NJJMJPJC_00242	CDS	921	ilvE	2.6.1.42		Branched-chain-amino-acid aminotransferase
+NJJMJPJC_00243	gene	1068	rfaF			
+NJJMJPJC_00243	CDS	1068	rfaF	2.-.-.-		ADP-heptose--LPS heptosyltransferase 2
+NJJMJPJC_00244	gene	630	gmk			
+NJJMJPJC_00244	CDS	630	gmk	2.7.4.8		Guanylate kinase
+NJJMJPJC_00245	gene	201	rpoZ			
+NJJMJPJC_00245	CDS	201	rpoZ	2.7.7.6		DNA-directed RNA polymerase subunit omega
+NJJMJPJC_00246	gene	1731	spoT			
+NJJMJPJC_00246	CDS	1731	spoT			Bifunctional (p)ppGpp synthase/hydrolase SpoT
+NJJMJPJC_00247	gene	450				
+NJJMJPJC_00247	CDS	450				hypothetical protein
+NJJMJPJC_00248	gene	291				
+NJJMJPJC_00248	CDS	291				hypothetical protein
+NJJMJPJC_00249	gene	546	lipB			
+NJJMJPJC_00249	CDS	546	lipB	2.3.1.181		Octanoyltransferase
+NJJMJPJC_00250	gene	957	lipA			
+NJJMJPJC_00250	CDS	957	lipA	2.8.1.8		Lipoyl synthase
+NJJMJPJC_00251	gene	1374	ffh			
+NJJMJPJC_00251	CDS	1374	ffh			Signal recognition particle protein
+NJJMJPJC_00252	gene	2055	lip-1_1			
+NJJMJPJC_00252	CDS	2055	lip-1_1	3.1.1.3		Lipase 1 precursor
+NJJMJPJC_00253	gene	1485	ubiD			
+NJJMJPJC_00253	CDS	1485	ubiD	4.1.1.-		3-octaprenyl-4-hydroxybenzoate carboxy-lyase
+NJJMJPJC_00254	gene	1020	queA			
+NJJMJPJC_00254	CDS	1020	queA	2.4.99.17		S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+NJJMJPJC_00255	gene	450	aroQ			
+NJJMJPJC_00255	CDS	450	aroQ	4.2.1.10		3-dehydroquinate dehydratase
+NJJMJPJC_00256	gene	504	accB			
+NJJMJPJC_00256	CDS	504	accB			Biotin carboxyl carrier protein of acetyl-CoA carboxylase
+NJJMJPJC_00257	gene	1353	accC			
+NJJMJPJC_00257	CDS	1353	accC	6.3.4.14		Biotin carboxylase
+NJJMJPJC_00258	gene	900	prmA			
+NJJMJPJC_00258	CDS	900	prmA	2.1.1.-		Ribosomal protein L11 methyltransferase
+NJJMJPJC_00259	gene	252				
+NJJMJPJC_00259	CDS	252				hypothetical protein
+NJJMJPJC_00260	gene	156				
+NJJMJPJC_00260	CDS	156				hypothetical protein
+NJJMJPJC_00261	gene	180	argA			
+NJJMJPJC_00261	CDS	180	argA	2.3.1.1		Amino-acid acetyltransferase
+NJJMJPJC_00262	gene	2262				
+NJJMJPJC_00262	CDS	2262				hypothetical protein
+NJJMJPJC_00263	gene	738				
+NJJMJPJC_00263	CDS	738				hypothetical protein
+NJJMJPJC_00264	gene	864	purC			
+NJJMJPJC_00264	CDS	864	purC	6.3.2.6		Phosphoribosylaminoimidazole-succinocarboxamide synthase
+NJJMJPJC_00265	gene	825	murI			
+NJJMJPJC_00265	CDS	825	murI	5.1.1.3		Glutamate racemase
+NJJMJPJC_00266	gene	1764	aceK			
+NJJMJPJC_00266	CDS	1764	aceK	2.7.11.5		Isocitrate dehydrogenase kinase/phosphatase
+NJJMJPJC_00267	gene	759	grpE			
+NJJMJPJC_00267	CDS	759	grpE			Protein GrpE
+NJJMJPJC_00268	gene	1959	dnaK			
+NJJMJPJC_00268	CDS	1959	dnaK			Chaperone protein DnaK
+NJJMJPJC_00269	gene	468	bfr_1			
+NJJMJPJC_00269	CDS	468	bfr_1	1.16.3.1		Bacterioferritin
+NJJMJPJC_00270	gene	462	bfr_2			
+NJJMJPJC_00270	CDS	462	bfr_2	1.16.3.1		Bacterioferritin
+NJJMJPJC_00271	gene	207				
+NJJMJPJC_00271	CDS	207				hypothetical protein
+NJJMJPJC_00272	gene	231				
+NJJMJPJC_00272	CDS	231				hypothetical protein
+NJJMJPJC_00273	gene	477	greA			
+NJJMJPJC_00273	CDS	477	greA			Transcription elongation factor GreA
+NJJMJPJC_00274	gene	189				
+NJJMJPJC_00274	CDS	189				hypothetical protein
+NJJMJPJC_00275	gene	123				
+NJJMJPJC_00275	CDS	123				hypothetical protein
+NJJMJPJC_00276	gene	96				
+NJJMJPJC_00276	CDS	96				hypothetical protein
+NJJMJPJC_00277	gene	507				
+NJJMJPJC_00277	CDS	507				hypothetical protein
+NJJMJPJC_00278	gene	516				
+NJJMJPJC_00278	CDS	516				hypothetical protein
+NJJMJPJC_00279	gene	903	ygfZ			
+NJJMJPJC_00279	CDS	903	ygfZ			tRNA-modifying protein YgfZ
+NJJMJPJC_00280	gene	831	metF			
+NJJMJPJC_00280	CDS	831	metF	1.5.1.20		5,10-methylenetetrahydrofolate reductase
+NJJMJPJC_00281	gene	1641	metG			
+NJJMJPJC_00281	CDS	1641	metG	6.1.1.10		Methionine--tRNA ligase
+NJJMJPJC_00282	gene	258				
+NJJMJPJC_00282	CDS	258				hypothetical protein
+NJJMJPJC_00283	gene	2325	feoB			
+NJJMJPJC_00283	CDS	2325	feoB			Ferrous iron transport protein B
+NJJMJPJC_00284	gene	228	feoA			
+NJJMJPJC_00284	CDS	228	feoA			Ferrous iron transport protein A
+NJJMJPJC_00285	gene	1410	gltD			
+NJJMJPJC_00285	CDS	1410	gltD	1.4.1.13		Glutamate synthase [NADPH] small chain
+NJJMJPJC_00286	gene	4455	gltB			
+NJJMJPJC_00286	CDS	4455	gltB	1.4.1.13		Glutamate synthase [NADPH] large chain precursor
+NJJMJPJC_00287	gene	1911	htpG			
+NJJMJPJC_00287	CDS	1911	htpG			Chaperone protein HtpG
+NJJMJPJC_00288	gene	744	rlmB			
+NJJMJPJC_00288	CDS	744	rlmB	2.1.1.185		23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+NJJMJPJC_00289	gene	873	kdsA			
+NJJMJPJC_00289	CDS	873	kdsA	2.5.1.55		2-dehydro-3-deoxyphosphooctonate aldolase
+NJJMJPJC_00290	gene	1689	pyrG			
+NJJMJPJC_00290	CDS	1689	pyrG	6.3.4.2		CTP synthase
+NJJMJPJC_00291	gene	426				
+NJJMJPJC_00291	CDS	426				hypothetical protein
+NJJMJPJC_00292	gene	195				
+NJJMJPJC_00292	CDS	195				hypothetical protein
+NJJMJPJC_00293	gene	888				
+NJJMJPJC_00293	CDS	888				hypothetical protein
+NJJMJPJC_00294	gene	93				
+NJJMJPJC_00294	tRNA	93				tRNA-Ser(gct)
+NJJMJPJC_00295	gene	77				
+NJJMJPJC_00295	tRNA	77				tRNA-Met(cat)
+NJJMJPJC_00296	gene	76				
+NJJMJPJC_00296	tRNA	76				tRNA-Phe(gaa)
+NJJMJPJC_00297	gene	552				
+NJJMJPJC_00297	CDS	552				hypothetical protein
+NJJMJPJC_00298	gene	2478	fadE			
+NJJMJPJC_00298	CDS	2478	fadE	1.3.99.-		Acyl-coenzyme A dehydrogenase
+NJJMJPJC_00299	gene	2364	fadN			
+NJJMJPJC_00299	CDS	2364	fadN	1.1.1.35		putative 3-hydroxyacyl-CoA dehydrogenase
+NJJMJPJC_00300	gene	1200	fadA			
+NJJMJPJC_00300	CDS	1200	fadA	2.3.1.16		3-ketoacyl-CoA thiolase
+NJJMJPJC_00301	gene	549				
+NJJMJPJC_00301	CDS	549				hypothetical protein
+NJJMJPJC_00302	gene	897				
+NJJMJPJC_00302	CDS	897				hypothetical protein
+NJJMJPJC_00303	gene	519				
+NJJMJPJC_00303	CDS	519				hypothetical protein
+NJJMJPJC_00304	gene	1083	prfA			
+NJJMJPJC_00304	CDS	1083	prfA			Peptide chain release factor 1
+NJJMJPJC_00305	gene	240				
+NJJMJPJC_00305	CDS	240				hypothetical protein
+NJJMJPJC_00306	gene	3888				
+NJJMJPJC_00306	CDS	3888				hypothetical protein
+NJJMJPJC_00307	gene	417				
+NJJMJPJC_00307	CDS	417				hypothetical protein
+NJJMJPJC_00308	gene	126				
+NJJMJPJC_00308	CDS	126				hypothetical protein
+NJJMJPJC_00309	gene	90				
+NJJMJPJC_00309	CDS	90				hypothetical protein
+NJJMJPJC_00310	gene	243				
+NJJMJPJC_00310	CDS	243				hypothetical protein
+NJJMJPJC_00311	gene	222	adaB			
+NJJMJPJC_00311	CDS	222	adaB	2.1.1.63		Methylated-DNA--protein-cysteine methyltransferase, inducible
+NJJMJPJC_00312	gene	324				
+NJJMJPJC_00312	CDS	324				hypothetical protein
+NJJMJPJC_00313	gene	258				
+NJJMJPJC_00313	CDS	258				hypothetical protein
+NJJMJPJC_00314	gene	76				
+NJJMJPJC_00314	tRNA	76				tRNA-Ala(ggc)
+NJJMJPJC_00315	gene	225				
+NJJMJPJC_00315	CDS	225				hypothetical protein
+NJJMJPJC_00316	gene	1497	hdc			
+NJJMJPJC_00316	CDS	1497	hdc	4.1.1.22		Histidine decarboxylase
+NJJMJPJC_00317	gene	1086	aroC			
+NJJMJPJC_00317	CDS	1086	aroC	4.2.3.5		Chorismate synthase
+NJJMJPJC_00318	gene	768	xthA			
+NJJMJPJC_00318	CDS	768	xthA	3.1.11.2		Exodeoxyribonuclease III
+NJJMJPJC_00319	gene	75				
+NJJMJPJC_00319	tRNA	75				tRNA-Arg(cct)
+NJJMJPJC_00320	gene	975	ispB			
+NJJMJPJC_00320	CDS	975	ispB	2.5.1.90		Octaprenyl-diphosphate synthase
+NJJMJPJC_00321	gene	1092	leuB			
+NJJMJPJC_00321	CDS	1092	leuB	1.1.1.85		3-isopropylmalate dehydrogenase
+NJJMJPJC_00322	gene	2097	pnp			
+NJJMJPJC_00322	CDS	2097	pnp	2.7.7.8		Polyribonucleotide nucleotidyltransferase
+NJJMJPJC_00323	gene	270	rpsO			
+NJJMJPJC_00323	CDS	270	rpsO			30S ribosomal protein S15
+NJJMJPJC_00324	gene	894	truB			
+NJJMJPJC_00324	CDS	894	truB	5.4.99.25		tRNA pseudouridine synthase B
+NJJMJPJC_00325	gene	702				
+NJJMJPJC_00325	CDS	702				hypothetical protein
+NJJMJPJC_00326	gene	1080				
+NJJMJPJC_00326	CDS	1080				hypothetical protein
+NJJMJPJC_00327	gene	921	miaA			
+NJJMJPJC_00327	CDS	921	miaA	2.5.1.75		tRNA dimethylallyltransferase
+NJJMJPJC_00328	gene	1845	mutL			
+NJJMJPJC_00328	CDS	1845	mutL			DNA mismatch repair protein MutL
+NJJMJPJC_00329	gene	639	yghB			
+NJJMJPJC_00329	CDS	639	yghB			Inner membrane protein YghB
+NJJMJPJC_00330	gene	936	secF			
+NJJMJPJC_00330	CDS	936	secF			Protein-export membrane protein SecF
+NJJMJPJC_00331	gene	1845	secD			
+NJJMJPJC_00331	CDS	1845	secD			Protein translocase subunit SecD
+NJJMJPJC_00332	gene	330				
+NJJMJPJC_00332	CDS	330				hypothetical protein
+NJJMJPJC_00333	gene	477	yqgF			
+NJJMJPJC_00333	CDS	477	yqgF	3.1.-.-		Putative Holliday junction resolvase
+NJJMJPJC_00334	gene	573				
+NJJMJPJC_00334	CDS	573				hypothetical protein
+NJJMJPJC_00335	gene	1536	gpmI			
+NJJMJPJC_00335	CDS	1536	gpmI	5.4.2.12		2,3-bisphosphoglycerate-independent phosphoglycerate mutase
+NJJMJPJC_00336	gene	195				
+NJJMJPJC_00336	CDS	195				hypothetical protein
+NJJMJPJC_00337	gene	1551				
+NJJMJPJC_00337	CDS	1551				hypothetical protein
+NJJMJPJC_00338	gene	750	tadA			
+NJJMJPJC_00338	CDS	750	tadA	3.5.4.33		tRNA-specific adenosine deaminase
+NJJMJPJC_00339	gene	765	ruvB_1			
+NJJMJPJC_00339	CDS	765	ruvB_1	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvB
+NJJMJPJC_00340	gene	261	ruvB_2			
+NJJMJPJC_00340	CDS	261	ruvB_2	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvB
+NJJMJPJC_00341	gene	681				
+NJJMJPJC_00341	CDS	681				hypothetical protein
+NJJMJPJC_00342	gene	924	fabD			
+NJJMJPJC_00342	CDS	924	fabD	2.3.1.39		Malonyl CoA-acyl carrier protein transacylase
+NJJMJPJC_00343	gene	741	fabG			
+NJJMJPJC_00343	CDS	741	fabG	1.1.1.100		3-oxoacyl-[acyl-carrier-protein] reductase FabG
+NJJMJPJC_00344	gene	801	gloB			
+NJJMJPJC_00344	CDS	801	gloB	3.1.2.6		Hydroxyacylglutathione hydrolase
+NJJMJPJC_00345	gene	1074	tal			
+NJJMJPJC_00345	CDS	1074	tal	2.2.1.2		Transaldolase
+NJJMJPJC_00346	gene	399				
+NJJMJPJC_00346	CDS	399				hypothetical protein
+NJJMJPJC_00347	gene	420				
+NJJMJPJC_00347	CDS	420				hypothetical protein
+NJJMJPJC_00348	gene	870				
+NJJMJPJC_00348	CDS	870				hypothetical protein
+NJJMJPJC_00349	gene	426				
+NJJMJPJC_00349	CDS	426				hypothetical protein
+NJJMJPJC_00350	gene	618	rlmE			
+NJJMJPJC_00350	CDS	618	rlmE	2.1.1.166		Ribosomal RNA large subunit methyltransferase E
+NJJMJPJC_00351	gene	1944	ftsH			
+NJJMJPJC_00351	CDS	1944	ftsH	3.4.24.-		ATP-dependent zinc metalloprotease FtsH
+NJJMJPJC_00352	gene	77				
+NJJMJPJC_00352	tRNA	77				tRNA-Pro(ggg)
+NJJMJPJC_00353	gene	306	ihfA_1			
+NJJMJPJC_00353	CDS	306	ihfA_1			Integration host factor subunit alpha
+NJJMJPJC_00354	gene	2364	pheT			
+NJJMJPJC_00354	CDS	2364	pheT	6.1.1.20		Phenylalanine--tRNA ligase beta subunit
+NJJMJPJC_00355	gene	990	pheS			
+NJJMJPJC_00355	CDS	990	pheS	6.1.1.20		Phenylalanine--tRNA ligase alpha subunit
+NJJMJPJC_00356	gene	348	rplT			
+NJJMJPJC_00356	CDS	348	rplT			50S ribosomal protein L20
+NJJMJPJC_00357	gene	201	rpmI			
+NJJMJPJC_00357	CDS	201	rpmI			50S ribosomal protein L35
+NJJMJPJC_00358	gene	564	pabA			
+NJJMJPJC_00358	CDS	564	pabA	2.6.1.85		Aminodeoxychorismate/anthranilate synthase component 2
+NJJMJPJC_00359	gene	252	trpD_1			
+NJJMJPJC_00359	CDS	252	trpD_1	2.4.2.18		Anthranilate phosphoribosyltransferase
+NJJMJPJC_00360	gene	444	trpD_2			
+NJJMJPJC_00360	CDS	444	trpD_2	2.4.2.18		Anthranilate phosphoribosyltransferase
+NJJMJPJC_00361	gene	1434	algC			
+NJJMJPJC_00361	CDS	1434	algC	5.4.2.2		Phosphomannomutase/phosphoglucomutase
+NJJMJPJC_00362	gene	600				
+NJJMJPJC_00362	CDS	600				hypothetical protein
+NJJMJPJC_00363	gene	882				
+NJJMJPJC_00363	CDS	882				hypothetical protein
+NJJMJPJC_00364	gene	687	lolD			
+NJJMJPJC_00364	CDS	687	lolD	3.6.3.-		Lipoprotein-releasing system ATP-binding protein LolD
+NJJMJPJC_00365	gene	1269	lolE			
+NJJMJPJC_00365	CDS	1269	lolE			Lipoprotein-releasing system transmembrane protein LolE
+NJJMJPJC_00366	gene	1185	ubiI			
+NJJMJPJC_00366	CDS	1185	ubiI	1.14.13.-		2-octaprenylphenol hydroxylase
+NJJMJPJC_00367	gene	2109	pepO_1			
+NJJMJPJC_00367	CDS	2109	pepO_1	3.4.24.-		Neutral endopeptidase
+NJJMJPJC_00368	gene	1854	pepO_2			
+NJJMJPJC_00368	CDS	1854	pepO_2	3.4.24.-		Neutral endopeptidase
+NJJMJPJC_00369	gene	858				
+NJJMJPJC_00369	CDS	858				hypothetical protein
+NJJMJPJC_00370	gene	882				
+NJJMJPJC_00370	CDS	882				hypothetical protein
+NJJMJPJC_00371	gene	612				
+NJJMJPJC_00371	CDS	612				hypothetical protein
+NJJMJPJC_00372	gene	756	surE			
+NJJMJPJC_00372	CDS	756	surE	3.1.3.5		5'-nucleotidase SurE
+NJJMJPJC_00373	gene	663	pcm_1			
+NJJMJPJC_00373	CDS	663	pcm_1	2.1.1.77		Protein-L-isoaspartate O-methyltransferase
+NJJMJPJC_00374	gene	273				
+NJJMJPJC_00374	CDS	273				hypothetical protein
+NJJMJPJC_00375	gene	594				
+NJJMJPJC_00375	CDS	594				hypothetical protein
+NJJMJPJC_00376	gene	1026				
+NJJMJPJC_00376	CDS	1026				hypothetical protein
+NJJMJPJC_00377	gene	1137				
+NJJMJPJC_00377	CDS	1137				hypothetical protein
+NJJMJPJC_00378	gene	297				
+NJJMJPJC_00378	CDS	297				hypothetical protein
+NJJMJPJC_00379	gene	1236				
+NJJMJPJC_00379	CDS	1236				hypothetical protein
+NJJMJPJC_00380	gene	897				
+NJJMJPJC_00380	CDS	897				hypothetical protein
+NJJMJPJC_00381	gene	312				
+NJJMJPJC_00381	CDS	312				hypothetical protein
+NJJMJPJC_00382	gene	315				
+NJJMJPJC_00382	CDS	315				hypothetical protein
+NJJMJPJC_00383	gene	906	psdht			
+NJJMJPJC_00383	CDS	906	psdht	4.2.1.-		Phenylserine dehydratase
+NJJMJPJC_00384	gene	264				
+NJJMJPJC_00384	CDS	264				hypothetical protein
+NJJMJPJC_00385	gene	297				
+NJJMJPJC_00385	CDS	297				hypothetical protein
+NJJMJPJC_00386	gene	1128				
+NJJMJPJC_00386	CDS	1128				hypothetical protein
+NJJMJPJC_00387	gene	516				
+NJJMJPJC_00387	CDS	516				hypothetical protein
+NJJMJPJC_00388	gene	330	yafQ			
+NJJMJPJC_00388	CDS	330	yafQ	3.1.-.-		mRNA interferase YafQ
+NJJMJPJC_00389	gene	276	dinJ			
+NJJMJPJC_00389	CDS	276	dinJ			Antitoxin DinJ
+NJJMJPJC_00390	gene	426				
+NJJMJPJC_00390	CDS	426				hypothetical protein
+NJJMJPJC_00391	gene	639	paiB			
+NJJMJPJC_00391	CDS	639	paiB			Protease synthase and sporulation protein PAI 2
+NJJMJPJC_00392	gene	312	rpsJ			
+NJJMJPJC_00392	CDS	312	rpsJ			30S ribosomal protein S10
+NJJMJPJC_00393	gene	648	rplC			
+NJJMJPJC_00393	CDS	648	rplC			50S ribosomal protein L3
+NJJMJPJC_00394	gene	621	rplD			
+NJJMJPJC_00394	CDS	621	rplD			50S ribosomal protein L4
+NJJMJPJC_00395	gene	318	rplW			
+NJJMJPJC_00395	CDS	318	rplW			50S ribosomal protein L23
+NJJMJPJC_00396	gene	831	rplB			
+NJJMJPJC_00396	CDS	831	rplB			50S ribosomal protein L2
+NJJMJPJC_00397	gene	276	rpsS			
+NJJMJPJC_00397	CDS	276	rpsS			30S ribosomal protein S19
+NJJMJPJC_00398	gene	330	rplV			
+NJJMJPJC_00398	CDS	330	rplV			50S ribosomal protein L22
+NJJMJPJC_00399	gene	702	rpsC			
+NJJMJPJC_00399	CDS	702	rpsC			30S ribosomal protein S3
+NJJMJPJC_00400	gene	417	rplP			
+NJJMJPJC_00400	CDS	417	rplP			50S ribosomal protein L16
+NJJMJPJC_00401	gene	201	rpmC			
+NJJMJPJC_00401	CDS	201	rpmC			50S ribosomal protein L29
+NJJMJPJC_00402	gene	267	rpsQ			
+NJJMJPJC_00402	CDS	267	rpsQ			30S ribosomal protein S17
+NJJMJPJC_00403	gene	369	rplN			
+NJJMJPJC_00403	CDS	369	rplN			50S ribosomal protein L14
+NJJMJPJC_00404	gene	330	rplX			
+NJJMJPJC_00404	CDS	330	rplX			50S ribosomal protein L24
+NJJMJPJC_00405	gene	540	rplE			
+NJJMJPJC_00405	CDS	540	rplE			50S ribosomal protein L5
+NJJMJPJC_00406	gene	306	rpsN			
+NJJMJPJC_00406	CDS	306	rpsN			30S ribosomal protein S14
+NJJMJPJC_00407	gene	393	rpsH			
+NJJMJPJC_00407	CDS	393	rpsH			30S ribosomal protein S8
+NJJMJPJC_00408	gene	540	rplF			
+NJJMJPJC_00408	CDS	540	rplF			50S ribosomal protein L6
+NJJMJPJC_00409	gene	354	rplR			
+NJJMJPJC_00409	CDS	354	rplR			50S ribosomal protein L18
+NJJMJPJC_00410	gene	516	rpsE			
+NJJMJPJC_00410	CDS	516	rpsE			30S ribosomal protein S5
+NJJMJPJC_00411	gene	453	rpmD			
+NJJMJPJC_00411	CDS	453	rpmD			50S ribosomal protein L30
+NJJMJPJC_00412	gene	432	rplO			
+NJJMJPJC_00412	CDS	432	rplO			50S ribosomal protein L15
+NJJMJPJC_00413	gene	1311	secY			
+NJJMJPJC_00413	CDS	1311	secY			Protein translocase subunit SecY
+NJJMJPJC_00414	gene	219	infA			
+NJJMJPJC_00414	CDS	219	infA			Translation initiation factor IF-1
+NJJMJPJC_00415	gene	366	rpsM			
+NJJMJPJC_00415	CDS	366	rpsM			30S ribosomal protein S13
+NJJMJPJC_00416	gene	393	rpsK			
+NJJMJPJC_00416	CDS	393	rpsK			30S ribosomal protein S11
+NJJMJPJC_00417	gene	624	rpsD			
+NJJMJPJC_00417	CDS	624	rpsD			30S ribosomal protein S4
+NJJMJPJC_00418	gene	984	rpoA			
+NJJMJPJC_00418	CDS	984	rpoA	2.7.7.6		DNA-directed RNA polymerase subunit alpha
+NJJMJPJC_00419	gene	621	rplQ			
+NJJMJPJC_00419	CDS	621	rplQ			50S ribosomal protein L17
+NJJMJPJC_00420	gene	1326	miaB			
+NJJMJPJC_00420	CDS	1326	miaB	2.-.-.-		(Dimethylallyl)adenosine tRNA methylthiotransferase MiaB
+NJJMJPJC_00421	gene	543	tsaE			
+NJJMJPJC_00421	CDS	543	tsaE			tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+NJJMJPJC_00422	gene	1416	amiC			
+NJJMJPJC_00422	CDS	1416	amiC	3.5.1.28		N-acetylmuramoyl-L-alanine amidase AmiC precursor
+NJJMJPJC_00423	gene	678	gph_1			
+NJJMJPJC_00423	CDS	678	gph_1	3.1.3.18		Phosphoglycolate phosphatase
+NJJMJPJC_00424	gene	879	lgt			
+NJJMJPJC_00424	CDS	879	lgt	2.4.99.-		Prolipoprotein diacylglyceryl transferase
+NJJMJPJC_00425	gene	1896	ilvD			
+NJJMJPJC_00425	CDS	1896	ilvD	4.2.1.9		Dihydroxy-acid dehydratase
+NJJMJPJC_00426	gene	495				
+NJJMJPJC_00426	CDS	495				hypothetical protein
+NJJMJPJC_00427	gene	480				
+NJJMJPJC_00427	CDS	480				hypothetical protein
+NJJMJPJC_00428	gene	1581				
+NJJMJPJC_00428	CDS	1581				hypothetical protein
+NJJMJPJC_00429	gene	609	engB			
+NJJMJPJC_00429	CDS	609	engB			putative GTP-binding protein EngB
+NJJMJPJC_00430	gene	1449	cls			
+NJJMJPJC_00430	CDS	1449	cls			Cardiolipin synthase
+NJJMJPJC_00431	gene	1122	ychF			
+NJJMJPJC_00431	CDS	1122	ychF			Ribosome-binding ATPase YchF
+NJJMJPJC_00432	gene	195				
+NJJMJPJC_00432	CDS	195				hypothetical protein
+NJJMJPJC_00433	gene	1125	tgt			
+NJJMJPJC_00433	CDS	1125	tgt	2.4.2.29		Queuine tRNA-ribosyltransferase
+NJJMJPJC_00434	gene	1296				
+NJJMJPJC_00434	CDS	1296				hypothetical protein
+NJJMJPJC_00435	gene	447				
+NJJMJPJC_00435	CDS	447				hypothetical protein
+NJJMJPJC_00436	gene	1218	pncB2			
+NJJMJPJC_00436	CDS	1218	pncB2	6.3.4.21		Nicotinate phosphoribosyltransferase 2
+NJJMJPJC_00437	gene	204				
+NJJMJPJC_00437	CDS	204				hypothetical protein
+NJJMJPJC_00438	gene	582				
+NJJMJPJC_00438	CDS	582				hypothetical protein
+NJJMJPJC_00439	gene	156	rpmG			
+NJJMJPJC_00439	CDS	156	rpmG			50S ribosomal protein L33
+NJJMJPJC_00440	gene	255	rpmB			
+NJJMJPJC_00440	CDS	255	rpmB			50S ribosomal protein L28
+NJJMJPJC_00441	gene	1455	oprM			
+NJJMJPJC_00441	CDS	1455	oprM			Outer membrane protein OprM precursor
+NJJMJPJC_00442	gene	1119	nspC			
+NJJMJPJC_00442	CDS	1119	nspC	4.1.1.96		Carboxynorspermidine/carboxyspermidine decarboxylase
+NJJMJPJC_00443	gene	1287				
+NJJMJPJC_00443	CDS	1287		1.5.1.43		Carboxynorspermidine synthase
+NJJMJPJC_00444	gene	1434	thrC			
+NJJMJPJC_00444	CDS	1434	thrC	4.2.3.1		Threonine synthase
+NJJMJPJC_00445	gene	996	rluD			
+NJJMJPJC_00445	CDS	996	rluD	5.4.99.23		Ribosomal large subunit pseudouridine synthase D
+NJJMJPJC_00446	gene	843	bamD			
+NJJMJPJC_00446	CDS	843	bamD			Outer membrane protein assembly factor BamD precursor
+NJJMJPJC_00447	gene	501	greB			
+NJJMJPJC_00447	CDS	501	greB			Transcription elongation factor GreB
+NJJMJPJC_00448	gene	2001	uvrB			
+NJJMJPJC_00448	CDS	2001	uvrB			UvrABC system protein B
+NJJMJPJC_00449	gene	2070	fadH			
+NJJMJPJC_00449	CDS	2070	fadH	1.3.1.34		2,4-dienoyl-CoA reductase [NADPH]
+NJJMJPJC_00450	gene	264				
+NJJMJPJC_00450	CDS	264				hypothetical protein
+NJJMJPJC_00451	gene	645	cvaA			
+NJJMJPJC_00451	CDS	645	cvaA			Colicin V secretion protein CvaA
+NJJMJPJC_00452	gene	189				
+NJJMJPJC_00452	CDS	189				hypothetical protein
+NJJMJPJC_00453	gene	174				
+NJJMJPJC_00453	CDS	174				hypothetical protein
+NJJMJPJC_00454	gene	450				
+NJJMJPJC_00454	CDS	450				hypothetical protein
+NJJMJPJC_00455	gene	399				
+NJJMJPJC_00455	CDS	399				hypothetical protein
+NJJMJPJC_00456	gene	987				
+NJJMJPJC_00456	CDS	987				hypothetical protein
+NJJMJPJC_00457	gene	429	dksA			
+NJJMJPJC_00457	CDS	429	dksA			RNA polymerase-binding transcription factor DksA
+NJJMJPJC_00458	gene	1401	alkH			
+NJJMJPJC_00458	CDS	1401	alkH	1.2.1.3		Aldehyde dehydrogenase
+NJJMJPJC_00459	gene	852	sadH			
+NJJMJPJC_00459	CDS	852	sadH	1.-.-.-		Putative oxidoreductase SadH
+NJJMJPJC_00460	gene	816	proC			
+NJJMJPJC_00460	CDS	816	proC	1.5.1.2		Pyrroline-5-carboxylate reductase
+NJJMJPJC_00461	gene	672				
+NJJMJPJC_00461	CDS	672				hypothetical protein
+NJJMJPJC_00462	gene	1053	pilT			
+NJJMJPJC_00462	CDS	1053	pilT			Twitching mobility protein
+NJJMJPJC_00463	gene	501				
+NJJMJPJC_00463	CDS	501				hypothetical protein
+NJJMJPJC_00464	gene	495				
+NJJMJPJC_00464	CDS	495				hypothetical protein
+NJJMJPJC_00465	gene	768	rsmJ			
+NJJMJPJC_00465	CDS	768	rsmJ	2.1.1.242		Ribosomal RNA small subunit methyltransferase J
+NJJMJPJC_00466	gene	1566	recQ			
+NJJMJPJC_00466	CDS	1566	recQ	3.6.4.12		ATP-dependent DNA helicase RecQ
+NJJMJPJC_00467	gene	963	rssA			
+NJJMJPJC_00467	CDS	963	rssA			NTE family protein RssA
+NJJMJPJC_00468	gene	789				
+NJJMJPJC_00468	CDS	789				hypothetical protein
+NJJMJPJC_00469	gene	510				
+NJJMJPJC_00469	CDS	510				hypothetical protein
+NJJMJPJC_00470	gene	474	trmL			
+NJJMJPJC_00470	CDS	474	trmL	2.1.1.207		tRNA (cytidine(34)-2'-O)-methyltransferase
+NJJMJPJC_00471	gene	1254	fabF			
+NJJMJPJC_00471	CDS	1254	fabF	2.3.1.179		3-oxoacyl-[acyl-carrier-protein] synthase 2
+NJJMJPJC_00472	gene	240	acpP			
+NJJMJPJC_00472	CDS	240	acpP			Acyl carrier protein
+NJJMJPJC_00473	gene	990	gpsA			
+NJJMJPJC_00473	CDS	990	gpsA	1.1.1.94		Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+NJJMJPJC_00474	gene	705				
+NJJMJPJC_00474	CDS	705				hypothetical protein
+NJJMJPJC_00475	gene	468	queF			
+NJJMJPJC_00475	CDS	468	queF	1.7.1.13		NADPH-dependent 7-cyano-7-deazaguanine reductase
+NJJMJPJC_00476	gene	777	ycfH			
+NJJMJPJC_00476	CDS	777	ycfH	3.1.21.-		putative deoxyribonuclease YcfH
+NJJMJPJC_00477	gene	345				
+NJJMJPJC_00477	CDS	345				hypothetical protein
+NJJMJPJC_00478	gene	1002				
+NJJMJPJC_00478	CDS	1002				hypothetical protein
+NJJMJPJC_00479	gene	627	tmk			
+NJJMJPJC_00479	CDS	627	tmk	2.7.4.9		Thymidylate kinase
+NJJMJPJC_00480	gene	1047				
+NJJMJPJC_00480	CDS	1047				hypothetical protein
+NJJMJPJC_00481	gene	2805	valS			
+NJJMJPJC_00481	CDS	2805	valS	6.1.1.9		Valine--tRNA ligase
+NJJMJPJC_00482	gene	1206	rlmL			
+NJJMJPJC_00482	CDS	1206	rlmL	2.1.1.173		Ribosomal RNA large subunit methyltransferase L
+NJJMJPJC_00483	gene	624	coaE			
+NJJMJPJC_00483	CDS	624	coaE	2.7.1.24		Dephospho-CoA kinase
+NJJMJPJC_00484	gene	852	outO			
+NJJMJPJC_00484	CDS	852	outO			Type 4 prepilin-like proteins leader peptide-processing enzyme
+NJJMJPJC_00485	gene	1233	gspF			
+NJJMJPJC_00485	CDS	1233	gspF			Putative type II secretion system protein F
+NJJMJPJC_00486	gene	1695				
+NJJMJPJC_00486	CDS	1695				hypothetical protein
+NJJMJPJC_00487	gene	1221	porB			
+NJJMJPJC_00487	CDS	1221	porB			Major outer membrane protein P.IB precursor
+NJJMJPJC_00488	gene	606	nadD			
+NJJMJPJC_00488	CDS	606	nadD	2.7.7.18		Nicotinate-nucleotide adenylyltransferase
+NJJMJPJC_00489	gene	375	rsfS			
+NJJMJPJC_00489	CDS	375	rsfS			Ribosomal silencing factor RsfS
+NJJMJPJC_00490	gene	468	rlmH			
+NJJMJPJC_00490	CDS	468	rlmH	2.1.1.177		Ribosomal RNA large subunit methyltransferase H
+NJJMJPJC_00491	gene	735	rluF			
+NJJMJPJC_00491	CDS	735	rluF	5.4.99.21		Ribosomal large subunit pseudouridine synthase F
+NJJMJPJC_00492	gene	2280	metE			
+NJJMJPJC_00492	CDS	2280	metE	2.1.1.14		5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase
+NJJMJPJC_00493	gene	3780				
+NJJMJPJC_00493	CDS	3780				hypothetical protein
+NJJMJPJC_00494	gene	1548	lnt			
+NJJMJPJC_00494	CDS	1548	lnt	2.3.1.-		Apolipoprotein N-acyltransferase
+NJJMJPJC_00495	gene	846	corC			
+NJJMJPJC_00495	CDS	846	corC			Magnesium and cobalt efflux protein CorC
+NJJMJPJC_00496	gene	492	ybeY			
+NJJMJPJC_00496	CDS	492	ybeY	3.1.-.-		Endoribonuclease YbeY
+NJJMJPJC_00497	gene	150				
+NJJMJPJC_00497	CDS	150				hypothetical protein
+NJJMJPJC_00498	gene	2169	glcB			
+NJJMJPJC_00498	CDS	2169	glcB	2.3.3.9		Malate synthase G
+NJJMJPJC_00499	gene	849				
+NJJMJPJC_00499	CDS	849		5.2.1.8		putative parvulin-type peptidyl-prolyl cis-trans isomerase precursor
+NJJMJPJC_00500	gene	303				
+NJJMJPJC_00500	CDS	303				hypothetical protein
+NJJMJPJC_00501	gene	543	yciB			
+NJJMJPJC_00501	CDS	543	yciB			Intracellular septation protein
+NJJMJPJC_00502	gene	1047	gap			
+NJJMJPJC_00502	CDS	1047	gap	1.2.1.12		Glyceraldehyde-3-phosphate dehydrogenase
+NJJMJPJC_00503	gene	384				
+NJJMJPJC_00503	CDS	384				hypothetical protein
+NJJMJPJC_00504	gene	720	rsmI_2			
+NJJMJPJC_00504	CDS	720	rsmI_2	2.1.1.198		Ribosomal RNA small subunit methyltransferase I
+NJJMJPJC_00505	gene	576	yceF			
+NJJMJPJC_00505	CDS	576	yceF			Maf-like protein YceF
+NJJMJPJC_00506	gene	180	rpmF			
+NJJMJPJC_00506	CDS	180	rpmF			50S ribosomal protein L32
+NJJMJPJC_00507	gene	1011	plsX			
+NJJMJPJC_00507	CDS	1011	plsX	2.3.1.-		Phosphate acyltransferase
+NJJMJPJC_00508	gene	390				
+NJJMJPJC_00508	CDS	390				hypothetical protein
+NJJMJPJC_00509	gene	387				
+NJJMJPJC_00509	CDS	387				hypothetical protein
+NJJMJPJC_00510	gene	468				
+NJJMJPJC_00510	CDS	468				hypothetical protein
+NJJMJPJC_00511	gene	216				
+NJJMJPJC_00511	CDS	216				hypothetical protein
+NJJMJPJC_00512	gene	285				
+NJJMJPJC_00512	CDS	285				hypothetical protein
+NJJMJPJC_00513	gene	402				
+NJJMJPJC_00513	CDS	402				hypothetical protein
+NJJMJPJC_00514	gene	132				
+NJJMJPJC_00514	CDS	132				hypothetical protein
+NJJMJPJC_00515	gene	1410	rocC			
+NJJMJPJC_00515	CDS	1410	rocC			Amino-acid permease RocC
+NJJMJPJC_00516	gene	2280	topA			
+NJJMJPJC_00516	CDS	2280	topA	5.99.1.2		DNA topoisomerase 1
+NJJMJPJC_00517	gene	258				
+NJJMJPJC_00517	CDS	258				hypothetical protein
+NJJMJPJC_00518	gene	372	smg			
+NJJMJPJC_00518	CDS	372	smg			Protein Smg
+NJJMJPJC_00519	gene	213				
+NJJMJPJC_00519	CDS	213				hypothetical protein
+NJJMJPJC_00520	gene	1134				
+NJJMJPJC_00520	CDS	1134				hypothetical protein
+NJJMJPJC_00521	gene	1200				
+NJJMJPJC_00521	CDS	1200				hypothetical protein
+NJJMJPJC_00522	gene	525	def			
+NJJMJPJC_00522	CDS	525	def	3.5.1.88		Peptide deformylase
+NJJMJPJC_00523	gene	924	fmt			
+NJJMJPJC_00523	CDS	924	fmt	2.1.2.9		Methionyl-tRNA formyltransferase
+NJJMJPJC_00524	gene	1245	rsmB			
+NJJMJPJC_00524	CDS	1245	rsmB	2.1.1.176		Ribosomal RNA small subunit methyltransferase B
+NJJMJPJC_00525	gene	2112	sasA			
+NJJMJPJC_00525	CDS	2112	sasA			Adaptive-response sensory-kinase SasA
+NJJMJPJC_00526	gene	732	zraR			
+NJJMJPJC_00526	CDS	732	zraR			Transcriptional regulatory protein ZraR
+NJJMJPJC_00527	gene	561	hupR1			
+NJJMJPJC_00527	CDS	561	hupR1			Hydrogenase transcriptional regulatory protein hupR1
+NJJMJPJC_00528	gene	558	rsmD			
+NJJMJPJC_00528	CDS	558	rsmD	2.1.1.171		Ribosomal RNA small subunit methyltransferase D
+NJJMJPJC_00529	gene	813				
+NJJMJPJC_00529	CDS	813				hypothetical protein
+NJJMJPJC_00530	gene	1281	proA			
+NJJMJPJC_00530	CDS	1281	proA	1.2.1.41		Gamma-glutamyl phosphate reductase
+NJJMJPJC_00531	gene	933	htpX			
+NJJMJPJC_00531	CDS	933	htpX	3.4.24.-		Protease HtpX
+NJJMJPJC_00532	gene	1119	cca			
+NJJMJPJC_00532	CDS	1119	cca	2.7.7.72		CCA-adding enzyme
+NJJMJPJC_00533	gene	1677				
+NJJMJPJC_00533	CDS	1677				hypothetical protein
+NJJMJPJC_00534	gene	702	dnaQ			
+NJJMJPJC_00534	CDS	702	dnaQ	2.7.7.7		DNA polymerase III subunit epsilon
+NJJMJPJC_00535	gene	1218	ispDF			
+NJJMJPJC_00535	CDS	1218	ispDF	4.6.1.12		Bifunctional enzyme IspD/IspF
+NJJMJPJC_00536	gene	885	amiD			
+NJJMJPJC_00536	CDS	885	amiD	3.5.1.28		N-acetylmuramoyl-L-alanine amidase AmiD precursor
+NJJMJPJC_00537	gene	342				
+NJJMJPJC_00537	CDS	342				hypothetical protein
+NJJMJPJC_00538	gene	1806				
+NJJMJPJC_00538	CDS	1806		3.4.11.18		Methionine aminopeptidase 1, mitochondrial
+NJJMJPJC_00539	gene	588	sodB			
+NJJMJPJC_00539	CDS	588	sodB	1.15.1.1		Superoxide dismutase [Fe]
+NJJMJPJC_00540	gene	270	ftsB			
+NJJMJPJC_00540	CDS	270	ftsB			Cell division protein FtsB
+NJJMJPJC_00541	gene	1299	eno			
+NJJMJPJC_00541	CDS	1299	eno	4.2.1.11		Enolase
+NJJMJPJC_00542	gene	564	efp			
+NJJMJPJC_00542	CDS	564	efp			Elongation factor P
+NJJMJPJC_00543	gene	1086				
+NJJMJPJC_00543	CDS	1086				hypothetical protein
+NJJMJPJC_00544	gene	396				
+NJJMJPJC_00544	CDS	396				hypothetical protein
+NJJMJPJC_00545	gene	2553	gyrA			
+NJJMJPJC_00545	CDS	2553	gyrA	5.99.1.3		DNA gyrase subunit A
+NJJMJPJC_00546	gene	1086	alr			
+NJJMJPJC_00546	CDS	1086	alr	5.1.1.1		Alanine racemase
+NJJMJPJC_00547	gene	663	pcm_2			
+NJJMJPJC_00547	CDS	663	pcm_2	2.1.1.77		Protein-L-isoaspartate O-methyltransferase
+NJJMJPJC_00548	gene	783				
+NJJMJPJC_00548	CDS	783				hypothetical protein
+NJJMJPJC_00549	gene	234				
+NJJMJPJC_00549	CDS	234				hypothetical protein
+NJJMJPJC_00550	gene	555				
+NJJMJPJC_00550	CDS	555				hypothetical protein
+NJJMJPJC_00551	gene	210				
+NJJMJPJC_00551	CDS	210				hypothetical protein
+NJJMJPJC_00552	gene	135				
+NJJMJPJC_00552	CDS	135				hypothetical protein
+NJJMJPJC_00553	gene	153				
+NJJMJPJC_00553	CDS	153				hypothetical protein
+NJJMJPJC_00554	gene	180				
+NJJMJPJC_00554	CDS	180				hypothetical protein
+NJJMJPJC_00555	gene	1449	leuC			
+NJJMJPJC_00555	CDS	1449	leuC	4.2.1.33		3-isopropylmalate dehydratase large subunit
+NJJMJPJC_00556	gene	645	leuD1			
+NJJMJPJC_00556	CDS	645	leuD1	4.2.1.33		3-isopropylmalate dehydratase small subunit 1
+NJJMJPJC_00557	gene	1113				
+NJJMJPJC_00557	CDS	1113				hypothetical protein
+NJJMJPJC_00558	gene	246	relB_2			
+NJJMJPJC_00558	CDS	246	relB_2			Antitoxin RelB
+NJJMJPJC_00559	gene	294	relE_2			
+NJJMJPJC_00559	CDS	294	relE_2	3.1.-.-		mRNA interferase RelE
+NJJMJPJC_00560	gene	330				
+NJJMJPJC_00560	CDS	330				hypothetical protein
+NJJMJPJC_00561	gene	270				
+NJJMJPJC_00561	CDS	270				hypothetical protein
+NJJMJPJC_00562	gene	231				
+NJJMJPJC_00562	CDS	231				hypothetical protein
+NJJMJPJC_00563	gene	396	vapC			
+NJJMJPJC_00563	CDS	396	vapC	3.1.-.-		tRNA(fMet)-specific endonuclease VapC
+NJJMJPJC_00564	gene	663				
+NJJMJPJC_00564	CDS	663				hypothetical protein
+NJJMJPJC_00565	gene	204				
+NJJMJPJC_00565	CDS	204				hypothetical protein
+NJJMJPJC_00566	gene	321	higB-2			
+NJJMJPJC_00566	CDS	321	higB-2			Toxin HigB-2
+NJJMJPJC_00567	gene	273	higA-2			
+NJJMJPJC_00567	CDS	273	higA-2			Antitoxin igA-2
+NJJMJPJC_00568	gene	951				
+NJJMJPJC_00568	CDS	951				hypothetical protein
+NJJMJPJC_00569	gene	168	relE_3			
+NJJMJPJC_00569	CDS	168	relE_3	3.1.-.-		mRNA interferase RelE
+NJJMJPJC_00570	gene	273	hupB			
+NJJMJPJC_00570	CDS	273	hupB			DNA-binding protein HU-beta
+NJJMJPJC_00571	gene	612				
+NJJMJPJC_00571	CDS	612				hypothetical protein
+NJJMJPJC_00572	gene	324				
+NJJMJPJC_00572	CDS	324				hypothetical protein
+NJJMJPJC_00573	gene	327				
+NJJMJPJC_00573	CDS	327				hypothetical protein
+NJJMJPJC_00574	gene	366				
+NJJMJPJC_00574	CDS	366				hypothetical protein
+NJJMJPJC_00575	gene	1248	intS			
+NJJMJPJC_00575	CDS	1248	intS			Putative prophage CPS-53 integrase
+NJJMJPJC_00576	gene	786				
+NJJMJPJC_00576	CDS	786				hypothetical protein
+NJJMJPJC_00577	gene	1101				
+NJJMJPJC_00577	CDS	1101				hypothetical protein
+NJJMJPJC_00578	gene	930				
+NJJMJPJC_00578	CDS	930				hypothetical protein
+NJJMJPJC_00579	gene	1926				
+NJJMJPJC_00579	CDS	1926				hypothetical protein
+NJJMJPJC_00580	gene	195				
+NJJMJPJC_00580	CDS	195				hypothetical protein
+NJJMJPJC_00581	gene	312				
+NJJMJPJC_00581	CDS	312				hypothetical protein
+NJJMJPJC_00582	gene	681				
+NJJMJPJC_00582	CDS	681				hypothetical protein
+NJJMJPJC_00583	gene	1407	dnaB			
+NJJMJPJC_00583	CDS	1407	dnaB	3.6.4.12		Replicative DNA helicase
+NJJMJPJC_00584	gene	3921	purL			
+NJJMJPJC_00584	CDS	3921	purL	6.3.5.3		Phosphoribosylformylglycinamidine synthase
+NJJMJPJC_00585	gene	1659	yidC			
+NJJMJPJC_00585	CDS	1659	yidC			Membrane protein insertase YidC
+NJJMJPJC_00586	gene	228	yidD			
+NJJMJPJC_00586	CDS	228	yidD			Putative membrane protein insertion efficiency factor
+NJJMJPJC_00587	gene	378	rnpA			
+NJJMJPJC_00587	CDS	378	rnpA	3.1.26.5		Ribonuclease P protein component
+NJJMJPJC_00588	gene	147	rpmH			
+NJJMJPJC_00588	CDS	147	rpmH			50S ribosomal protein L34
+NJJMJPJC_00589	gene	1425	dnaA			
+NJJMJPJC_00589	CDS	1425	dnaA			Chromosomal replication initiator protein DnaA
+NJJMJPJC_00590	gene	1110	dnaN			
+NJJMJPJC_00590	CDS	1110	dnaN	2.7.7.7		DNA polymerase III subunit beta
+NJJMJPJC_00591	gene	2370	gyrB			
+NJJMJPJC_00591	CDS	2370	gyrB	5.99.1.3		DNA gyrase subunit B
+NJJMJPJC_00592	gene	1188	pqiA			
+NJJMJPJC_00592	CDS	1188	pqiA			Paraquat-inducible protein A
+NJJMJPJC_00593	gene	1620	pqiB			
+NJJMJPJC_00593	CDS	1620	pqiB			Paraquat-inducible protein B
+NJJMJPJC_00594	gene	555				
+NJJMJPJC_00594	CDS	555				hypothetical protein
+NJJMJPJC_00595	gene	261	hisA			
+NJJMJPJC_00595	CDS	261	hisA	5.3.1.16		1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase
+NJJMJPJC_00596	gene	840				
+NJJMJPJC_00596	CDS	840				hypothetical protein
+NJJMJPJC_00597	gene	873	rbgA			
+NJJMJPJC_00597	CDS	873	rbgA			Ribosome biogenesis GTPase A
+NJJMJPJC_00598	gene	2085				
+NJJMJPJC_00598	CDS	2085				hypothetical protein
+NJJMJPJC_00599	gene	369	rpsF			
+NJJMJPJC_00599	CDS	369	rpsF			30S ribosomal protein S6
+NJJMJPJC_00600	gene	318	priB			
+NJJMJPJC_00600	CDS	318	priB			Primosomal replication protein n
+NJJMJPJC_00601	gene	234	rpsR			
+NJJMJPJC_00601	CDS	234	rpsR			30S ribosomal protein S18
+NJJMJPJC_00602	gene	453	rplI			
+NJJMJPJC_00602	CDS	453	rplI			50S ribosomal protein L9
+NJJMJPJC_00603	gene	1038	mltB			
+NJJMJPJC_00603	CDS	1038	mltB	4.2.2.-		Membrane-bound lytic murein transglycosylase B precursor
+NJJMJPJC_00604	gene	1653	ruvB_3			
+NJJMJPJC_00604	CDS	1653	ruvB_3	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvB
+NJJMJPJC_00605	gene	333	ybaB			
+NJJMJPJC_00605	CDS	333	ybaB			Nucleoid-associated protein YbaB
+NJJMJPJC_00606	gene	609	recR			
+NJJMJPJC_00606	CDS	609	recR			Recombination protein RecR
+NJJMJPJC_00607	gene	654	grxB			
+NJJMJPJC_00607	CDS	654	grxB			Glutaredoxin-2
+NJJMJPJC_00608	gene	111				
+NJJMJPJC_00608	CDS	111				hypothetical protein
+NJJMJPJC_00609	gene	399	yabJ			
+NJJMJPJC_00609	CDS	399	yabJ	3.5.4.-		Enamine/imine deaminase
+NJJMJPJC_00610	gene	1518	ubiB			
+NJJMJPJC_00610	CDS	1518	ubiB	2.7.-.-		putative protein kinase UbiB
+NJJMJPJC_00611	gene	504				
+NJJMJPJC_00611	CDS	504				hypothetical protein
+NJJMJPJC_00612	gene	681	yusV			
+NJJMJPJC_00612	CDS	681	yusV			putative siderophore transport system ATP-binding protein YusV
+NJJMJPJC_00613	gene	858	mntB			
+NJJMJPJC_00613	CDS	858	mntB			Manganese transport system membrane protein MntB
+NJJMJPJC_00614	gene	882	psaA			
+NJJMJPJC_00614	CDS	882	psaA			Manganese ABC transporter substrate-binding lipoprotein precursor
+NJJMJPJC_00615	gene	894	rdgC			
+NJJMJPJC_00615	CDS	894	rdgC			Recombination-associated protein RdgC
+NJJMJPJC_00616	gene	567	dcd			
+NJJMJPJC_00616	CDS	567	dcd	3.5.4.13		Deoxycytidine triphosphate deaminase
+NJJMJPJC_00617	gene	555				
+NJJMJPJC_00617	CDS	555				hypothetical protein
+NJJMJPJC_00618	gene	1590	prfC			
+NJJMJPJC_00618	CDS	1590	prfC			Peptide chain release factor 3
+NJJMJPJC_00619	gene	969	thiL			
+NJJMJPJC_00619	CDS	969	thiL	2.7.4.16		Thiamine-monophosphate kinase
+NJJMJPJC_00620	gene	519	pgpA			
+NJJMJPJC_00620	CDS	519	pgpA	3.1.3.27		Phosphatidylglycerophosphatase A
+NJJMJPJC_00621	gene	786	phoB			
+NJJMJPJC_00621	CDS	786	phoB			Phosphate regulon transcriptional regulatory protein PhoB
+NJJMJPJC_00622	gene	1224	phoR			
+NJJMJPJC_00622	CDS	1224	phoR	2.7.13.3		Phosphate regulon sensor protein PhoR
+NJJMJPJC_00623	gene	681	queC			
+NJJMJPJC_00623	CDS	681	queC	6.3.4.20		7-cyano-7-deazaguanine synthase
+NJJMJPJC_00624	gene	612				
+NJJMJPJC_00624	CDS	612				hypothetical protein
+NJJMJPJC_00625	gene	681				
+NJJMJPJC_00625	CDS	681				hypothetical protein
+NJJMJPJC_00626	gene	159				
+NJJMJPJC_00626	CDS	159				hypothetical protein
+NJJMJPJC_00627	gene	1038				
+NJJMJPJC_00627	CDS	1038				hypothetical protein
+NJJMJPJC_00628	gene	1398	argH1			
+NJJMJPJC_00628	CDS	1398	argH1	4.3.2.1		Argininosuccinate lyase 1
+NJJMJPJC_00629	gene	2613	acnB			
+NJJMJPJC_00629	CDS	2613	acnB	4.2.1.3		Aconitate hydratase 2
+NJJMJPJC_00630	gene	606				
+NJJMJPJC_00630	CDS	606				hypothetical protein
+NJJMJPJC_00631	gene	1182				
+NJJMJPJC_00631	CDS	1182				hypothetical protein
+NJJMJPJC_00632	gene	573				
+NJJMJPJC_00632	CDS	573				hypothetical protein
+NJJMJPJC_00633	gene	624				
+NJJMJPJC_00633	CDS	624				hypothetical protein
+NJJMJPJC_00634	gene	450				
+NJJMJPJC_00634	CDS	450				hypothetical protein
+NJJMJPJC_00635	gene	645				
+NJJMJPJC_00635	CDS	645		4.1.1.-		putative aromatic acid decarboxylase
+NJJMJPJC_00636	gene	2067	ppk			
+NJJMJPJC_00636	CDS	2067	ppk	2.7.4.1		Polyphosphate kinase
+NJJMJPJC_00637	gene	240				
+NJJMJPJC_00637	CDS	240				putative Fe(2+)-trafficking protein
+NJJMJPJC_00638	gene	1353	glmM			
+NJJMJPJC_00638	CDS	1353	glmM	5.4.2.10		Phosphoglucosamine mutase
+NJJMJPJC_00639	gene	621				
+NJJMJPJC_00639	CDS	621				hypothetical protein
+NJJMJPJC_00640	gene	393				
+NJJMJPJC_00640	CDS	393				hypothetical protein
+NJJMJPJC_00641	gene	972				
+NJJMJPJC_00641	CDS	972				hypothetical protein
+NJJMJPJC_00642	gene	2838	uvrA			
+NJJMJPJC_00642	CDS	2838	uvrA			UvrABC system protein A
+NJJMJPJC_00643	gene	1464	guaB			
+NJJMJPJC_00643	CDS	1464	guaB	1.1.1.205		Inosine-5'-monophosphate dehydrogenase
+NJJMJPJC_00644	gene	396				
+NJJMJPJC_00644	CDS	396				hypothetical protein
+NJJMJPJC_00645	gene	1797	uvrC			
+NJJMJPJC_00645	CDS	1797	uvrC			UvrABC system protein C
+NJJMJPJC_00646	gene	585	pgsA			
+NJJMJPJC_00646	CDS	585	pgsA	2.7.8.5		CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+NJJMJPJC_00647	gene	2835	gcvP			
+NJJMJPJC_00647	CDS	2835	gcvP	1.4.4.2		Glycine dehydrogenase (decarboxylating)
+NJJMJPJC_00648	gene	321				
+NJJMJPJC_00648	CDS	321				hypothetical protein
+NJJMJPJC_00649	gene	1089	aroB			
+NJJMJPJC_00649	CDS	1089	aroB	4.2.3.4		3-dehydroquinate synthase
+NJJMJPJC_00650	gene	519	aroK			
+NJJMJPJC_00650	CDS	519	aroK	2.7.1.71		Shikimate kinase
+NJJMJPJC_00651	gene	2127				
+NJJMJPJC_00651	CDS	2127				hypothetical protein
+NJJMJPJC_00652	gene	624				
+NJJMJPJC_00652	CDS	624				hypothetical protein
+NJJMJPJC_00653	gene	651				
+NJJMJPJC_00653	CDS	651				hypothetical protein
+NJJMJPJC_00654	gene	642				
+NJJMJPJC_00654	CDS	642				hypothetical protein
+NJJMJPJC_00655	gene	1140				
+NJJMJPJC_00655	CDS	1140				hypothetical protein
+NJJMJPJC_00656	gene	2325	mrcA			
+NJJMJPJC_00656	CDS	2325	mrcA			Penicillin-binding protein 1A
+NJJMJPJC_00657	gene	777	folE2			
+NJJMJPJC_00657	CDS	777	folE2	3.5.4.16		GTP cyclohydrolase FolE2
+NJJMJPJC_00658	gene	1854	dsbD			
+NJJMJPJC_00658	CDS	1854	dsbD	1.8.1.8		Thiol:disulfide interchange protein DsbD precursor
+NJJMJPJC_00659	gene	894	rpoH			
+NJJMJPJC_00659	CDS	894	rpoH			RNA polymerase sigma factor RpoH
+NJJMJPJC_00660	gene	1239	icd			
+NJJMJPJC_00660	CDS	1239	icd	1.1.1.42		Isocitrate dehydrogenase [NADP]
+NJJMJPJC_00661	gene	786	fabI			
+NJJMJPJC_00661	CDS	786	fabI	1.3.1.9		Enoyl-[acyl-carrier-protein] reductase [NADH] FabI
+NJJMJPJC_00662	gene	219				
+NJJMJPJC_00662	CDS	219				hypothetical protein
+NJJMJPJC_00663	gene	249	hisG			
+NJJMJPJC_00663	CDS	249	hisG	2.4.2.17		ATP phosphoribosyltransferase
+NJJMJPJC_00664	gene	165				
+NJJMJPJC_00664	CDS	165				hypothetical protein
+NJJMJPJC_00665	gene	183	hisD			
+NJJMJPJC_00665	CDS	183	hisD	1.1.1.23		Histidinol dehydrogenase
+NJJMJPJC_00666	gene	76				
+NJJMJPJC_00666	tRNA	76				tRNA-Asn(gtt)
+NJJMJPJC_00667	gene	2487	rne			
+NJJMJPJC_00667	CDS	2487	rne	3.1.26.12		Ribonuclease E
+NJJMJPJC_00668	gene	939	rluC			
+NJJMJPJC_00668	CDS	939	rluC	5.4.99.24		Ribosomal large subunit pseudouridine synthase C
+NJJMJPJC_00669	gene	957				
+NJJMJPJC_00669	CDS	957				hypothetical protein
+NJJMJPJC_00670	gene	1017	pyrD			
+NJJMJPJC_00670	CDS	1017	pyrD	1.3.5.2		Dihydroorotate dehydrogenase (quinone)
+NJJMJPJC_00671	gene	91				
+NJJMJPJC_00671	tRNA	91				tRNA-Ser(gga)
+NJJMJPJC_00672	gene	483				
+NJJMJPJC_00672	CDS	483				hypothetical protein
+NJJMJPJC_00673	gene	162				
+NJJMJPJC_00673	CDS	162				hypothetical protein
+NJJMJPJC_00674	gene	213				
+NJJMJPJC_00674	CDS	213				hypothetical protein
+NJJMJPJC_00675	gene	3402	mfd			
+NJJMJPJC_00675	CDS	3402	mfd	3.6.4.-		Transcription-repair-coupling factor
+NJJMJPJC_00676	gene	1179				
+NJJMJPJC_00676	CDS	1179				hypothetical protein
+NJJMJPJC_00677	gene	2160	priA			
+NJJMJPJC_00677	CDS	2160	priA	3.6.4.-		Primosomal protein N'
+NJJMJPJC_00678	gene	510	secB			
+NJJMJPJC_00678	CDS	510	secB			Protein-export protein SecB
+NJJMJPJC_00679	gene	201				
+NJJMJPJC_00679	CDS	201				hypothetical protein
+NJJMJPJC_00680	gene	159				
+NJJMJPJC_00680	CDS	159				hypothetical protein
+NJJMJPJC_00681	gene	1341				
+NJJMJPJC_00681	CDS	1341				Magnesium transporter MgtE
+NJJMJPJC_00682	gene	309	rplU			
+NJJMJPJC_00682	CDS	309	rplU			50S ribosomal protein L21
+NJJMJPJC_00683	gene	267	rpmA			
+NJJMJPJC_00683	CDS	267	rpmA			50S ribosomal protein L27
+NJJMJPJC_00684	gene	1023	trpS			
+NJJMJPJC_00684	CDS	1023	trpS	6.1.1.2		Tryptophan--tRNA ligase
+NJJMJPJC_00685	gene	939	gshB			
+NJJMJPJC_00685	CDS	939	gshB	6.3.2.3		Glutathione synthetase
+NJJMJPJC_00686	gene	909	xerC_1			
+NJJMJPJC_00686	CDS	909	xerC_1			Tyrosine recombinase XerC
+NJJMJPJC_00687	gene	432				
+NJJMJPJC_00687	CDS	432				hypothetical protein
+NJJMJPJC_00688	gene	492				
+NJJMJPJC_00688	CDS	492				hypothetical protein
+NJJMJPJC_00689	gene	549				
+NJJMJPJC_00689	CDS	549				hypothetical protein
+NJJMJPJC_00690	gene	76				
+NJJMJPJC_00690	tRNA	76				tRNA-Lys(ctt)
+NJJMJPJC_00691	gene	657				
+NJJMJPJC_00691	CDS	657				hypothetical protein
+NJJMJPJC_00692	gene	2007	prlC			
+NJJMJPJC_00692	CDS	2007	prlC	3.4.24.70		Oligopeptidase A
+NJJMJPJC_00693	gene	1881	dxs			
+NJJMJPJC_00693	CDS	1881	dxs	2.2.1.7		1-deoxy-D-xylulose-5-phosphate synthase
+NJJMJPJC_00694	gene	1065	fda			
+NJJMJPJC_00694	CDS	1065	fda	4.1.2.13		Fructose-bisphosphate aldolase
+NJJMJPJC_00695	gene	1389	radA			
+NJJMJPJC_00695	CDS	1389	radA			DNA repair protein RadA 
+NJJMJPJC_00696	gene	807	exoA			
+NJJMJPJC_00696	CDS	807	exoA	3.1.11.2		Exodeoxyribonuclease
+NJJMJPJC_00697	gene	651	pyrE			
+NJJMJPJC_00697	CDS	651	pyrE	2.4.2.10		Orotate phosphoribosyltransferase
+NJJMJPJC_00698	gene	486				
+NJJMJPJC_00698	CDS	486				hypothetical protein
+NJJMJPJC_00699	gene	678	rpoE			
+NJJMJPJC_00699	CDS	678	rpoE			ECF RNA polymerase sigma-E factor
+NJJMJPJC_00700	gene	1317	tilS			
+NJJMJPJC_00700	CDS	1317	tilS	6.3.4.19		tRNA(Ile)-lysidine synthase
+NJJMJPJC_00701	gene	960	accA			
+NJJMJPJC_00701	CDS	960	accA	6.4.1.2		Acetyl-coenzyme A carboxylase carboxyl transferase subunit alpha
+NJJMJPJC_00702	gene	1458	gabD			
+NJJMJPJC_00702	CDS	1458	gabD	1.2.1.79		Succinate-semialdehyde dehydrogenase [NADP(+)] GabD
+NJJMJPJC_00703	gene	2148	copA			
+NJJMJPJC_00703	CDS	2148	copA	3.6.3.54		putative copper-importing P-type ATPase A
+NJJMJPJC_00704	gene	693				
+NJJMJPJC_00704	CDS	693				hypothetical protein
+NJJMJPJC_00705	gene	1986	tktA			
+NJJMJPJC_00705	CDS	1986	tktA	2.2.1.1		Transketolase 1
+NJJMJPJC_00706	gene	423	exbD			
+NJJMJPJC_00706	CDS	423	exbD			Biopolymer transport protein ExbD
+NJJMJPJC_00707	gene	639				
+NJJMJPJC_00707	CDS	639				hypothetical protein
+NJJMJPJC_00708	gene	498	rimL			
+NJJMJPJC_00708	CDS	498	rimL	2.3.1.-		Ribosomal-protein-serine acetyltransferase
+NJJMJPJC_00709	gene	228				
+NJJMJPJC_00709	CDS	228				hypothetical protein
+NJJMJPJC_00710	gene	138				
+NJJMJPJC_00710	CDS	138				hypothetical protein
+NJJMJPJC_00711	gene	351				
+NJJMJPJC_00711	CDS	351				hypothetical protein
+NJJMJPJC_00712	gene	348				
+NJJMJPJC_00712	CDS	348				hypothetical protein
+	repeat_region	2191				
+NJJMJPJC_00713	gene	642	cas6f			
+NJJMJPJC_00713	CDS	642	cas6f	3.1.-.-		CRISPR-associated endonuclease Cas6/Csy4
+NJJMJPJC_00714	gene	1116	csy3			
+NJJMJPJC_00714	CDS	1116	csy3			CRISPR-associated protein Csy3
+NJJMJPJC_00715	gene	939	csy2			
+NJJMJPJC_00715	CDS	939	csy2			CRISPR-associated protein Csy2
+NJJMJPJC_00716	gene	1149	csy1			
+NJJMJPJC_00716	CDS	1149	csy1			CRISPR-associated protein Csy1
+NJJMJPJC_00717	gene	3516	cas3			
+NJJMJPJC_00717	CDS	3516	cas3	3.1.-.-		CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+NJJMJPJC_00718	gene	1005	cas1			
+NJJMJPJC_00718	CDS	1005	cas1	3.1.-.-		CRISPR-associated endonuclease Cas1
+NJJMJPJC_00719	gene	198				
+NJJMJPJC_00719	CDS	198				hypothetical protein
+NJJMJPJC_00720	gene	177				
+NJJMJPJC_00720	CDS	177				hypothetical protein
+NJJMJPJC_00721	gene	243				
+NJJMJPJC_00721	CDS	243				hypothetical protein
+NJJMJPJC_00722	gene	1302				
+NJJMJPJC_00722	CDS	1302				hypothetical protein
+NJJMJPJC_00723	gene	441				
+NJJMJPJC_00723	CDS	441				hypothetical protein
+NJJMJPJC_00724	gene	204				
+NJJMJPJC_00724	CDS	204				hypothetical protein
+NJJMJPJC_00725	gene	174				
+NJJMJPJC_00725	CDS	174				hypothetical protein
+NJJMJPJC_00726	gene	753				
+NJJMJPJC_00726	CDS	753				hypothetical protein
+NJJMJPJC_00727	gene	279				
+NJJMJPJC_00727	CDS	279				hypothetical protein
+NJJMJPJC_00728	gene	222				
+NJJMJPJC_00728	CDS	222				hypothetical protein
+NJJMJPJC_00729	gene	144				
+NJJMJPJC_00729	CDS	144				hypothetical protein
+NJJMJPJC_00730	gene	186				
+NJJMJPJC_00730	CDS	186				hypothetical protein
+NJJMJPJC_00731	gene	1941				
+NJJMJPJC_00731	CDS	1941				hypothetical protein
+NJJMJPJC_00732	gene	858				
+NJJMJPJC_00732	CDS	858				hypothetical protein
+NJJMJPJC_00733	gene	723	yycJ			
+NJJMJPJC_00733	CDS	723	yycJ	3.-.-.-		Putative metallo-hydrolase YycJ
+NJJMJPJC_00734	gene	429				
+NJJMJPJC_00734	CDS	429				Single-stranded DNA-binding protein
+NJJMJPJC_00735	gene	822				
+NJJMJPJC_00735	CDS	822				hypothetical protein
+NJJMJPJC_00736	gene	348				
+NJJMJPJC_00736	CDS	348				hypothetical protein
+NJJMJPJC_00737	gene	1173	hhaIM			
+NJJMJPJC_00737	CDS	1173	hhaIM	2.1.1.37		Modification methylase HhaI
+NJJMJPJC_00738	gene	339				
+NJJMJPJC_00738	CDS	339				hypothetical protein
+NJJMJPJC_00739	gene	393				
+NJJMJPJC_00739	CDS	393				hypothetical protein
+NJJMJPJC_00740	gene	339				
+NJJMJPJC_00740	CDS	339				hypothetical protein
+NJJMJPJC_00741	gene	1227				
+NJJMJPJC_00741	CDS	1227				hypothetical protein
+NJJMJPJC_00742	gene	1575				
+NJJMJPJC_00742	CDS	1575				hypothetical protein
+NJJMJPJC_00743	gene	273				
+NJJMJPJC_00743	CDS	273				hypothetical protein
+NJJMJPJC_00744	gene	1401				
+NJJMJPJC_00744	CDS	1401				hypothetical protein
+NJJMJPJC_00745	gene	474				
+NJJMJPJC_00745	CDS	474				hypothetical protein
+NJJMJPJC_00746	gene	891				
+NJJMJPJC_00746	CDS	891				hypothetical protein
+NJJMJPJC_00747	gene	279				
+NJJMJPJC_00747	CDS	279				hypothetical protein
+NJJMJPJC_00748	gene	450				
+NJJMJPJC_00748	CDS	450				hypothetical protein
+NJJMJPJC_00749	gene	297				
+NJJMJPJC_00749	CDS	297				hypothetical protein
+NJJMJPJC_00750	gene	237				
+NJJMJPJC_00750	CDS	237				hypothetical protein
+NJJMJPJC_00751	gene	336				
+NJJMJPJC_00751	CDS	336				hypothetical protein
+NJJMJPJC_00752	gene	573				
+NJJMJPJC_00752	CDS	573				hypothetical protein
+NJJMJPJC_00753	gene	279				
+NJJMJPJC_00753	CDS	279				hypothetical protein
+NJJMJPJC_00754	gene	351				
+NJJMJPJC_00754	CDS	351				hypothetical protein
+NJJMJPJC_00755	gene	1944				
+NJJMJPJC_00755	CDS	1944				hypothetical protein
+NJJMJPJC_00756	gene	1737				
+NJJMJPJC_00756	CDS	1737				hypothetical protein
+NJJMJPJC_00757	gene	4986				
+NJJMJPJC_00757	CDS	4986				hypothetical protein
+NJJMJPJC_00758	gene	1833				
+NJJMJPJC_00758	CDS	1833				hypothetical protein
+NJJMJPJC_00759	gene	285				
+NJJMJPJC_00759	CDS	285				hypothetical protein
+NJJMJPJC_00760	gene	135				
+NJJMJPJC_00760	CDS	135				hypothetical protein
+NJJMJPJC_00761	gene	345				
+NJJMJPJC_00761	CDS	345				hypothetical protein
+NJJMJPJC_00762	gene	186				
+NJJMJPJC_00762	CDS	186				hypothetical protein
+NJJMJPJC_00763	gene	408				
+NJJMJPJC_00763	CDS	408				hypothetical protein
+NJJMJPJC_00764	gene	960				
+NJJMJPJC_00764	CDS	960				hypothetical protein
+NJJMJPJC_00765	gene	204				
+NJJMJPJC_00765	CDS	204				hypothetical protein
+NJJMJPJC_00766	gene	201				
+NJJMJPJC_00766	CDS	201				hypothetical protein
+NJJMJPJC_00767	gene	567				
+NJJMJPJC_00767	CDS	567				hypothetical protein
+NJJMJPJC_00768	gene	183				
+NJJMJPJC_00768	CDS	183				hypothetical protein
+NJJMJPJC_00769	gene	1041	xerC_2			
+NJJMJPJC_00769	CDS	1041	xerC_2			Tyrosine recombinase XerC
+NJJMJPJC_00770	gene	1404				
+NJJMJPJC_00770	CDS	1404				hypothetical protein
+NJJMJPJC_00771	gene	2040	recG			
+NJJMJPJC_00771	CDS	2040	recG	3.6.4.12		ATP-dependent DNA helicase RecG
+NJJMJPJC_00772	gene	546				
+NJJMJPJC_00772	CDS	546				hypothetical protein
+NJJMJPJC_00773	gene	1689	glnS			
+NJJMJPJC_00773	CDS	1689	glnS	6.1.1.18		Glutamine--tRNA ligase
+NJJMJPJC_00774	gene	327	cutA			
+NJJMJPJC_00774	CDS	327	cutA			Divalent-cation tolerance protein CutA
+NJJMJPJC_00775	gene	1038	purM			
+NJJMJPJC_00775	CDS	1038	purM	6.3.3.1		Phosphoribosylformylglycinamidine cyclo-ligase
+NJJMJPJC_00776	gene	873	ttcA			
+NJJMJPJC_00776	CDS	873	ttcA			tRNA 2-thiocytidine biosynthesis protein TtcA
+NJJMJPJC_00777	gene	1080	trmA			
+NJJMJPJC_00777	CDS	1080	trmA	2.1.1.-		tRNA/tmRNA (uracil-C(5))-methyltransferase
+NJJMJPJC_00778	gene	1104	gcvT			
+NJJMJPJC_00778	CDS	1104	gcvT	2.1.2.10		Aminomethyltransferase
+NJJMJPJC_00779	gene	384	gcvH			
+NJJMJPJC_00779	CDS	384	gcvH			Glycine cleavage system H protein
+NJJMJPJC_00780	gene	1188	pgk			
+NJJMJPJC_00780	CDS	1188	pgk	2.7.2.3		Phosphoglycerate kinase
+NJJMJPJC_00781	gene	1293	waaA			
+NJJMJPJC_00781	CDS	1293	waaA	2.4.99.12		3-deoxy-D-manno-octulosonic acid transferase
+NJJMJPJC_00782	gene	2142	dinG			
+NJJMJPJC_00782	CDS	2142	dinG	3.6.4.12		putative ATP-dependent helicase DinG
+NJJMJPJC_00783	gene	156				
+NJJMJPJC_00783	CDS	156				hypothetical protein
+NJJMJPJC_00784	gene	1131	ribD			
+NJJMJPJC_00784	CDS	1131	ribD			Riboflavin biosynthesis protein RibD
+NJJMJPJC_00785	gene	615				
+NJJMJPJC_00785	CDS	615				hypothetical protein
+NJJMJPJC_00786	gene	816	aroE			
+NJJMJPJC_00786	CDS	816	aroE	1.1.1.25		Shikimate dehydrogenase
+NJJMJPJC_00787	gene	1389	fumC			
+NJJMJPJC_00787	CDS	1389	fumC	4.2.1.2		Fumarate hydratase class II
+NJJMJPJC_00788	gene	2781				
+NJJMJPJC_00788	CDS	2781				hypothetical protein
+NJJMJPJC_00789	gene	636	ribC			
+NJJMJPJC_00789	CDS	636	ribC	2.5.1.9		Riboflavin synthase
+NJJMJPJC_00790	gene	936				
+NJJMJPJC_00790	CDS	936				hypothetical protein
+NJJMJPJC_00791	gene	285				
+NJJMJPJC_00791	CDS	285				hypothetical protein
+NJJMJPJC_00792	gene	222				
+NJJMJPJC_00792	CDS	222				hypothetical protein
+NJJMJPJC_00793	gene	333				
+NJJMJPJC_00793	CDS	333				hypothetical protein
+NJJMJPJC_00794	gene	336				
+NJJMJPJC_00794	CDS	336				hypothetical protein
+NJJMJPJC_00795	gene	1557	ilvA			
+NJJMJPJC_00795	CDS	1557	ilvA	4.3.1.19		L-threonine dehydratase biosynthetic IlvA
+NJJMJPJC_00796	gene	1419	gltX			
+NJJMJPJC_00796	CDS	1419	gltX	6.1.1.17		Glutamate--tRNA ligase
+NJJMJPJC_00797	gene	1266	tyrS			
+NJJMJPJC_00797	CDS	1266	tyrS	6.1.1.1		Tyrosine--tRNA ligase
+NJJMJPJC_00798	gene	1194	coaBC			
+NJJMJPJC_00798	CDS	1194	coaBC			Coenzyme A biosynthesis bifunctional protein CoaBC
+NJJMJPJC_00799	gene	231				
+NJJMJPJC_00799	CDS	231				hypothetical protein
+NJJMJPJC_00800	gene	723	pmpR			
+NJJMJPJC_00800	CDS	723	pmpR			Transcriptional regulatory protein PmpR
+NJJMJPJC_00801	gene	2163				
+NJJMJPJC_00801	CDS	2163				hypothetical protein
+NJJMJPJC_00802	gene	1713	proS			
+NJJMJPJC_00802	CDS	1713	proS	6.1.1.15		Proline--tRNA ligase
+NJJMJPJC_00803	gene	1116				
+NJJMJPJC_00803	CDS	1116				hypothetical protein
+NJJMJPJC_00804	gene	426	ndk			
+NJJMJPJC_00804	CDS	426	ndk	2.7.4.6		Nucleoside diphosphate kinase
+NJJMJPJC_00805	gene	1101	rlmN			
+NJJMJPJC_00805	CDS	1101	rlmN	2.1.1.-		Dual-specificity RNA methyltransferase RlmN
+NJJMJPJC_00806	gene	762				
+NJJMJPJC_00806	CDS	762				hypothetical protein
+NJJMJPJC_00807	gene	1239	ispG			
+NJJMJPJC_00807	CDS	1239	ispG	1.17.7.1		4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+NJJMJPJC_00808	gene	1317	hisS			
+NJJMJPJC_00808	CDS	1317	hisS	6.1.1.21		Histidine--tRNA ligase
+NJJMJPJC_00809	gene	660				
+NJJMJPJC_00809	CDS	660				hypothetical protein
+NJJMJPJC_00810	gene	1440	der			
+NJJMJPJC_00810	CDS	1440	der			GTPase Der
+NJJMJPJC_00811	gene	288	hfq			
+NJJMJPJC_00811	CDS	288	hfq			RNA-binding protein Hfq
+NJJMJPJC_00812	gene	486				
+NJJMJPJC_00812	CDS	486				hypothetical protein
+NJJMJPJC_00813	gene	711				
+NJJMJPJC_00813	CDS	711				hypothetical protein
+NJJMJPJC_00814	gene	1335				
+NJJMJPJC_00814	CDS	1335				hypothetical protein
+NJJMJPJC_00815	gene	678				
+NJJMJPJC_00815	CDS	678				hypothetical protein
+NJJMJPJC_00816	gene	1386				
+NJJMJPJC_00816	CDS	1386				hypothetical protein
+NJJMJPJC_00817	gene	918				
+NJJMJPJC_00817	CDS	918				hypothetical protein
+NJJMJPJC_00818	gene	1149	dnaJ			
+NJJMJPJC_00818	CDS	1149	dnaJ			Chaperone protein DnaJ
+NJJMJPJC_00819	gene	504	ribH			
+NJJMJPJC_00819	CDS	504	ribH	2.5.1.78		6,7-dimethyl-8-ribityllumazine synthase
+NJJMJPJC_00820	gene	447	nusB			
+NJJMJPJC_00820	CDS	447	nusB			N utilization substance protein B 
+NJJMJPJC_00821	gene	1287	fadI			
+NJJMJPJC_00821	CDS	1287	fadI	2.3.1.16		3-ketoacyl-CoA thiolase
+NJJMJPJC_00822	gene	519	lptA			
+NJJMJPJC_00822	CDS	519	lptA			Lipopolysaccharide export system protein LptA precursor
+NJJMJPJC_00823	gene	888	sucD			
+NJJMJPJC_00823	CDS	888	sucD	6.2.1.5		Succinyl-CoA ligase [ADP-forming] subunit alpha
+NJJMJPJC_00824	gene	1194	sucC			
+NJJMJPJC_00824	CDS	1194	sucC	6.2.1.5		Succinyl-CoA ligase [ADP-forming] subunit beta
+NJJMJPJC_00825	gene	1431	lpd			
+NJJMJPJC_00825	CDS	1431	lpd	1.8.1.4		Dihydrolipoyl dehydrogenase
+NJJMJPJC_00826	gene	1218	sucB			
+NJJMJPJC_00826	CDS	1218	sucB	2.3.1.61		Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex
+NJJMJPJC_00827	gene	555	sucA			
+NJJMJPJC_00827	CDS	555	sucA	1.2.4.2		2-oxoglutarate dehydrogenase E1 component
+NJJMJPJC_00828	gene	1596				
+NJJMJPJC_00828	CDS	1596				hypothetical protein
+NJJMJPJC_00829	gene	1350				
+NJJMJPJC_00829	CDS	1350				hypothetical protein
+NJJMJPJC_00830	gene	657	ung			
+NJJMJPJC_00830	CDS	657	ung	3.2.2.27		Uracil-DNA glycosylase
+NJJMJPJC_00831	gene	558				
+NJJMJPJC_00831	CDS	558				hypothetical protein
+NJJMJPJC_00832	gene	801				
+NJJMJPJC_00832	CDS	801				hypothetical protein
+NJJMJPJC_00833	gene	327				
+NJJMJPJC_00833	CDS	327				hypothetical protein
+NJJMJPJC_00834	gene	564				
+NJJMJPJC_00834	CDS	564				hypothetical protein
+NJJMJPJC_00835	gene	375				
+NJJMJPJC_00835	CDS	375				hypothetical protein
+NJJMJPJC_00836	gene	333				
+NJJMJPJC_00836	CDS	333				hypothetical protein
+NJJMJPJC_00837	gene	372				
+NJJMJPJC_00837	CDS	372				hypothetical protein
+NJJMJPJC_00838	gene	486				
+NJJMJPJC_00838	CDS	486				hypothetical protein
+NJJMJPJC_00839	gene	1068	mutY			
+NJJMJPJC_00839	CDS	1068	mutY	3.2.2.-		A/G-specific adenine glycosylase
+NJJMJPJC_00840	gene	363				
+NJJMJPJC_00840	CDS	363				hypothetical protein
+NJJMJPJC_00841	gene	876				
+NJJMJPJC_00841	CDS	876				hypothetical protein
+NJJMJPJC_00842	gene	1404	clcA			
+NJJMJPJC_00842	CDS	1404	clcA			H(+)/Cl(-) exchange transporter ClcA
+NJJMJPJC_00843	gene	735	ubiE			
+NJJMJPJC_00843	CDS	735	ubiE	2.1.1.163		Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+NJJMJPJC_00844	gene	1044	prfB			
+NJJMJPJC_00844	CDS	1044	prfB			Peptide chain release factor 2
+NJJMJPJC_00845	gene	591	ruvA			
+NJJMJPJC_00845	CDS	591	ruvA	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvA
+NJJMJPJC_00846	gene	507	ruvC			
+NJJMJPJC_00846	CDS	507	ruvC	3.1.22.4		Crossover junction endodeoxyribonuclease RuvC
+NJJMJPJC_00847	gene	831	yfdC			
+NJJMJPJC_00847	CDS	831	yfdC			Inner membrane protein YfdC
+NJJMJPJC_00848	gene	768				
+NJJMJPJC_00848	CDS	768				hypothetical protein
+NJJMJPJC_00849	gene	738				
+NJJMJPJC_00849	CDS	738				hypothetical protein
+NJJMJPJC_00850	gene	549				
+NJJMJPJC_00850	CDS	549		3.1.3.82		D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+NJJMJPJC_00851	gene	777				
+NJJMJPJC_00851	CDS	777				hypothetical protein
+NJJMJPJC_00852	gene	1245				
+NJJMJPJC_00852	CDS	1245				hypothetical protein
+NJJMJPJC_00853	gene	153	glnB			
+NJJMJPJC_00853	CDS	153	glnB			Nitrogen regulatory protein P-II
+NJJMJPJC_00854	gene	987				
+NJJMJPJC_00854	CDS	987				hypothetical protein
+NJJMJPJC_00855	gene	207				
+NJJMJPJC_00855	CDS	207				hypothetical protein
+NJJMJPJC_00856	gene	102				
+NJJMJPJC_00856	CDS	102				hypothetical protein
+NJJMJPJC_00857	gene	627				
+NJJMJPJC_00857	CDS	627				hypothetical protein
+NJJMJPJC_00858	gene	1239				
+NJJMJPJC_00858	CDS	1239				hypothetical protein
+NJJMJPJC_00859	gene	894				
+NJJMJPJC_00859	CDS	894				hypothetical protein
+NJJMJPJC_00860	gene	510	folA			
+NJJMJPJC_00860	CDS	510	folA	1.5.1.3		Dihydrofolate reductase
+NJJMJPJC_00861	gene	807	thyA			
+NJJMJPJC_00861	CDS	807	thyA	2.1.1.45		Thymidylate synthase
+NJJMJPJC_00862	gene	582				
+NJJMJPJC_00862	CDS	582				hypothetical protein
+NJJMJPJC_00863	gene	1161	metX			
+NJJMJPJC_00863	CDS	1161	metX	2.3.1.31		Homoserine O-acetyltransferase
+NJJMJPJC_00864	gene	165				
+NJJMJPJC_00864	CDS	165				hypothetical protein
+NJJMJPJC_00865	gene	561				
+NJJMJPJC_00865	CDS	561				hypothetical protein
+NJJMJPJC_00866	gene	1152	argE			
+NJJMJPJC_00866	CDS	1152	argE	3.5.1.16		Acetylornithine deacetylase
+NJJMJPJC_00867	gene	1422				
+NJJMJPJC_00867	CDS	1422				hypothetical protein
+NJJMJPJC_00868	gene	972				
+NJJMJPJC_00868	CDS	972				hypothetical protein
+NJJMJPJC_00869	gene	375				
+NJJMJPJC_00869	CDS	375				hypothetical protein
+NJJMJPJC_00870	gene	2304	maeB			
+NJJMJPJC_00870	CDS	2304	maeB	1.1.1.40		NADP-dependent malic enzyme
+NJJMJPJC_00871	gene	231				
+NJJMJPJC_00871	CDS	231				hypothetical protein
+NJJMJPJC_00872	gene	390				
+NJJMJPJC_00872	CDS	390				hypothetical protein
+NJJMJPJC_00873	gene	1131	macA			
+NJJMJPJC_00873	CDS	1131	macA			Macrolide export protein MacA
+NJJMJPJC_00874	gene	1986	macB			
+NJJMJPJC_00874	CDS	1986	macB	3.6.3.-		Macrolide export ATP-binding/permease protein MacB
+NJJMJPJC_00875	gene	261				
+NJJMJPJC_00875	CDS	261				hypothetical protein
+NJJMJPJC_00876	gene	249				
+NJJMJPJC_00876	CDS	249				hypothetical protein
+NJJMJPJC_00877	gene	339				
+NJJMJPJC_00877	CDS	339				hypothetical protein
+NJJMJPJC_00878	gene	8976				
+NJJMJPJC_00878	CDS	8976				hypothetical protein
+NJJMJPJC_00879	gene	771				
+NJJMJPJC_00879	CDS	771				hypothetical protein
+NJJMJPJC_00880	gene	873	rmlD			
+NJJMJPJC_00880	CDS	873	rmlD	1.1.1.133		dTDP-4-dehydrorhamnose reductase
+NJJMJPJC_00881	gene	1506	ppx			
+NJJMJPJC_00881	CDS	1506	ppx	3.6.1.11		Exopolyphosphatase
+NJJMJPJC_00882	gene	1041	recA			
+NJJMJPJC_00882	CDS	1041	recA			Protein RecA
+NJJMJPJC_00883	gene	3540	recB			
+NJJMJPJC_00883	CDS	3540	recB	3.1.11.5		RecBCD enzyme subunit RecB
+NJJMJPJC_00884	gene	3321	recC			
+NJJMJPJC_00884	CDS	3321	recC	3.1.11.5		RecBCD enzyme subunit RecC
+NJJMJPJC_00885	gene	903	djlA_1			
+NJJMJPJC_00885	CDS	903	djlA_1			DnaJ-like protein DjlA
+NJJMJPJC_00886	gene	918	djlA_2			
+NJJMJPJC_00886	CDS	918	djlA_2			DnaJ-like protein DjlA
+NJJMJPJC_00887	gene	231	tusA			
+NJJMJPJC_00887	CDS	231	tusA			Sulfurtransferase TusA
+NJJMJPJC_00888	gene	1074	pyrC			
+NJJMJPJC_00888	CDS	1074	pyrC	3.5.2.3		Dihydroorotase
+NJJMJPJC_00889	gene	606				
+NJJMJPJC_00889	CDS	606				hypothetical protein
+NJJMJPJC_00890	gene	459				
+NJJMJPJC_00890	CDS	459				Single-stranded DNA-binding protein
+NJJMJPJC_00891	gene	1554	nadE			
+NJJMJPJC_00891	CDS	1554	nadE	6.3.5.1		NH(3)-dependent NAD(+) synthetase
+NJJMJPJC_00892	gene	612	lolA			
+NJJMJPJC_00892	CDS	612	lolA			Outer-membrane lipoprotein carrier protein precursor
+NJJMJPJC_00893	gene	870				
+NJJMJPJC_00893	CDS	870				hypothetical protein
+NJJMJPJC_00894	gene	735	rph			
+NJJMJPJC_00894	CDS	735	rph	2.7.7.56		Ribonuclease PH
+NJJMJPJC_00895	gene	600	rnhB			
+NJJMJPJC_00895	CDS	600	rnhB	3.1.26.4		Ribonuclease HII
+NJJMJPJC_00896	gene	702	trmB			
+NJJMJPJC_00896	CDS	702	trmB	2.1.1.33		tRNA (guanine-N(7)-)-methyltransferase
+NJJMJPJC_00897	gene	828	dapB			
+NJJMJPJC_00897	CDS	828	dapB	1.17.1.8		4-hydroxy-tetrahydrodipicolinate reductase
+NJJMJPJC_00898	gene	408	bamE			
+NJJMJPJC_00898	CDS	408	bamE			Outer membrane protein assembly factor BamE
+NJJMJPJC_00899	gene	444	fur			
+NJJMJPJC_00899	CDS	444	fur			Ferric uptake regulation protein
+NJJMJPJC_00900	gene	77				
+NJJMJPJC_00900	tRNA	77				tRNA-Asp(gtc)
+NJJMJPJC_00901	gene	76				
+NJJMJPJC_00901	tRNA	76				tRNA-Val(tac)
+NJJMJPJC_00902	gene	90				
+NJJMJPJC_00902	tRNA	90				tRNA-Ser(tga)
+NJJMJPJC_00903	gene	1365	pntB			
+NJJMJPJC_00903	CDS	1365	pntB	1.6.1.2		NAD(P) transhydrogenase subunit beta
+NJJMJPJC_00904	gene	1551	pntA			
+NJJMJPJC_00904	CDS	1551	pntA	1.6.1.2		NAD(P) transhydrogenase subunit alpha
+NJJMJPJC_00905	gene	216				
+NJJMJPJC_00905	CDS	216				hypothetical protein
+NJJMJPJC_00906	gene	1638	cydA			
+NJJMJPJC_00906	CDS	1638	cydA	1.10.3.-		Cytochrome bd ubiquinol oxidase subunit 1
+NJJMJPJC_00907	gene	1245	cydB			
+NJJMJPJC_00907	CDS	1245	cydB	1.10.3.10		Cytochrome bd-I ubiquinol oxidase subunit 2
+NJJMJPJC_00908	gene	1716	cydD			
+NJJMJPJC_00908	CDS	1716	cydD			ATP-binding/permease protein CydD
+NJJMJPJC_00909	gene	1644	btuD_2			
+NJJMJPJC_00909	CDS	1644	btuD_2	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+NJJMJPJC_00910	gene	1002	hemH			
+NJJMJPJC_00910	CDS	1002	hemH	4.99.1.1		Ferrochelatase
+NJJMJPJC_00911	gene	2310				
+NJJMJPJC_00911	CDS	2310				hypothetical protein
+NJJMJPJC_00912	gene	1077	anmK			
+NJJMJPJC_00912	CDS	1077	anmK	2.7.1.170		Anhydro-N-acetylmuramic acid kinase
+NJJMJPJC_00913	gene	76				
+NJJMJPJC_00913	tRNA	76				tRNA-Arg(ccg)
+NJJMJPJC_00914	gene	1338				
+NJJMJPJC_00914	CDS	1338				hypothetical protein
+NJJMJPJC_00915	gene	2562	ligA			
+NJJMJPJC_00915	CDS	2562	ligA	6.5.1.2		DNA ligase
+NJJMJPJC_00916	gene	885	galU			
+NJJMJPJC_00916	CDS	885	galU	2.7.7.9		UTP--glucose-1-phosphate uridylyltransferase
+NJJMJPJC_00917	gene	1092				
+NJJMJPJC_00917	CDS	1092				hypothetical protein
+NJJMJPJC_00918	gene	675	hda			
+NJJMJPJC_00918	CDS	675	hda			DnaA regulatory inactivator Hda
+NJJMJPJC_00919	gene	657				
+NJJMJPJC_00919	CDS	657				hypothetical protein
+NJJMJPJC_00920	gene	2145	lip-1_2			
+NJJMJPJC_00920	CDS	2145	lip-1_2	3.1.1.3		Lipase 1 precursor
+NJJMJPJC_00921	gene	2232	lip-1_3			
+NJJMJPJC_00921	CDS	2232	lip-1_3	3.1.1.3		Lipase 1 precursor
+NJJMJPJC_00922	gene	2178	relA			
+NJJMJPJC_00922	CDS	2178	relA	2.7.6.5		GTP pyrophosphokinase
+NJJMJPJC_00923	gene	762				
+NJJMJPJC_00923	CDS	762				hypothetical protein
+NJJMJPJC_00924	gene	1017	galE			
+NJJMJPJC_00924	CDS	1017	galE	5.1.3.2		UDP-glucose 4-epimerase
+NJJMJPJC_00925	gene	108				
+NJJMJPJC_00925	CDS	108				hypothetical protein
+NJJMJPJC_00926	gene	144				
+NJJMJPJC_00926	CDS	144				hypothetical protein
+NJJMJPJC_00927	gene	825	uppP			
+NJJMJPJC_00927	CDS	825	uppP	3.6.1.27		Undecaprenyl-diphosphatase
+NJJMJPJC_00928	gene	684	dsbA_2			
+NJJMJPJC_00928	CDS	684	dsbA_2			Thiol:disulfide interchange protein DsbA precursor
+NJJMJPJC_00929	gene	1074				
+NJJMJPJC_00929	CDS	1074				hypothetical protein
+NJJMJPJC_00930	gene	1512	comM			
+NJJMJPJC_00930	CDS	1512	comM			Competence protein ComM
+NJJMJPJC_00931	gene	399				
+NJJMJPJC_00931	CDS	399				hypothetical protein
+NJJMJPJC_00932	gene	771	phoC			
+NJJMJPJC_00932	CDS	771	phoC	3.1.3.2		Major phosphate-irrepressible acid phosphatase precursor
+NJJMJPJC_00933	gene	453	recX			
+NJJMJPJC_00933	CDS	453	recX			Regulatory protein RecX
+NJJMJPJC_00934	gene	723	gph_2			
+NJJMJPJC_00934	CDS	723	gph_2	3.1.3.18		Phosphoglycolate phosphatase
+NJJMJPJC_00935	gene	675	rpe			
+NJJMJPJC_00935	CDS	675	rpe	5.1.3.1		Ribulose-phosphate 3-epimerase
+NJJMJPJC_00936	gene	1374	alsT			
+NJJMJPJC_00936	CDS	1374	alsT			Amino-acid carrier protein AlsT
+NJJMJPJC_00937	gene	426				
+NJJMJPJC_00937	CDS	426				hypothetical protein
+NJJMJPJC_00938	gene	159				
+NJJMJPJC_00938	CDS	159				hypothetical protein
+NJJMJPJC_00939	gene	129				
+NJJMJPJC_00939	CDS	129				hypothetical protein
+NJJMJPJC_00940	gene	2259	rnr			
+NJJMJPJC_00940	CDS	2259	rnr	3.1.13.1		Ribonuclease R
+NJJMJPJC_00941	gene	516	fimA			
+NJJMJPJC_00941	CDS	516	fimA			Fimbrial protein precursor
+NJJMJPJC_00942	gene	1167	hemN			
+NJJMJPJC_00942	CDS	1167	hemN	1.3.99.22		Oxygen-independent coproporphyrinogen-III oxidase 1
+NJJMJPJC_00943	gene	624				
+NJJMJPJC_00943	CDS	624		3.6.1.19		Non-canonical purine NTP pyrophosphatase
+NJJMJPJC_00944	gene	1110	bamC			
+NJJMJPJC_00944	CDS	1110	bamC			Outer membrane protein assembly factor BamC
+NJJMJPJC_00945	gene	876	dapA			
+NJJMJPJC_00945	CDS	876	dapA	4.3.3.7		4-hydroxy-tetrahydrodipicolinate synthase
+NJJMJPJC_00946	gene	534				
+NJJMJPJC_00946	CDS	534				hypothetical protein
+NJJMJPJC_00947	gene	1629	yheS			
+NJJMJPJC_00947	CDS	1629	yheS			putative ABC transporter ATP-binding protein YheS
+NJJMJPJC_00948	gene	792	panB			
+NJJMJPJC_00948	CDS	792	panB	2.1.2.11		3-methyl-2-oxobutanoate hydroxymethyltransferase
+NJJMJPJC_00949	gene	534				
+NJJMJPJC_00949	CDS	534				hypothetical protein
+NJJMJPJC_00950	gene	1317	pcnB			
+NJJMJPJC_00950	CDS	1317	pcnB	2.7.7.19		Poly(A) polymerase I precursor
+NJJMJPJC_00951	gene	219				
+NJJMJPJC_00951	CDS	219				hypothetical protein
+NJJMJPJC_00952	gene	666				
+NJJMJPJC_00952	CDS	666		2.1.1.-		Putative O-methyltransferase/MSMEI_4947
+NJJMJPJC_00953	gene	489	purE			
+NJJMJPJC_00953	CDS	489	purE	5.4.99.18		N5-carboxyaminoimidazole ribonucleotide mutase
+NJJMJPJC_00954	gene	363				
+NJJMJPJC_00954	CDS	363				hypothetical protein
+NJJMJPJC_00955	gene	1146	purK			
+NJJMJPJC_00955	CDS	1146	purK	6.3.4.18		N5-carboxyaminoimidazole ribonucleotide synthase
+NJJMJPJC_00956	gene	1038	tsaD			
+NJJMJPJC_00956	CDS	1038	tsaD	2.3.1.-		tRNA N6-adenosine threonylcarbamoyltransferase
+NJJMJPJC_00957	gene	1128	dapE			
+NJJMJPJC_00957	CDS	1128	dapE	3.5.1.18		Succinyl-diaminopimelate desuccinylase
+NJJMJPJC_00958	gene	1008	arcB			
+NJJMJPJC_00958	CDS	1008	arcB	2.1.3.3		Ornithine carbamoyltransferase, catabolic
+NJJMJPJC_00959	gene	666	adk			
+NJJMJPJC_00959	CDS	666	adk	2.7.4.3		Adenylate kinase
+NJJMJPJC_00960	gene	756	kdsB			
+NJJMJPJC_00960	CDS	756	kdsB	2.7.7.38		3-deoxy-manno-octulosonate cytidylyltransferase
+NJJMJPJC_00961	gene	189				
+NJJMJPJC_00961	CDS	189				hypothetical protein
+NJJMJPJC_00962	gene	1056	lpxK			
+NJJMJPJC_00962	CDS	1056	lpxK	2.7.1.130		Tetraacyldisaccharide 4'-kinase
+NJJMJPJC_00963	gene	1269	rhlE			
+NJJMJPJC_00963	CDS	1269	rhlE	3.6.4.13		ATP-dependent RNA helicase RhlE
+NJJMJPJC_00964	gene	948	coaA			
+NJJMJPJC_00964	CDS	948	coaA	2.7.1.33		Pantothenate kinase
+NJJMJPJC_00965	gene	1323	serS			
+NJJMJPJC_00965	CDS	1323	serS	6.1.1.11		Serine--tRNA ligase
+NJJMJPJC_00966	gene	777				
+NJJMJPJC_00966	CDS	777				hypothetical protein
+NJJMJPJC_00967	gene	1494				
+NJJMJPJC_00967	CDS	1494				Putative outer membrane protein precursor
+NJJMJPJC_00968	gene	1368	xseA			
+NJJMJPJC_00968	CDS	1368	xseA	3.1.11.6		Exodeoxyribonuclease 7 large subunit
+NJJMJPJC_00969	gene	933	thrB			
+NJJMJPJC_00969	CDS	933	thrB	2.7.1.39		Homoserine kinase
+NJJMJPJC_00970	gene	1419				
+NJJMJPJC_00970	CDS	1419		5.4.4.3		3-hydroxylaminophenol mutase
+NJJMJPJC_00971	gene	828	prmC			
+NJJMJPJC_00971	CDS	828	prmC	2.1.1.-		Release factor glutamine methyltransferase
+NJJMJPJC_00972	gene	1551	murJ			
+NJJMJPJC_00972	CDS	1551	murJ			putative peptidoglycan biosynthesis protein MurJ
+NJJMJPJC_00973	gene	246	fis			
+NJJMJPJC_00973	CDS	246	fis			DNA-binding protein Fis
+NJJMJPJC_00974	gene	1593	purH			
+NJJMJPJC_00974	CDS	1593	purH			Bifunctional purine biosynthesis protein PurH
+NJJMJPJC_00975	gene	999	hldD			
+NJJMJPJC_00975	CDS	999	hldD	5.1.3.20		ADP-L-glycero-D-manno-heptose-6-epimerase
+NJJMJPJC_00976	gene	1026				
+NJJMJPJC_00976	CDS	1026				hypothetical protein
+NJJMJPJC_00977	gene	816	apaH			
+NJJMJPJC_00977	CDS	816	apaH	3.6.1.41		Bis(5'-nucleosyl)-tetraphosphatase, symmetrical
+NJJMJPJC_00978	gene	1323	tig			
+NJJMJPJC_00978	CDS	1323	tig	5.2.1.8		Trigger factor
+NJJMJPJC_00979	gene	648	clpP			
+NJJMJPJC_00979	CDS	648	clpP	3.4.21.92		ATP-dependent Clp protease proteolytic subunit precursor
+NJJMJPJC_00980	gene	1305	clpX			
+NJJMJPJC_00980	CDS	1305	clpX			ATP-dependent Clp protease ATP-binding subunit ClpX
+NJJMJPJC_00981	gene	333	trxA			
+NJJMJPJC_00981	CDS	333	trxA			Thioredoxin
+NJJMJPJC_00982	gene	654	cmk			
+NJJMJPJC_00982	CDS	654	cmk	2.7.4.25		Cytidylate kinase
+NJJMJPJC_00983	gene	1674	rpsA			
+NJJMJPJC_00983	CDS	1674	rpsA			30S ribosomal protein S1
+NJJMJPJC_00984	gene	312	ihfB			
+NJJMJPJC_00984	CDS	312	ihfB			Integration host factor subunit beta
+NJJMJPJC_00985	gene	1557	leuA			
+NJJMJPJC_00985	CDS	1557	leuA	2.3.3.13		2-isopropylmalate synthase
+NJJMJPJC_00986	gene	528				
+NJJMJPJC_00986	CDS	528				hypothetical protein
+NJJMJPJC_00987	gene	1635	oppA			
+NJJMJPJC_00987	CDS	1635	oppA			Periplasmic oligopeptide-binding protein precursor
+NJJMJPJC_00988	gene	264	mppA			
+NJJMJPJC_00988	CDS	264	mppA			Periplasmic murein peptide-binding protein precursor
+NJJMJPJC_00989	gene	207				
+NJJMJPJC_00989	CDS	207				hypothetical protein
+NJJMJPJC_00990	gene	210				
+NJJMJPJC_00990	CDS	210				hypothetical protein
+NJJMJPJC_00991	gene	921	oppB			
+NJJMJPJC_00991	CDS	921	oppB			Oligopeptide transport system permease protein OppB
+NJJMJPJC_00992	gene	882	oppC			
+NJJMJPJC_00992	CDS	882	oppC			Oligopeptide transport system permease protein OppC
+NJJMJPJC_00993	gene	822	oppD			
+NJJMJPJC_00993	CDS	822	oppD			Oligopeptide transport ATP-binding protein OppD
+NJJMJPJC_00994	gene	210				
+NJJMJPJC_00994	CDS	210				hypothetical protein
+NJJMJPJC_00995	gene	177				
+NJJMJPJC_00995	CDS	177				hypothetical protein
+NJJMJPJC_00996	gene	822	oppF			
+NJJMJPJC_00996	CDS	822	oppF			Oligopeptide transport ATP-binding protein OppF
+NJJMJPJC_00997	gene	489				
+NJJMJPJC_00997	CDS	489		2.7.7.70		D-beta-D-heptose 1-phosphate adenylyltransferase
+NJJMJPJC_00998	gene	225				
+NJJMJPJC_00998	CDS	225				hypothetical protein
+NJJMJPJC_00999	gene	372	erpA			
+NJJMJPJC_00999	CDS	372	erpA			Iron-sulfur cluster insertion protein ErpA
+NJJMJPJC_01000	gene	216				
+NJJMJPJC_01000	CDS	216				hypothetical protein
+NJJMJPJC_01001	gene	204				
+NJJMJPJC_01001	CDS	204				hypothetical protein
+NJJMJPJC_01002	gene	192				
+NJJMJPJC_01002	CDS	192				hypothetical protein
+NJJMJPJC_01003	gene	216	trpE			
+NJJMJPJC_01003	CDS	216	trpE	4.1.3.27		Anthranilate synthase component 1
+NJJMJPJC_01004	gene	1758	msbA			
+NJJMJPJC_01004	CDS	1758	msbA	3.6.3.-		Lipid A export ATP-binding/permease protein MsbA
+NJJMJPJC_01005	gene	780	fpr			
+NJJMJPJC_01005	CDS	780	fpr	1.18.1.2		Ferredoxin--NADP reductase
+NJJMJPJC_01006	gene	1197	tyrB			
+NJJMJPJC_01006	CDS	1197	tyrB	2.6.1.57		Aromatic-amino-acid aminotransferase
+NJJMJPJC_01007	gene	567	rsxB			
+NJJMJPJC_01007	CDS	567	rsxB			Electron transport complex subunit RsxB
+NJJMJPJC_01008	gene	1224	gltS			
+NJJMJPJC_01008	CDS	1224	gltS			Sodium/glutamate symport carrier protein
+NJJMJPJC_01009	gene	627	hisH1			
+NJJMJPJC_01009	CDS	627	hisH1	2.4.2.-		Imidazole glycerol phosphate synthase subunit HisH 1
+NJJMJPJC_01010	gene	198	hisB_1			
+NJJMJPJC_01010	CDS	198	hisB_1	4.2.1.19		Imidazoleglycerol-phosphate dehydratase
+NJJMJPJC_01011	gene	345	hisB_2			
+NJJMJPJC_01011	CDS	345	hisB_2	4.2.1.19		Imidazoleglycerol-phosphate dehydratase
+NJJMJPJC_01012	gene	1026	hisC2			
+NJJMJPJC_01012	CDS	1026	hisC2	2.6.1.9		Histidinol-phosphate aminotransferase 2
+NJJMJPJC_01013	gene	1392	ahcY			
+NJJMJPJC_01013	CDS	1392	ahcY	3.3.1.1		Adenosylhomocysteinase
+NJJMJPJC_01014	gene	1719				
+NJJMJPJC_01014	CDS	1719				hypothetical protein
+NJJMJPJC_01015	gene	1128				
+NJJMJPJC_01015	CDS	1128				hypothetical protein
+NJJMJPJC_01016	gene	705	ubiG			
+NJJMJPJC_01016	CDS	705	ubiG	2.1.1.222		Ubiquinone biosynthesis O-methyltransferase
+NJJMJPJC_01017	gene	1320	mtaD			
+NJJMJPJC_01017	CDS	1320	mtaD	3.5.4.28		5-methylthioadenosine/S-adenosylhomocysteine deaminase
+NJJMJPJC_01018	gene	1800	lepA			
+NJJMJPJC_01018	CDS	1800	lepA	3.6.5.-		Elongation factor 4
+NJJMJPJC_01019	gene	993				
+NJJMJPJC_01019	CDS	993				hypothetical protein
+NJJMJPJC_01020	gene	504	dsbB			
+NJJMJPJC_01020	CDS	504	dsbB			Disulfide bond formation protein B
+NJJMJPJC_01021	gene	1839	hscA			
+NJJMJPJC_01021	CDS	1839	hscA			Chaperone protein HscA
+NJJMJPJC_01022	gene	528	hscB			
+NJJMJPJC_01022	CDS	528	hscB			Co-chaperone protein HscB 
+NJJMJPJC_01023	gene	321	iscA			
+NJJMJPJC_01023	CDS	321	iscA			Iron-binding protein IscA
+NJJMJPJC_01024	gene	387	iscU			
+NJJMJPJC_01024	CDS	387	iscU			NifU-like protein
+NJJMJPJC_01025	gene	1218	iscS			
+NJJMJPJC_01025	CDS	1218	iscS	2.8.1.7		Cysteine desulfurase
+NJJMJPJC_01026	gene	477	iscR			
+NJJMJPJC_01026	CDS	477	iscR			HTH-type transcriptional regulator IscR
+NJJMJPJC_01027	gene	777	map			
+NJJMJPJC_01027	CDS	777	map	3.4.11.18		Methionine aminopeptidase
+NJJMJPJC_01028	gene	801	trpC			
+NJJMJPJC_01028	CDS	801	trpC	4.1.1.48		Indole-3-glycerol phosphate synthase
+NJJMJPJC_01029	gene	147				
+NJJMJPJC_01029	CDS	147				hypothetical protein
+NJJMJPJC_01030	gene	123				
+NJJMJPJC_01030	CDS	123				hypothetical protein
+NJJMJPJC_01031	gene	3606	carB_1			
+NJJMJPJC_01031	CDS	3606	carB_1			Carbamoyl-phosphate synthase large chain
+NJJMJPJC_01032	gene	1776	atzF			
+NJJMJPJC_01032	CDS	1776	atzF	3.5.1.54		Allophanate hydrolase
+NJJMJPJC_01033	gene	948	birA			
+NJJMJPJC_01033	CDS	948	birA	6.3.4.15		Bifunctional ligase/repressor BirA
+NJJMJPJC_01034	gene	132				
+NJJMJPJC_01034	CDS	132				hypothetical protein
+NJJMJPJC_01035	gene	1203	lldD			
+NJJMJPJC_01035	CDS	1203	lldD	1.1.2.3		L-lactate dehydrogenase [cytochrome]
+NJJMJPJC_01036	gene	300				
+NJJMJPJC_01036	CDS	300				hypothetical protein
+NJJMJPJC_01037	gene	282				
+NJJMJPJC_01037	CDS	282				hypothetical protein
+NJJMJPJC_01038	gene	183				
+NJJMJPJC_01038	CDS	183				hypothetical protein
+NJJMJPJC_01039	gene	249				
+NJJMJPJC_01039	CDS	249				hypothetical protein
+NJJMJPJC_01040	gene	114				
+NJJMJPJC_01040	CDS	114				hypothetical protein
+NJJMJPJC_01041	gene	150				
+NJJMJPJC_01041	CDS	150				hypothetical protein
+NJJMJPJC_01042	gene	477				
+NJJMJPJC_01042	CDS	477				hypothetical protein
+NJJMJPJC_01043	gene	276	rpmE2			
+NJJMJPJC_01043	CDS	276	rpmE2			50S ribosomal protein L31 type B
+NJJMJPJC_01044	gene	1224	alaA			
+NJJMJPJC_01044	CDS	1224	alaA	2.6.1.2		Glutamate-pyruvate aminotransferase AlaA
+NJJMJPJC_01045	gene	657				
+NJJMJPJC_01045	CDS	657				hypothetical protein
+NJJMJPJC_01046	gene	789				
+NJJMJPJC_01046	CDS	789		3.5.1.111		2-oxoglutaramate amidase
+NJJMJPJC_01047	gene	1092	lptG			
+NJJMJPJC_01047	CDS	1092	lptG			Lipopolysaccharide export system permease protein LptG
+NJJMJPJC_01048	gene	1104	lptF			
+NJJMJPJC_01048	CDS	1104	lptF			Lipopolysaccharide export system permease protein LptF
+NJJMJPJC_01049	gene	1464	pepA			
+NJJMJPJC_01049	CDS	1464	pepA	3.4.11.10		cytosol aminopeptidase
+NJJMJPJC_01050	gene	396				
+NJJMJPJC_01050	CDS	396				hypothetical protein
+NJJMJPJC_01051	gene	273				
+NJJMJPJC_01051	CDS	273				hypothetical protein
+NJJMJPJC_01052	gene	534	hslV			
+NJJMJPJC_01052	CDS	534	hslV	3.4.25.2		ATP-dependent protease subunit HslV
+NJJMJPJC_01053	gene	1347	hslU			
+NJJMJPJC_01053	CDS	1347	hslU			ATP-dependent protease ATPase subunit HslU
+NJJMJPJC_01054	gene	2076				
+NJJMJPJC_01054	CDS	2076				hypothetical protein
+NJJMJPJC_01055	gene	441	rnhA			
+NJJMJPJC_01055	CDS	441	rnhA	3.1.26.4		Ribonuclease H
+NJJMJPJC_01056	gene	3213	carB_2			
+NJJMJPJC_01056	CDS	3213	carB_2	6.3.5.5		Carbamoyl-phosphate synthase large chain
+NJJMJPJC_01057	gene	1155	carA			
+NJJMJPJC_01057	CDS	1155	carA	6.3.5.5		Carbamoyl-phosphate synthase small chain
+NJJMJPJC_01058	gene	426				
+NJJMJPJC_01058	CDS	426				hypothetical protein
+NJJMJPJC_01059	gene	2679	leuS			
+NJJMJPJC_01059	CDS	2679	leuS	6.1.1.4		Leucine--tRNA ligase
+NJJMJPJC_01060	gene	3774				
+NJJMJPJC_01060	CDS	3774				hypothetical protein
+NJJMJPJC_01061	gene	1815	tama			
+NJJMJPJC_01061	CDS	1815	tama			Translocation and assembly module TamA precursor
+NJJMJPJC_01062	gene	567	tsaC			
+NJJMJPJC_01062	CDS	567	tsaC	2.7.7.87		Threonylcarbamoyl-AMP synthase
+NJJMJPJC_01063	gene	2046	glyS			
+NJJMJPJC_01063	CDS	2046	glyS	6.1.1.14		Glycine--tRNA ligase beta subunit
+NJJMJPJC_01064	gene	915	glyQ			
+NJJMJPJC_01064	CDS	915	glyQ	6.1.1.14		Glycine--tRNA ligase alpha subunit
+NJJMJPJC_01065	gene	267				
+NJJMJPJC_01065	CDS	267				hypothetical protein
+NJJMJPJC_01066	gene	1083	ftsY			
+NJJMJPJC_01066	CDS	1083	ftsY			Signal recognition particle receptor FtsY
+NJJMJPJC_01067	gene	2832	mutS			
+NJJMJPJC_01067	CDS	2832	mutS			DNA mismatch repair protein MutS
+NJJMJPJC_01068	gene	1638	pgi			
+NJJMJPJC_01068	CDS	1638	pgi	5.3.1.9		Glucose-6-phosphate isomerase
+NJJMJPJC_01069	gene	918				
+NJJMJPJC_01069	CDS	918				hypothetical protein
+NJJMJPJC_01070	gene	1260	murA			
+NJJMJPJC_01070	CDS	1260	murA	2.5.1.7		UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+NJJMJPJC_01071	gene	1737	fadD_1			
+NJJMJPJC_01071	CDS	1737	fadD_1	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+NJJMJPJC_01072	gene	1683	fadD_2			
+NJJMJPJC_01072	CDS	1683	fadD_2	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+NJJMJPJC_01073	gene	1074	mnmA			
+NJJMJPJC_01073	CDS	1074	mnmA	2.8.1.-		tRNA-specific 2-thiouridylase MnmA
+NJJMJPJC_01074	gene	462	dut			
+NJJMJPJC_01074	CDS	462	dut	3.6.1.23		Deoxyuridine 5'-triphosphate nucleotidohydrolase
+NJJMJPJC_01075	gene	240	mpl			
+NJJMJPJC_01075	CDS	240	mpl	6.3.2.-		UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+NJJMJPJC_01076	gene	597	murC_1			
+NJJMJPJC_01076	CDS	597	murC_1	6.3.2.8		UDP-N-acetylmuramate--L-alanine ligase
+NJJMJPJC_01077	gene	228				
+NJJMJPJC_01077	CDS	228				hypothetical protein
+NJJMJPJC_01078	gene	1356	mnmE			
+NJJMJPJC_01078	CDS	1356	mnmE	3.6.-.-		tRNA modification GTPase MnmE
+NJJMJPJC_01079	gene	906	lpxC			
+NJJMJPJC_01079	CDS	906	lpxC	3.5.1.-		UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase
+NJJMJPJC_01080	gene	966	rfaC			
+NJJMJPJC_01080	CDS	966	rfaC	2.-.-.-		Lipopolysaccharide heptosyltransferase 1
+NJJMJPJC_01081	gene	759	etfB			
+NJJMJPJC_01081	CDS	759	etfB			Electron transfer flavoprotein subunit beta
+NJJMJPJC_01082	gene	945	etfA			
+NJJMJPJC_01082	CDS	945	etfA			Electron transfer flavoprotein subunit alpha
+NJJMJPJC_01083	gene	621	yigZ			
+NJJMJPJC_01083	CDS	621	yigZ			IMPACT family member YigZ
+NJJMJPJC_01084	gene	1251	purD			
+NJJMJPJC_01084	CDS	1251	purD	6.3.4.13		Phosphoribosylamine--glycine ligase
+NJJMJPJC_01085	gene	693	rmpM			
+NJJMJPJC_01085	CDS	693	rmpM			Outer membrane protein class 4 precursor
+NJJMJPJC_01086	gene	1623				
+NJJMJPJC_01086	CDS	1623				hypothetical protein
+NJJMJPJC_01087	gene	600	lolB			
+NJJMJPJC_01087	CDS	600	lolB			Outer-membrane lipoprotein LolB
+NJJMJPJC_01088	gene	822	ispE			
+NJJMJPJC_01088	CDS	822	ispE	2.7.1.148		4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+NJJMJPJC_01089	gene	76				
+NJJMJPJC_01089	tRNA	76				tRNA-Gln(ttg)
+NJJMJPJC_01090	gene	1047	prs			
+NJJMJPJC_01090	CDS	1047	prs	2.7.6.1		Ribose-phosphate pyrophosphokinase
+NJJMJPJC_01091	gene	576	rplY			
+NJJMJPJC_01091	CDS	576	rplY			50S ribosomal protein L25
+NJJMJPJC_01092	gene	2205	lip-1_4			
+NJJMJPJC_01092	CDS	2205	lip-1_4	3.1.1.3		Lipase 1 precursor
+NJJMJPJC_01093	gene	2211	lip-1_5			
+NJJMJPJC_01093	CDS	2211	lip-1_5	3.1.1.3		Lipase 1 precursor
+NJJMJPJC_01094	gene	1383	purB			
+NJJMJPJC_01094	CDS	1383	purB	4.3.2.2		Adenylosuccinate lyase
+NJJMJPJC_01095	gene	276				
+NJJMJPJC_01095	CDS	276				hypothetical protein
+NJJMJPJC_01096	gene	750	lpxH			
+NJJMJPJC_01096	CDS	750	lpxH	3.6.1.54		UDP-2,3-diacylglucosamine hydrolase
+NJJMJPJC_01097	gene	1026				
+NJJMJPJC_01097	CDS	1026				hypothetical protein
+NJJMJPJC_01098	gene	1518	lysS			
+NJJMJPJC_01098	CDS	1518	lysS	6.1.1.6		Lysine--tRNA ligase
+NJJMJPJC_01099	gene	825	ppsR			
+NJJMJPJC_01099	CDS	825	ppsR	2.7.11.-		Phosphoenolpyruvate synthase regulatory protein
+NJJMJPJC_01100	gene	2487	ppsA			
+NJJMJPJC_01100	CDS	2487	ppsA	2.7.9.2		Phosphoenolpyruvate synthase
+NJJMJPJC_01101	gene	927	pyrB			
+NJJMJPJC_01101	CDS	927	pyrB	2.1.3.2		Aspartate carbamoyltransferase catalytic chain
+NJJMJPJC_01102	gene	465	pyrI			
+NJJMJPJC_01102	CDS	465	pyrI			Aspartate carbamoyltransferase regulatory chain
+NJJMJPJC_01103	gene	489	rppH			
+NJJMJPJC_01103	CDS	489	rppH	3.6.1.-		RNA pyrophosphohydrolase
+NJJMJPJC_01104	gene	138				
+NJJMJPJC_01104	CDS	138				hypothetical protein
+NJJMJPJC_01105	gene	693	tsaB			
+NJJMJPJC_01105	CDS	693	tsaB			tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+NJJMJPJC_01106	gene	447				
+NJJMJPJC_01106	CDS	447				hypothetical protein
+NJJMJPJC_01107	gene	606				
+NJJMJPJC_01107	CDS	606				hypothetical protein
+NJJMJPJC_01108	gene	1842	ppiD			
+NJJMJPJC_01108	CDS	1842	ppiD	5.2.1.8		Peptidyl-prolyl cis-trans isomerase D
+NJJMJPJC_01109	gene	414	ihfA_2			
+NJJMJPJC_01109	CDS	414	ihfA_2			Integration host factor subunit alpha
+NJJMJPJC_01110	gene	2466	lon			
+NJJMJPJC_01110	CDS	2466	lon	3.4.21.53		Lon protease
+NJJMJPJC_01111	gene	129				
+NJJMJPJC_01111	CDS	129				hypothetical protein
+NJJMJPJC_01112	gene	378	pepN			
+NJJMJPJC_01112	CDS	378	pepN	3.4.11.2		Aminopeptidase N
+NJJMJPJC_01113	gene	90				
+NJJMJPJC_01113	CDS	90				hypothetical protein
+NJJMJPJC_01114	gene	318	cyaY			
+NJJMJPJC_01114	CDS	318	cyaY			Protein CyaY
+NJJMJPJC_01115	gene	1317	lysA			
+NJJMJPJC_01115	CDS	1317	lysA	4.1.1.20		Diaminopimelate decarboxylase
+NJJMJPJC_01116	gene	252				
+NJJMJPJC_01116	CDS	252				hypothetical protein
+NJJMJPJC_01117	gene	1065	aroF			
+NJJMJPJC_01117	CDS	1065	aroF	2.5.1.54		Phospho-2-dehydro-3-deoxyheptonate aldolase, Tyr-sensitive
+NJJMJPJC_01118	gene	696				
+NJJMJPJC_01118	CDS	696				hypothetical protein
+NJJMJPJC_01119	gene	795				
+NJJMJPJC_01119	CDS	795				hypothetical protein
+NJJMJPJC_01120	gene	471	mlaD			
+NJJMJPJC_01120	CDS	471	mlaD			putative phospholipid ABC transporter-binding protein MlaD
+NJJMJPJC_01121	gene	780	mlaE			
+NJJMJPJC_01121	CDS	780	mlaE			putative phospholipid ABC transporter permease protein MlaE
+NJJMJPJC_01122	gene	738	mlaF			
+NJJMJPJC_01122	CDS	738	mlaF	3.6.3.-		putative phospholipid import ATP-binding protein MlaF
+NJJMJPJC_01123	gene	966	pdxA1			
+NJJMJPJC_01123	CDS	966	pdxA1	1.1.1.262		4-hydroxythreonine-4-phosphate dehydrogenase 1
+NJJMJPJC_01124	gene	636	surA			
+NJJMJPJC_01124	CDS	636	surA	5.2.1.8		Chaperone SurA
+NJJMJPJC_01125	gene	2376	lptD			
+NJJMJPJC_01125	CDS	2376	lptD			LPS-assembly protein LptD precursor
+NJJMJPJC_01126	gene	1467	ttgC			
+NJJMJPJC_01126	CDS	1467	ttgC			putative efflux pump outer membrane protein TtgC precursor
+NJJMJPJC_01127	gene	1146	yhhJ			
+NJJMJPJC_01127	CDS	1146	yhhJ			Inner membrane transport permease YhhJ
+NJJMJPJC_01128	gene	2769	btuD_3			
+NJJMJPJC_01128	CDS	2769	btuD_3	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+NJJMJPJC_01129	gene	981				
+NJJMJPJC_01129	CDS	981				hypothetical protein
+NJJMJPJC_01130	gene	501	mug			
+NJJMJPJC_01130	CDS	501	mug	3.2.2.28		G/U mismatch-specific DNA glycosylase
+NJJMJPJC_01131	gene	783	yjjV			
+NJJMJPJC_01131	CDS	783	yjjV	3.1.21.-		putative deoxyribonuclease YjjV
+NJJMJPJC_01132	gene	501				
+NJJMJPJC_01132	CDS	501				hypothetical protein
+NJJMJPJC_01133	gene	822	dapF			
+NJJMJPJC_01133	CDS	822	dapF	5.1.1.7		Diaminopimelate epimerase
+NJJMJPJC_01134	gene	621				
+NJJMJPJC_01134	CDS	621				hypothetical protein
+NJJMJPJC_01135	gene	246				
+NJJMJPJC_01135	CDS	246				hypothetical protein
+NJJMJPJC_01136	gene	585				
+NJJMJPJC_01136	CDS	585				hypothetical protein
+NJJMJPJC_01137	gene	408				
+NJJMJPJC_01137	CDS	408				hypothetical protein
+NJJMJPJC_01138	gene	465				
+NJJMJPJC_01138	CDS	465				hypothetical protein
+NJJMJPJC_01139	gene	1374				
+NJJMJPJC_01139	CDS	1374				hypothetical protein
+NJJMJPJC_01140	gene	168				
+NJJMJPJC_01140	CDS	168				hypothetical protein
+NJJMJPJC_01141	gene	210				
+NJJMJPJC_01141	CDS	210				hypothetical protein
+NJJMJPJC_01142	gene	1164	metZ			
+NJJMJPJC_01142	CDS	1164	metZ	2.5.1.-		O-succinylhomoserine sulfhydrylase
+NJJMJPJC_01143	gene	504	coaD			
+NJJMJPJC_01143	CDS	504	coaD	2.7.7.3		Phosphopantetheine adenylyltransferase
+NJJMJPJC_01144	gene	1131	fabH			
+NJJMJPJC_01144	CDS	1131	fabH	2.3.1.180		3-oxoacyl-[acyl-carrier-protein] synthase 3
+NJJMJPJC_01145	gene	156				
+NJJMJPJC_01145	CDS	156				hypothetical protein
+NJJMJPJC_01146	gene	828	mutM			
+NJJMJPJC_01146	CDS	828	mutM	3.2.2.23		Formamidopyrimidine-DNA glycosylase
+NJJMJPJC_01147	gene	1839	glmS			
+NJJMJPJC_01147	CDS	1839	glmS	2.6.1.16		Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+NJJMJPJC_01148	gene	1389	glmU			
+NJJMJPJC_01148	CDS	1389	glmU			Bifunctional protein GlmU
+NJJMJPJC_01149	gene	1581	guaA			
+NJJMJPJC_01149	CDS	1581	guaA	6.3.5.2		GMP synthase [glutamine-hydrolyzing]
+NJJMJPJC_01150	gene	447	smpB			
+NJJMJPJC_01150	CDS	447	smpB			SsrA-binding protein
+NJJMJPJC_01151	gene	1683				
+NJJMJPJC_01151	CDS	1683				hypothetical protein
+NJJMJPJC_01152	gene	1533				
+NJJMJPJC_01152	CDS	1533				hypothetical protein
+NJJMJPJC_01153	gene	693				
+NJJMJPJC_01153	CDS	693				hypothetical protein
+NJJMJPJC_01154	gene	1062	murB			
+NJJMJPJC_01154	CDS	1062	murB	1.3.1.98		UDP-N-acetylenolpyruvoylglucosamine reductase
+NJJMJPJC_01155	gene	1281	ycaD			
+NJJMJPJC_01155	CDS	1281	ycaD			putative MFS-type transporter YcaD
+NJJMJPJC_01156	gene	342	fdx_1			
+NJJMJPJC_01156	CDS	342	fdx_1			2Fe-2S ferredoxin
+NJJMJPJC_01157	gene	642	pdxH			
+NJJMJPJC_01157	CDS	642	pdxH	1.4.3.5		Pyridoxine/pyridoxamine 5'-phosphate oxidase
+NJJMJPJC_01158	gene	978	ybeZ			
+NJJMJPJC_01158	CDS	978	ybeZ			PhoH-like protein
+NJJMJPJC_01159	gene	1902	uup			
+NJJMJPJC_01159	CDS	1902	uup			ABC transporter ATP-binding protein uup
+NJJMJPJC_01160	gene	1095	ribBA			
+NJJMJPJC_01160	CDS	1095	ribBA			Riboflavin biosynthesis protein RibBA
+NJJMJPJC_01161	gene	762				
+NJJMJPJC_01161	CDS	762				hypothetical protein
+NJJMJPJC_01162	gene	804	folP			
+NJJMJPJC_01162	CDS	804	folP	2.5.1.15		Dihydropteroate synthase
+NJJMJPJC_01163	gene	960				
+NJJMJPJC_01163	CDS	960		4.3.1.9		Glucosaminate ammonia-lyase
+NJJMJPJC_01164	gene	624				
+NJJMJPJC_01164	CDS	624				hypothetical protein
+NJJMJPJC_01165	gene	855	folD			
+NJJMJPJC_01165	CDS	855	folD			Bifunctional protein FolD protein
+NJJMJPJC_01166	gene	570	tag			
+NJJMJPJC_01166	CDS	570	tag	3.2.2.20		DNA-3-methyladenine glycosylase 1
+NJJMJPJC_01167	gene	561	ymdB			
+NJJMJPJC_01167	CDS	561	ymdB	3.5.1.-		O-acetyl-ADP-ribose deacetylase
+NJJMJPJC_01168	gene	1299	aceA			
+NJJMJPJC_01168	CDS	1299	aceA	4.1.3.1		Isocitrate lyase
+NJJMJPJC_01169	gene	1215				
+NJJMJPJC_01169	CDS	1215				hypothetical protein
+NJJMJPJC_01170	gene	1188				
+NJJMJPJC_01170	CDS	1188				hypothetical protein
+NJJMJPJC_01171	gene	921				
+NJJMJPJC_01171	CDS	921				hypothetical protein
+NJJMJPJC_01172	gene	924	glfT1			
+NJJMJPJC_01172	CDS	924	glfT1	2.4.1.287		Galactofuranosyl transferase GlfT1
+NJJMJPJC_01173	gene	1161	rfbD			
+NJJMJPJC_01173	CDS	1161	rfbD	5.4.99.9		UDP-galactopyranose mutase precursor
+NJJMJPJC_01174	gene	1824	glfT2			
+NJJMJPJC_01174	CDS	1824	glfT2	2.4.1.288		Galactofuranosyl transferase GlfT2
+NJJMJPJC_01175	gene	1359				
+NJJMJPJC_01175	CDS	1359				hypothetical protein
+NJJMJPJC_01176	gene	378				
+NJJMJPJC_01176	CDS	378				hypothetical protein
+NJJMJPJC_01177	gene	783	tagH			
+NJJMJPJC_01177	CDS	783	tagH	3.6.3.40		Teichoic acids export ATP-binding protein TagH
+NJJMJPJC_01178	gene	795				
+NJJMJPJC_01178	CDS	795				hypothetical protein
+NJJMJPJC_01179	gene	903				
+NJJMJPJC_01179	CDS	903				hypothetical protein
+NJJMJPJC_01180	gene	816				
+NJJMJPJC_01180	CDS	816				hypothetical protein
+NJJMJPJC_01181	gene	882				
+NJJMJPJC_01181	CDS	882				hypothetical protein
+NJJMJPJC_01182	gene	765	dsbC			
+NJJMJPJC_01182	CDS	765	dsbC			putative thiol:disulfide interchange protein DsbC precursor
+NJJMJPJC_01183	gene	1161	ftsZ			
+NJJMJPJC_01183	CDS	1161	ftsZ			Cell division protein FtsZ
+NJJMJPJC_01184	gene	1224	ftsA			
+NJJMJPJC_01184	CDS	1224	ftsA			Cell division protein FtsA
+NJJMJPJC_01185	gene	279				
+NJJMJPJC_01185	CDS	279				hypothetical protein
+NJJMJPJC_01186	gene	1359				
+NJJMJPJC_01186	CDS	1359				hypothetical protein
+NJJMJPJC_01187	gene	921				
+NJJMJPJC_01187	CDS	921				hypothetical protein
+NJJMJPJC_01188	gene	471				
+NJJMJPJC_01188	CDS	471				hypothetical protein
+NJJMJPJC_01189	gene	525				
+NJJMJPJC_01189	CDS	525				hypothetical protein
+NJJMJPJC_01190	gene	975	yrbG			
+NJJMJPJC_01190	CDS	975	yrbG			Inner membrane protein YrbG
+NJJMJPJC_01191	gene	537				
+NJJMJPJC_01191	CDS	537				hypothetical protein
+NJJMJPJC_01192	gene	855	ubiA			
+NJJMJPJC_01192	CDS	855	ubiA	2.5.1.-		4-hydroxybenzoate octaprenyltransferase
+NJJMJPJC_01193	gene	450	ptsN			
+NJJMJPJC_01193	CDS	450	ptsN	2.7.1.-		Nitrogen regulatory protein
+NJJMJPJC_01194	gene	981	hprK			
+NJJMJPJC_01194	CDS	981	hprK	2.7.11.-		HPr kinase/phosphorylase
+NJJMJPJC_01195	gene	591	plsY			
+NJJMJPJC_01195	CDS	591	plsY	2.3.1.15		putative glycerol-3-phosphate acyltransferase
+NJJMJPJC_01196	gene	393	folB			
+NJJMJPJC_01196	CDS	393	folB	4.1.2.25		Dihydroneopterin aldolase
+NJJMJPJC_01197	gene	885	ppnK			
+NJJMJPJC_01197	CDS	885	ppnK	2.7.1.23		putative inorganic polyphosphate/ATP-NAD kinase
+NJJMJPJC_01198	gene	1656	recN			
+NJJMJPJC_01198	CDS	1656	recN			DNA repair protein RecN
+NJJMJPJC_01199	gene	282				
+NJJMJPJC_01199	CDS	282				hypothetical protein
+NJJMJPJC_01200	gene	1134	nrdB			
+NJJMJPJC_01200	CDS	1134	nrdB	1.17.4.1		Ribonucleoside-diphosphate reductase 1 subunit beta
+NJJMJPJC_01201	gene	2277	nrdA			
+NJJMJPJC_01201	CDS	2277	nrdA	1.17.4.1		Ribonucleoside-diphosphate reductase 1 subunit alpha
+NJJMJPJC_01202	gene	1311	rarA			
+NJJMJPJC_01202	CDS	1311	rarA			Replication-associated recombination protein A
+NJJMJPJC_01203	gene	291	GATC			
+NJJMJPJC_01203	CDS	291	GATC			Glutamyl-tRNA(Gln) amidotransferase subunit C, chloroplastic/mitochondrial
+NJJMJPJC_01204	gene	1443	gatA			
+NJJMJPJC_01204	CDS	1443	gatA	6.3.5.-		Glutamyl-tRNA(Gln) amidotransferase subunit A
+NJJMJPJC_01205	gene	1476	gatB			
+NJJMJPJC_01205	CDS	1476	gatB	6.3.5.-		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+NJJMJPJC_01206	gene	510				
+NJJMJPJC_01206	CDS	510				hypothetical protein
+NJJMJPJC_01207	gene	972	holA			
+NJJMJPJC_01207	CDS	972	holA	2.7.7.7		DNA polymerase III subunit delta
+NJJMJPJC_01208	gene	894	era			
+NJJMJPJC_01208	CDS	894	era			GTPase Era
+NJJMJPJC_01209	gene	681	rnc			
+NJJMJPJC_01209	CDS	681	rnc	3.1.26.3		Ribonuclease 3
+NJJMJPJC_01210	gene	77				
+NJJMJPJC_01210	tRNA	77				tRNA-Arg(acg)
+NJJMJPJC_01211	gene	75				
+NJJMJPJC_01211	tRNA	75				tRNA-Glu(ttc)
+NJJMJPJC_01212	gene	609	ubiC			
+NJJMJPJC_01212	CDS	609	ubiC	4.1.3.40		Chorismate pyruvate-lyase
+NJJMJPJC_01213	gene	300				
+NJJMJPJC_01213	CDS	300				hypothetical protein
+NJJMJPJC_01214	gene	177				
+NJJMJPJC_01214	CDS	177				hypothetical protein
+NJJMJPJC_01215	gene	255				
+NJJMJPJC_01215	CDS	255				hypothetical protein
+NJJMJPJC_01216	gene	987				
+NJJMJPJC_01216	CDS	987				hypothetical protein
+NJJMJPJC_01217	gene	246				
+NJJMJPJC_01217	CDS	246				hypothetical protein
+NJJMJPJC_01218	gene	1140				
+NJJMJPJC_01218	CDS	1140				hypothetical protein
+NJJMJPJC_01219	gene	549				
+NJJMJPJC_01219	CDS	549				hypothetical protein
+NJJMJPJC_01220	gene	264				
+NJJMJPJC_01220	CDS	264				hypothetical protein
+NJJMJPJC_01221	gene	339				
+NJJMJPJC_01221	CDS	339				hypothetical protein
+NJJMJPJC_01222	gene	1155	metC			
+NJJMJPJC_01222	CDS	1155	metC	4.4.1.8		Cystathionine beta-lyase
+NJJMJPJC_01223	gene	672				
+NJJMJPJC_01223	CDS	672		3.-.-.-		putative metallo-hydrolase
+NJJMJPJC_01224	gene	879	nnr			
+NJJMJPJC_01224	CDS	879	nnr			Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+NJJMJPJC_01225	gene	495				
+NJJMJPJC_01225	CDS	495		5.2.1.8		Peptidyl-prolyl cis-trans isomerase cyp18
+NJJMJPJC_01226	gene	1005	fbp			
+NJJMJPJC_01226	CDS	1005	fbp	3.1.3.11		Fructose-1,6-bisphosphatase class 1
+NJJMJPJC_01227	gene	828	rlmJ			
+NJJMJPJC_01227	CDS	828	rlmJ	2.1.1.266		Ribosomal RNA large subunit methyltransferase J
+NJJMJPJC_01228	gene	2190	uvrD			
+NJJMJPJC_01228	CDS	2190	uvrD	3.6.4.12		DNA helicase II
+NJJMJPJC_01229	gene	510				
+NJJMJPJC_01229	CDS	510				hypothetical protein
+NJJMJPJC_01230	gene	2688	glnE			
+NJJMJPJC_01230	CDS	2688	glnE	2.7.7.42		Glutamate-ammonia-ligase adenylyltransferase
+NJJMJPJC_01231	gene	987	mdh			
+NJJMJPJC_01231	CDS	987	mdh	1.1.1.37		Malate dehydrogenase
+NJJMJPJC_01232	gene	375	sdhC			
+NJJMJPJC_01232	CDS	375	sdhC			Succinate dehydrogenase cytochrome b556 subunit
+NJJMJPJC_01233	gene	348	sdhD			
+NJJMJPJC_01233	CDS	348	sdhD			Succinate dehydrogenase hydrophobic membrane anchor subunit
+NJJMJPJC_01234	gene	1761	sdhA			
+NJJMJPJC_01234	CDS	1761	sdhA	1.3.99.1		Succinate dehydrogenase flavoprotein subunit
+NJJMJPJC_01235	gene	705	sdhB			
+NJJMJPJC_01235	CDS	705	sdhB	1.3.99.1		Succinate dehydrogenase iron-sulfur subunit
+NJJMJPJC_01236	gene	270				
+NJJMJPJC_01236	CDS	270				hypothetical protein
+NJJMJPJC_01237	gene	1278	gltA			
+NJJMJPJC_01237	CDS	1278	gltA	2.3.3.1		Citrate synthase
+NJJMJPJC_01238	gene	276				
+NJJMJPJC_01238	CDS	276				hypothetical protein
+NJJMJPJC_01239	gene	684				
+NJJMJPJC_01239	CDS	684				hypothetical protein
+NJJMJPJC_01240	gene	237				
+NJJMJPJC_01240	CDS	237				hypothetical protein
+NJJMJPJC_01241	gene	267				
+NJJMJPJC_01241	CDS	267				hypothetical protein
+NJJMJPJC_01242	gene	345				
+NJJMJPJC_01242	CDS	345				hypothetical protein
+NJJMJPJC_01243	gene	450	cynS			
+NJJMJPJC_01243	CDS	450	cynS	4.2.1.104		Cyanate hydratase
+NJJMJPJC_01244	gene	195				
+NJJMJPJC_01244	CDS	195				hypothetical protein
+NJJMJPJC_01245	gene	129				
+NJJMJPJC_01245	CDS	129				hypothetical protein
+NJJMJPJC_01246	gene	471				
+NJJMJPJC_01246	CDS	471				hypothetical protein
+NJJMJPJC_01247	gene	135				
+NJJMJPJC_01247	CDS	135				hypothetical protein
+NJJMJPJC_01248	gene	258				
+NJJMJPJC_01248	CDS	258				hypothetical protein
+NJJMJPJC_01249	gene	771				
+NJJMJPJC_01249	CDS	771				hypothetical protein
+NJJMJPJC_01250	gene	915	pvuIIM			
+NJJMJPJC_01250	CDS	915	pvuIIM	2.1.1.113		Modification methylase PvuII
+NJJMJPJC_01251	gene	936				
+NJJMJPJC_01251	CDS	936				hypothetical protein
+NJJMJPJC_01252	gene	450				
+NJJMJPJC_01252	CDS	450				hypothetical protein
+NJJMJPJC_01253	gene	279				
+NJJMJPJC_01253	CDS	279				hypothetical protein
+NJJMJPJC_01254	gene	399				
+NJJMJPJC_01254	CDS	399				hypothetical protein
+NJJMJPJC_01255	gene	102				
+NJJMJPJC_01255	CDS	102				hypothetical protein
+NJJMJPJC_01256	gene	213				
+NJJMJPJC_01256	CDS	213				hypothetical protein
+NJJMJPJC_01257	gene	432	queD			
+NJJMJPJC_01257	CDS	432	queD	4.1.2.50		6-carboxy-5,6,7,8-tetrahydropterin synthase
+NJJMJPJC_01258	gene	618	queE			
+NJJMJPJC_01258	CDS	618	queE	4.3.99.3		7-carboxy-7-deazaguanine synthase
+NJJMJPJC_01259	gene	417				
+NJJMJPJC_01259	CDS	417				hypothetical protein
+NJJMJPJC_01260	gene	786				
+NJJMJPJC_01260	CDS	786				hypothetical protein
+NJJMJPJC_01261	gene	330				
+NJJMJPJC_01261	CDS	330				hypothetical protein
+NJJMJPJC_01262	gene	393	rpsI			
+NJJMJPJC_01262	CDS	393	rpsI			30S ribosomal protein S9
+NJJMJPJC_01263	gene	435	rplM			
+NJJMJPJC_01263	CDS	435	rplM			50S ribosomal protein L13
+NJJMJPJC_01264	gene	981	ispH			
+NJJMJPJC_01264	CDS	981	ispH	1.17.1.2		4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+NJJMJPJC_01265	gene	489	lspA			
+NJJMJPJC_01265	CDS	489	lspA	3.4.23.36		Lipoprotein signal peptidase
+NJJMJPJC_01266	gene	2781	ileS			
+NJJMJPJC_01266	CDS	2781	ileS	6.1.1.5		Isoleucine--tRNA ligase
+NJJMJPJC_01267	gene	933	ribF			
+NJJMJPJC_01267	CDS	933	ribF			Riboflavin biosynthesis protein RibF
+NJJMJPJC_01268	gene	822	truA			
+NJJMJPJC_01268	CDS	822	truA	5.4.99.12		tRNA pseudouridine synthase A
+NJJMJPJC_01269	gene	333				
+NJJMJPJC_01269	CDS	333				hypothetical protein
+NJJMJPJC_01270	gene	150	trpB			
+NJJMJPJC_01270	CDS	150	trpB	4.2.1.20		Tryptophan synthase beta chain
+NJJMJPJC_01271	gene	150				
+NJJMJPJC_01271	CDS	150				hypothetical protein
+NJJMJPJC_01272	gene	141				
+NJJMJPJC_01272	CDS	141				hypothetical protein
+NJJMJPJC_01273	gene	867	accD			
+NJJMJPJC_01273	CDS	867	accD	6.4.1.2		Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta
+NJJMJPJC_01274	gene	663	psd			
+NJJMJPJC_01274	CDS	663	psd	4.1.1.65		Phosphatidylserine decarboxylase proenzyme
+NJJMJPJC_01275	gene	768				
+NJJMJPJC_01275	CDS	768				hypothetical protein
+NJJMJPJC_01276	gene	1761	ggt			
+NJJMJPJC_01276	CDS	1761	ggt	2.3.2.2		Gamma-glutamyltranspeptidase precursor
+NJJMJPJC_01277	gene	885	ispA			
+NJJMJPJC_01277	CDS	885	ispA	2.5.1.10		Farnesyl diphosphate synthase
+NJJMJPJC_01278	gene	225	xseB			
+NJJMJPJC_01278	CDS	225	xseB	3.1.11.6		Exodeoxyribonuclease 7 small subunit
+NJJMJPJC_01279	gene	756	ydfG			
+NJJMJPJC_01279	CDS	756	ydfG	1.1.1.-		NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+NJJMJPJC_01280	gene	1224	ackA			
+NJJMJPJC_01280	CDS	1224	ackA	2.7.2.1		Acetate kinase
+NJJMJPJC_01281	gene	732	pcs_2			
+NJJMJPJC_01281	CDS	732	pcs_2	2.7.8.24		Phosphatidylcholine synthase
+NJJMJPJC_01282	gene	480	rraA			
+NJJMJPJC_01282	CDS	480	rraA			Putative regulator of ribonuclease activity
+NJJMJPJC_01283	gene	1263	rho			
+NJJMJPJC_01283	CDS	1263	rho	3.6.4.-		Transcription termination factor Rho
+NJJMJPJC_01284	gene	729	tatC			
+NJJMJPJC_01284	CDS	729	tatC			Sec-independent protein translocase protein TatC
+NJJMJPJC_01285	gene	441	tatB			
+NJJMJPJC_01285	CDS	441	tatB			Sec-independent protein translocase protein TatB
+NJJMJPJC_01286	gene	177	tatA			
+NJJMJPJC_01286	CDS	177	tatA			Sec-independent protein translocase protein TatA
+NJJMJPJC_01287	gene	240	hisF			
+NJJMJPJC_01287	CDS	240	hisF	4.1.3.-		Imidazole glycerol phosphate synthase subunit HisF
+NJJMJPJC_01288	gene	885				
+NJJMJPJC_01288	CDS	885				hypothetical protein
+NJJMJPJC_01289	gene	618				
+NJJMJPJC_01289	CDS	618				hypothetical protein
+NJJMJPJC_01290	gene	561	yvdD			
+NJJMJPJC_01290	CDS	561	yvdD			LOG family protein YvdD
+NJJMJPJC_01291	gene	2676	alaS			
+NJJMJPJC_01291	CDS	2676	alaS	6.1.1.7		Alanine--tRNA ligase
+NJJMJPJC_01292	gene	1170	lpxB			
+NJJMJPJC_01292	CDS	1170	lpxB	2.4.1.182		Lipid-A-disaccharide synthase
+NJJMJPJC_01293	gene	1485	trkH			
+NJJMJPJC_01293	CDS	1485	trkH			Trk system potassium uptake protein TrkH
+NJJMJPJC_01294	gene	1863				
+NJJMJPJC_01294	CDS	1863				hypothetical protein
+NJJMJPJC_01295	gene	1323	argG			
+NJJMJPJC_01295	CDS	1323	argG	6.3.4.5		Argininosuccinate synthase
+NJJMJPJC_01296	gene	2217				
+NJJMJPJC_01296	CDS	2217				hypothetical protein
+NJJMJPJC_01297	gene	408	rbfA			
+NJJMJPJC_01297	CDS	408	rbfA			Ribosome-binding factor A
+NJJMJPJC_01298	gene	2733	infB			
+NJJMJPJC_01298	CDS	2733	infB			Translation initiation factor IF-2
+NJJMJPJC_01299	gene	1500	nusA			
+NJJMJPJC_01299	CDS	1500	nusA			Transcription termination/antitermination protein NusA
+NJJMJPJC_01300	gene	465	rimP			
+NJJMJPJC_01300	CDS	465	rimP			Ribosome maturation factor RimP
+NJJMJPJC_01301	gene	1116	serC			
+NJJMJPJC_01301	CDS	1116	serC	2.6.1.52		Phosphoserine aminotransferase
+NJJMJPJC_01302	gene	1308				
+NJJMJPJC_01302	CDS	1308				hypothetical protein
+NJJMJPJC_01303	gene	1401				
+NJJMJPJC_01303	CDS	1401		1.-.-.-		putative FAD-linked oxidoreductase
+NJJMJPJC_01304	gene	1659				
+NJJMJPJC_01304	CDS	1659		1.5.5.1		Electron transfer flavoprotein-ubiquinone oxidoreductase
+NJJMJPJC_01305	gene	900				
+NJJMJPJC_01305	CDS	900				hypothetical protein
+NJJMJPJC_01306	gene	4170				
+NJJMJPJC_01306	CDS	4170				hypothetical protein
+NJJMJPJC_01307	gene	228				
+NJJMJPJC_01307	CDS	228				hypothetical protein
+NJJMJPJC_01308	gene	177				
+NJJMJPJC_01308	CDS	177				hypothetical protein
+NJJMJPJC_01309	gene	912	panC			
+NJJMJPJC_01309	CDS	912	panC	6.3.2.1		Pantothenate synthetase
+NJJMJPJC_01310	gene	858	rpsB			
+NJJMJPJC_01310	CDS	858	rpsB			30S ribosomal protein S2
+NJJMJPJC_01311	gene	870	tsf			
+NJJMJPJC_01311	CDS	870	tsf			Elongation factor Ts
+NJJMJPJC_01312	gene	720	pyrH			
+NJJMJPJC_01312	CDS	720	pyrH	2.7.4.22		Uridylate kinase
+NJJMJPJC_01313	gene	558	frr			
+NJJMJPJC_01313	CDS	558	frr			Ribosome-recycling factor
+NJJMJPJC_01314	gene	744	ispU			
+NJJMJPJC_01314	CDS	744	ispU	2.5.1.31		Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+NJJMJPJC_01315	gene	903				
+NJJMJPJC_01315	CDS	903				hypothetical protein
+NJJMJPJC_01316	gene	1170	dxr			
+NJJMJPJC_01316	CDS	1170	dxr	1.1.1.267		1-deoxy-D-xylulose 5-phosphate reductoisomerase
+NJJMJPJC_01317	gene	1326	rseP			
+NJJMJPJC_01317	CDS	1326	rseP	3.4.24.-		Regulator of sigma-E protease RseP
+NJJMJPJC_01318	gene	2361	bamA			
+NJJMJPJC_01318	CDS	2361	bamA			Outer membrane protein assembly factor BamA precursor
+NJJMJPJC_01319	gene	1032	lpxD			
+NJJMJPJC_01319	CDS	1032	lpxD	2.3.1.-		UDP-3-O-acylglucosamine N-acyltransferase
+NJJMJPJC_01320	gene	453	fabZ			
+NJJMJPJC_01320	CDS	453	fabZ	4.2.1.59		3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+NJJMJPJC_01321	gene	780	lpxA			
+NJJMJPJC_01321	CDS	780	lpxA	2.3.1.129		Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+NJJMJPJC_01322	gene	3477	dnaE			
+NJJMJPJC_01322	CDS	3477	dnaE	2.7.7.7		DNA polymerase III subunit alpha
+NJJMJPJC_01323	gene	1413	cysS			
+NJJMJPJC_01323	CDS	1413	cysS	6.1.1.16		Cysteine--tRNA ligase
+NJJMJPJC_01324	gene	1083	cgtA			
+NJJMJPJC_01324	CDS	1083	cgtA			GTPase Obg/CgtA
+NJJMJPJC_01325	gene	729	yehT			
+NJJMJPJC_01325	CDS	729	yehT			Transcriptional regulatory protein YehT
+NJJMJPJC_01326	gene	1050				
+NJJMJPJC_01326	CDS	1050				hypothetical protein
+NJJMJPJC_01327	gene	486				
+NJJMJPJC_01327	CDS	486				Putative universal stress protein
+NJJMJPJC_01328	gene	756	tcdA			
+NJJMJPJC_01328	CDS	756	tcdA	6.1.-.-		tRNA threonylcarbamoyladenosine dehydratase
+NJJMJPJC_01329	gene	909	xerD			
+NJJMJPJC_01329	CDS	909	xerD			Tyrosine recombinase XerD
+NJJMJPJC_01330	gene	798	rsmA			
+NJJMJPJC_01330	CDS	798	rsmA	2.1.1.182		Ribosomal RNA small subunit methyltransferase A
+NJJMJPJC_01331	gene	1206	emrK			
+NJJMJPJC_01331	CDS	1206	emrK			putative multidrug resistance protein EmrK
+NJJMJPJC_01332	gene	1500	emrB			
+NJJMJPJC_01332	CDS	1500	emrB			Multidrug export protein EmrB
+NJJMJPJC_01333	gene	600				
+NJJMJPJC_01333	CDS	600				hypothetical protein
+NJJMJPJC_01334	gene	264	fdx_2			
+NJJMJPJC_01334	CDS	264	fdx_2			Ferredoxin
+NJJMJPJC_01335	gene	84				
+NJJMJPJC_01335	tRNA	84				tRNA-Tyr(gta)
+NJJMJPJC_01336	gene	74				
+NJJMJPJC_01336	tRNA	74				tRNA-Gly(tcc)
+NJJMJPJC_01337	gene	75				
+NJJMJPJC_01337	tRNA	75				tRNA-Thr(ggt)
+NJJMJPJC_01338	gene	285				
+NJJMJPJC_01338	CDS	285				hypothetical protein
+NJJMJPJC_01339	gene	381				
+NJJMJPJC_01339	CDS	381				hypothetical protein
+NJJMJPJC_01340	gene	309				
+NJJMJPJC_01340	CDS	309				hypothetical protein
+NJJMJPJC_01341	gene	363				
+NJJMJPJC_01341	CDS	363				hypothetical protein
+NJJMJPJC_01342	gene	849	cysE			
+NJJMJPJC_01342	CDS	849	cysE	2.3.1.30		Serine acetyltransferase
+NJJMJPJC_01343	gene	1506	rng			
+NJJMJPJC_01343	CDS	1506	rng	3.1.26.-		Ribonuclease G
+NJJMJPJC_01344	gene	1068				
+NJJMJPJC_01344	CDS	1068				hypothetical protein
+NJJMJPJC_01345	gene	540	argD_1			
+NJJMJPJC_01345	CDS	540	argD_1	2.6.1.11		Acetylornithine/succinyldiaminopimelate aminotransferase
+NJJMJPJC_01346	gene	354	argD_2			
+NJJMJPJC_01346	CDS	354	argD_2	2.6.1.11		Acetylornithine/succinyldiaminopimelate aminotransferase
+NJJMJPJC_01347	gene	294				
+NJJMJPJC_01347	CDS	294				hypothetical protein
+NJJMJPJC_01348	gene	897	rbsK			
+NJJMJPJC_01348	CDS	897	rbsK	2.7.1.15		Ribokinase
+NJJMJPJC_01349	gene	2310	btuB			
+NJJMJPJC_01349	CDS	2310	btuB			Vitamin B12 transporter BtuB
+NJJMJPJC_01350	gene	198				
+NJJMJPJC_01350	CDS	198				hypothetical protein
+NJJMJPJC_01351	gene	1908	thrS			
+NJJMJPJC_01351	CDS	1908	thrS	6.1.1.3		Threonine--tRNA ligase
+NJJMJPJC_01352	gene	411	infC			
+NJJMJPJC_01352	CDS	411	infC			Translation initiation factor IF-3
+NJJMJPJC_01353	gene	270				
+NJJMJPJC_01353	CDS	270				hypothetical protein
+NJJMJPJC_01354	gene	945				
+NJJMJPJC_01354	CDS	945				hypothetical protein
+NJJMJPJC_01355	gene	1122	tetA			
+NJJMJPJC_01355	CDS	1122	tetA			Tetracycline resistance protein, class C
+NJJMJPJC_01356	gene	720	tetR			
+NJJMJPJC_01356	CDS	720	tetR			Tetracycline repressor protein class B from transposon Tn10
+NJJMJPJC_01357	gene	105				
+NJJMJPJC_01357	CDS	105				hypothetical protein
+NJJMJPJC_01358	gene	297				
+NJJMJPJC_01358	CDS	297				hypothetical protein
+NJJMJPJC_01359	gene	291				
+NJJMJPJC_01359	CDS	291				hypothetical protein
+NJJMJPJC_01360	gene	498				
+NJJMJPJC_01360	CDS	498				hypothetical protein
+NJJMJPJC_01361	gene	972				
+NJJMJPJC_01361	CDS	972				hypothetical protein
+NJJMJPJC_01362	gene	933				
+NJJMJPJC_01362	CDS	933				hypothetical protein
+NJJMJPJC_01363	gene	210				
+NJJMJPJC_01363	CDS	210				hypothetical protein
+NJJMJPJC_01364	gene	228				
+NJJMJPJC_01364	CDS	228				hypothetical protein
+NJJMJPJC_01365	gene	76				
+NJJMJPJC_01365	tRNA	76				tRNA-Gly(gcc)
+NJJMJPJC_01366	gene	1074				
+NJJMJPJC_01366	CDS	1074				hypothetical protein
+NJJMJPJC_01367	gene	552				
+NJJMJPJC_01367	CDS	552				hypothetical protein
+NJJMJPJC_01368	gene	459				
+NJJMJPJC_01368	CDS	459				hypothetical protein
+NJJMJPJC_01369	gene	501				
+NJJMJPJC_01369	CDS	501				hypothetical protein
+NJJMJPJC_01370	gene	135				
+NJJMJPJC_01370	CDS	135				hypothetical protein
+NJJMJPJC_01371	gene	315				
+NJJMJPJC_01371	CDS	315				hypothetical protein
+NJJMJPJC_01372	gene	465				
+NJJMJPJC_01372	CDS	465				hypothetical protein
+NJJMJPJC_01373	gene	237				
+NJJMJPJC_01373	CDS	237				hypothetical protein
+NJJMJPJC_01374	gene	507	bsaA			
+NJJMJPJC_01374	CDS	507	bsaA			Glutathione peroxidase BsaA
+NJJMJPJC_01375	gene	444				
+NJJMJPJC_01375	CDS	444				hypothetical protein
+NJJMJPJC_01376	gene	615				
+NJJMJPJC_01376	CDS	615				hypothetical protein
+NJJMJPJC_01377	gene	77				
+NJJMJPJC_01377	tRNA	77				tRNA-Met(cat)
+NJJMJPJC_01378	gene	1164				
+NJJMJPJC_01378	CDS	1164				hypothetical protein
+NJJMJPJC_01379	gene	930	rsmH			
+NJJMJPJC_01379	CDS	930	rsmH	2.1.1.199		Ribosomal RNA small subunit methyltransferase H
+NJJMJPJC_01380	gene	264	ftsL			
+NJJMJPJC_01380	CDS	264	ftsL			Cell division protein FtsL
+NJJMJPJC_01381	gene	1839	penA			
+NJJMJPJC_01381	CDS	1839	penA			Penicillin-binding protein 2
+NJJMJPJC_01382	gene	1467	murE			
+NJJMJPJC_01382	CDS	1467	murE	6.3.2.13		UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+NJJMJPJC_01383	gene	1368	murF			
+NJJMJPJC_01383	CDS	1368	murF	6.3.2.10		UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+NJJMJPJC_01384	gene	1086	mraY			
+NJJMJPJC_01384	CDS	1086	mraY	2.7.8.13		Phospho-N-acetylmuramoyl-pentapeptide-transferase
+NJJMJPJC_01385	gene	1329	murD			
+NJJMJPJC_01385	CDS	1329	murD	6.3.2.9		UDP-N-acetylmuramoylalanine--D-glutamate ligase
+NJJMJPJC_01386	gene	1146	ftsW			
+NJJMJPJC_01386	CDS	1146	ftsW			Lipid II flippase FtsW
+NJJMJPJC_01387	gene	1083	murG			
+NJJMJPJC_01387	CDS	1083	murG	2.4.1.227		UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+NJJMJPJC_01388	gene	1413	murC_2			
+NJJMJPJC_01388	CDS	1413	murC_2	6.3.2.8		UDP-N-acetylmuramate--L-alanine ligase
+NJJMJPJC_01389	gene	903	ddlB			
+NJJMJPJC_01389	CDS	903	ddlB	6.3.2.4		D-alanine--D-alanine ligase B
+NJJMJPJC_01390	gene	864	ftsQ			
+NJJMJPJC_01390	CDS	864	ftsQ			Cell division protein FtsQ
+NJJMJPJC_01391	gene	510				
+NJJMJPJC_01391	CDS	510				hypothetical protein
+NJJMJPJC_01392	gene	432				
+NJJMJPJC_01392	CDS	432				hypothetical protein
+NJJMJPJC_01393	gene	414				
+NJJMJPJC_01393	CDS	414				hypothetical protein
+NJJMJPJC_01394	gene	150				
+NJJMJPJC_01394	CDS	150				hypothetical protein
+NJJMJPJC_01395	gene	390				
+NJJMJPJC_01395	CDS	390				hypothetical protein
+NJJMJPJC_01396	gene	291				
+NJJMJPJC_01396	CDS	291				hypothetical protein
+NJJMJPJC_01397	gene	315				
+NJJMJPJC_01397	CDS	315				hypothetical protein
+NJJMJPJC_01398	gene	543	hin			
+NJJMJPJC_01398	CDS	543	hin			DNA-invertase hin
+NJJMJPJC_01399	gene	207				
+NJJMJPJC_01399	CDS	207				hypothetical protein
+NJJMJPJC_01400	gene	180				
+NJJMJPJC_01400	CDS	180				hypothetical protein
+NJJMJPJC_01401	gene	225				
+NJJMJPJC_01401	CDS	225				hypothetical protein
+NJJMJPJC_01402	gene	531				
+NJJMJPJC_01402	CDS	531				hypothetical protein
+NJJMJPJC_01403	gene	426				
+NJJMJPJC_01403	CDS	426				hypothetical protein
+NJJMJPJC_01404	gene	399				
+NJJMJPJC_01404	CDS	399				hypothetical protein
+NJJMJPJC_01405	gene	333				
+NJJMJPJC_01405	CDS	333				hypothetical protein
+NJJMJPJC_01406	gene	270				
+NJJMJPJC_01406	CDS	270				hypothetical protein
+NJJMJPJC_01407	gene	417				
+NJJMJPJC_01407	CDS	417				hypothetical protein
+NJJMJPJC_01408	gene	2334				
+NJJMJPJC_01408	CDS	2334				hypothetical protein
+NJJMJPJC_01409	gene	705				
+NJJMJPJC_01409	CDS	705				hypothetical protein
+NJJMJPJC_01410	gene	534				
+NJJMJPJC_01410	CDS	534				hypothetical protein
+NJJMJPJC_01411	gene	309				
+NJJMJPJC_01411	CDS	309				hypothetical protein
+NJJMJPJC_01412	gene	621				
+NJJMJPJC_01412	CDS	621				hypothetical protein
+NJJMJPJC_01413	gene	252				
+NJJMJPJC_01413	CDS	252				hypothetical protein
+NJJMJPJC_01414	gene	1017	ilvC_2			
+NJJMJPJC_01414	CDS	1017	ilvC_2	1.1.1.86		Ketol-acid reductoisomerase
+NJJMJPJC_01415	gene	195				
+NJJMJPJC_01415	CDS	195				hypothetical protein
+NJJMJPJC_01416	gene	159				
+NJJMJPJC_01416	CDS	159				hypothetical protein
+NJJMJPJC_01417	gene	1227	sbmA			
+NJJMJPJC_01417	CDS	1227	sbmA			Peptide antibiotic transporter SbmA
+NJJMJPJC_01418	gene	1104				
+NJJMJPJC_01418	CDS	1104				hypothetical protein
+NJJMJPJC_01419	gene	492				
+NJJMJPJC_01419	CDS	492				hypothetical protein
+NJJMJPJC_01420	gene	222				
+NJJMJPJC_01420	CDS	222				hypothetical protein
+NJJMJPJC_01421	gene	1173				
+NJJMJPJC_01421	CDS	1173				hypothetical protein
+NJJMJPJC_01422	gene	672				
+NJJMJPJC_01422	CDS	672				hypothetical protein

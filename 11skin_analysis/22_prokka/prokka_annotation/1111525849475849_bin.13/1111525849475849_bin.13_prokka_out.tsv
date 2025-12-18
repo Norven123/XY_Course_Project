@@ -1,0 +1,2831 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+FLJFNABI_00001	gene	1326	mdeA			
+FLJFNABI_00001	CDS	1326	mdeA	4.4.1.11		Methionine gamma-lyase
+FLJFNABI_00002	gene	1155	metX			
+FLJFNABI_00002	CDS	1155	metX	2.3.1.31		Homoserine O-acetyltransferase
+FLJFNABI_00003	gene	504				
+FLJFNABI_00003	CDS	504				hypothetical protein
+FLJFNABI_00004	gene	855	folD			
+FLJFNABI_00004	CDS	855	folD			Bifunctional protein FolD protein
+FLJFNABI_00005	gene	531	trmL			
+FLJFNABI_00005	CDS	531	trmL	2.1.1.207		tRNA (cytidine(34)-2'-O)-methyltransferase
+FLJFNABI_00006	gene	1365				
+FLJFNABI_00006	CDS	1365				hypothetical protein
+FLJFNABI_00007	gene	270				
+FLJFNABI_00007	CDS	270				hypothetical protein
+FLJFNABI_00008	gene	1140	dus			
+FLJFNABI_00008	CDS	1140	dus	1.-.-.-		putative tRNA-dihydrouridine synthase
+FLJFNABI_00009	gene	687	phoU2			
+FLJFNABI_00009	CDS	687	phoU2			Phosphate-specific transport system accessory protein PhoU 
+FLJFNABI_00010	gene	180				
+FLJFNABI_00010	CDS	180				hypothetical protein
+FLJFNABI_00011	gene	261				
+FLJFNABI_00011	CDS	261				hypothetical protein
+FLJFNABI_00012	gene	228				
+FLJFNABI_00012	CDS	228				hypothetical protein
+FLJFNABI_00013	gene	690				
+FLJFNABI_00013	CDS	690				hypothetical protein
+FLJFNABI_00014	gene	831	glpG			
+FLJFNABI_00014	CDS	831	glpG	3.4.21.105		Rhomboid protease GlpG
+FLJFNABI_00015	gene	528	ppiA			
+FLJFNABI_00015	CDS	528	ppiA	5.2.1.8		Peptidyl-prolyl cis-trans isomerase A
+FLJFNABI_00016	gene	195				
+FLJFNABI_00016	CDS	195				hypothetical protein
+FLJFNABI_00017	gene	1128				
+FLJFNABI_00017	CDS	1128				hypothetical protein
+FLJFNABI_00018	gene	74				
+FLJFNABI_00018	tRNA	74				tRNA-Ala(tgc)
+FLJFNABI_00019	gene	77				
+FLJFNABI_00019	tRNA	77				tRNA-Ile(gat)
+FLJFNABI_00020	gene	2490	gyrA			
+FLJFNABI_00020	CDS	2490	gyrA	5.99.1.3		DNA gyrase subunit A
+FLJFNABI_00021	gene	2040	gyrB			
+FLJFNABI_00021	CDS	2040	gyrB	5.99.1.3		DNA gyrase subunit B
+FLJFNABI_00022	gene	684				
+FLJFNABI_00022	CDS	684				hypothetical protein
+FLJFNABI_00023	gene	1386	recF			
+FLJFNABI_00023	CDS	1386	recF			DNA replication and repair protein RecF
+FLJFNABI_00024	gene	1188	dnaN			
+FLJFNABI_00024	CDS	1188	dnaN	2.7.7.7		DNA polymerase III subunit beta
+FLJFNABI_00025	gene	1701	dnaA			
+FLJFNABI_00025	CDS	1701	dnaA			Chromosomal replication initiator protein DnaA
+FLJFNABI_00026	gene	144	rpmH			
+FLJFNABI_00026	CDS	144	rpmH			50S ribosomal protein L34
+FLJFNABI_00027	gene	369	rnpA			
+FLJFNABI_00027	CDS	369	rnpA	3.1.26.5		Ribonuclease P protein component
+FLJFNABI_00028	gene	1197	yidC			
+FLJFNABI_00028	CDS	1197	yidC			Membrane protein insertase YidC
+FLJFNABI_00029	gene	510				
+FLJFNABI_00029	CDS	510				hypothetical protein
+FLJFNABI_00030	gene	630	rsmG			
+FLJFNABI_00030	CDS	630	rsmG	2.1.1.-		Ribosomal RNA small subunit methyltransferase G
+FLJFNABI_00031	gene	909	soj_1			
+FLJFNABI_00031	CDS	909	soj_1	3.6.-.-		Sporulation initiation inhibitor protein Soj
+FLJFNABI_00032	gene	1014	noc			
+FLJFNABI_00032	CDS	1014	noc			Nucleoid occlusion protein
+FLJFNABI_00033	gene	300				
+FLJFNABI_00033	CDS	300				hypothetical protein
+FLJFNABI_00034	gene	399				
+FLJFNABI_00034	CDS	399				hypothetical protein
+FLJFNABI_00035	gene	1128				
+FLJFNABI_00035	CDS	1128				hypothetical protein
+FLJFNABI_00036	gene	327	trxA			
+FLJFNABI_00036	CDS	327	trxA			Thioredoxin
+FLJFNABI_00037	gene	948	trxB			
+FLJFNABI_00037	CDS	948	trxB	1.8.1.9		Thioredoxin reductase
+FLJFNABI_00038	gene	330				
+FLJFNABI_00038	CDS	330				hypothetical protein
+FLJFNABI_00039	gene	2415				
+FLJFNABI_00039	CDS	2415				hypothetical protein
+FLJFNABI_00040	gene	2511				
+FLJFNABI_00040	CDS	2511				hypothetical protein
+FLJFNABI_00041	gene	1182				
+FLJFNABI_00041	CDS	1182				hypothetical protein
+FLJFNABI_00042	gene	1641	cca			
+FLJFNABI_00042	CDS	1641	cca	2.7.7.72		CCA-adding enzyme
+FLJFNABI_00043	gene	648				
+FLJFNABI_00043	CDS	648				hypothetical protein
+FLJFNABI_00044	gene	924	xerC_1			
+FLJFNABI_00044	CDS	924	xerC_1			Tyrosine recombinase XerC
+FLJFNABI_00045	gene	2526				
+FLJFNABI_00045	CDS	2526				hypothetical protein
+FLJFNABI_00046	gene	72				
+FLJFNABI_00046	tRNA	72				tRNA-Arg(tct)
+FLJFNABI_00047	gene	387	ssb_1			
+FLJFNABI_00047	CDS	387	ssb_1			Single-stranded DNA-binding protein
+FLJFNABI_00048	gene	1674				
+FLJFNABI_00048	CDS	1674				putative ABC transporter ATP-binding protein/MT2552
+FLJFNABI_00049	gene	444				
+FLJFNABI_00049	CDS	444				hypothetical protein
+FLJFNABI_00050	gene	1320				
+FLJFNABI_00050	CDS	1320				hypothetical protein
+FLJFNABI_00051	gene	2799	pepN			
+FLJFNABI_00051	CDS	2799	pepN	3.4.11.2		Aminopeptidase N
+FLJFNABI_00052	gene	621				
+FLJFNABI_00052	CDS	621				hypothetical protein
+FLJFNABI_00053	gene	483	rpiB			
+FLJFNABI_00053	CDS	483	rpiB	5.3.1.6		Ribose-5-phosphate isomerase B
+FLJFNABI_00054	gene	1533	pepPI			
+FLJFNABI_00054	CDS	1533	pepPI	3.4.11.9		Xaa-Pro aminopeptidase 1
+FLJFNABI_00055	gene	504				
+FLJFNABI_00055	CDS	504				hypothetical protein
+FLJFNABI_00056	gene	73				
+FLJFNABI_00056	tRNA	73				tRNA-Gly(tcc)
+FLJFNABI_00057	gene	77				
+FLJFNABI_00057	tRNA	77				tRNA-Pro(tgg)
+FLJFNABI_00058	gene	1362	tig			
+FLJFNABI_00058	CDS	1362	tig	5.2.1.8		Trigger factor
+FLJFNABI_00059	gene	573	clpP2			
+FLJFNABI_00059	CDS	573	clpP2	3.4.21.92		ATP-dependent Clp protease proteolytic subunit 2
+FLJFNABI_00060	gene	630	clpP1			
+FLJFNABI_00060	CDS	630	clpP1	3.4.21.92		ATP-dependent Clp protease proteolytic subunit 1
+FLJFNABI_00061	gene	1275	clpX			
+FLJFNABI_00061	CDS	1275	clpX			ATP-dependent Clp protease ATP-binding subunit ClpX
+FLJFNABI_00062	gene	987	mdh			
+FLJFNABI_00062	CDS	987	mdh	1.1.1.37		Malate dehydrogenase
+FLJFNABI_00063	gene	2832	valS			
+FLJFNABI_00063	CDS	2832	valS	6.1.1.9		Valine--tRNA ligase
+FLJFNABI_00064	gene	2136	murE_1			
+FLJFNABI_00064	CDS	2136	murE_1	6.3.2.7		UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+FLJFNABI_00065	gene	420	ndkA			
+FLJFNABI_00065	CDS	420	ndkA	2.7.4.6		Nucleoside diphosphate kinase
+FLJFNABI_00066	gene	3168	rne			
+FLJFNABI_00066	CDS	3168	rne	3.1.26.12		Ribonuclease E
+FLJFNABI_00067	gene	297	rplU			
+FLJFNABI_00067	CDS	297	rplU			50S ribosomal protein L21
+FLJFNABI_00068	gene	258	rpmA			
+FLJFNABI_00068	CDS	258	rpmA			50S ribosomal protein L27
+FLJFNABI_00069	gene	1476	obg			
+FLJFNABI_00069	CDS	1476	obg			GTPase Obg
+FLJFNABI_00070	gene	1146	proB			
+FLJFNABI_00070	CDS	1146	proB	2.7.2.11		Glutamate 5-kinase
+FLJFNABI_00071	gene	1422				
+FLJFNABI_00071	CDS	1422				hypothetical protein
+FLJFNABI_00072	gene	1431				
+FLJFNABI_00072	CDS	1431				hypothetical protein
+FLJFNABI_00073	gene	1428				
+FLJFNABI_00073	CDS	1428				hypothetical protein
+FLJFNABI_00074	gene	1281				
+FLJFNABI_00074	CDS	1281				hypothetical protein
+FLJFNABI_00075	gene	1251	proA			
+FLJFNABI_00075	CDS	1251	proA	1.2.1.41		Gamma-glutamyl phosphate reductase
+FLJFNABI_00076	gene	690	nadD			
+FLJFNABI_00076	CDS	690	nadD	2.7.7.18		putative nicotinate-nucleotide adenylyltransferase
+FLJFNABI_00077	gene	396	rsfS			
+FLJFNABI_00077	CDS	396	rsfS			Ribosomal silencing factor RsfS
+FLJFNABI_00078	gene	723	gpgP			
+FLJFNABI_00078	CDS	723	gpgP	3.1.3.-		Glucosyl-3-phosphoglycerate phosphatase
+FLJFNABI_00079	gene	744				
+FLJFNABI_00079	CDS	744				hypothetical protein
+FLJFNABI_00080	gene	1911				
+FLJFNABI_00080	CDS	1911				hypothetical protein
+FLJFNABI_00081	gene	957				
+FLJFNABI_00081	CDS	957				hypothetical protein
+FLJFNABI_00082	gene	261	rpsT			
+FLJFNABI_00082	CDS	261	rpsT			30S ribosomal protein S20
+FLJFNABI_00083	gene	594				
+FLJFNABI_00083	CDS	594				hypothetical protein
+FLJFNABI_00084	gene	1857	lepA			
+FLJFNABI_00084	CDS	1857	lepA	3.6.5.-		Elongation factor 4
+FLJFNABI_00085	gene	1566				
+FLJFNABI_00085	CDS	1566		3.1.1.1		Carboxylesterase
+FLJFNABI_00086	gene	2145	dcp			
+FLJFNABI_00086	CDS	2145	dcp	3.4.15.5		Peptidyl-dipeptidase dcp
+FLJFNABI_00087	gene	288				
+FLJFNABI_00087	CDS	288				hypothetical protein
+FLJFNABI_00088	gene	1278	hemN			
+FLJFNABI_00088	CDS	1278	hemN	1.3.99.22		Oxygen-independent coproporphyrinogen-III oxidase 1
+FLJFNABI_00089	gene	1038	hrcA			
+FLJFNABI_00089	CDS	1038	hrcA			Heat-inducible transcription repressor HrcA
+FLJFNABI_00090	gene	1152	dnaJ_1			
+FLJFNABI_00090	CDS	1152	dnaJ_1			Chaperone protein DnaJ
+FLJFNABI_00091	gene	756	rsmE			
+FLJFNABI_00091	CDS	756	rsmE	2.1.1.193		Ribosomal RNA small subunit methyltransferase E
+FLJFNABI_00092	gene	1065	ybeZ			
+FLJFNABI_00092	CDS	1065	ybeZ			PhoH-like protein
+FLJFNABI_00093	gene	480	ybeY			
+FLJFNABI_00093	CDS	480	ybeY	3.1.-.-		Endoribonuclease YbeY
+FLJFNABI_00094	gene	1353				
+FLJFNABI_00094	CDS	1353				hypothetical protein
+FLJFNABI_00095	gene	942	era			
+FLJFNABI_00095	CDS	942	era			GTPase Era
+FLJFNABI_00096	gene	768	recO			
+FLJFNABI_00096	CDS	768	recO			DNA repair protein RecO
+FLJFNABI_00097	gene	924	uppS_1			
+FLJFNABI_00097	CDS	924	uppS_1	2.5.1.89		Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+FLJFNABI_00098	gene	369	smtB			
+FLJFNABI_00098	CDS	369	smtB			HTH-type transcriptional repressor SmtB
+FLJFNABI_00099	gene	1386	glyQS			
+FLJFNABI_00099	CDS	1386	glyQS	6.1.1.14		Glycine--tRNA ligase
+FLJFNABI_00100	gene	849				
+FLJFNABI_00100	CDS	849				hypothetical protein
+FLJFNABI_00101	gene	1353				
+FLJFNABI_00101	CDS	1353				Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+FLJFNABI_00102	gene	1980	dnaG			
+FLJFNABI_00102	CDS	1980	dnaG			DNA primase
+FLJFNABI_00103	gene	74				
+FLJFNABI_00103	tRNA	74				tRNA-Asn(gtt)
+FLJFNABI_00104	gene	1755	yheS_1			
+FLJFNABI_00104	CDS	1755	yheS_1			putative ABC transporter ATP-binding protein YheS
+FLJFNABI_00105	gene	630				
+FLJFNABI_00105	CDS	630				hypothetical protein
+FLJFNABI_00106	gene	933	czcD			
+FLJFNABI_00106	CDS	933	czcD			Cobalt-zinc-cadmium resistance protein CzcD
+FLJFNABI_00107	gene	387				
+FLJFNABI_00107	CDS	387				hypothetical protein
+FLJFNABI_00108	gene	204				
+FLJFNABI_00108	CDS	204				hypothetical protein
+FLJFNABI_00109	gene	261				
+FLJFNABI_00109	CDS	261				hypothetical protein
+FLJFNABI_00110	gene	849				
+FLJFNABI_00110	CDS	849				hypothetical protein
+FLJFNABI_00111	gene	75				
+FLJFNABI_00111	tRNA	75				tRNA-Met(cat)
+FLJFNABI_00112	gene	513				
+FLJFNABI_00112	CDS	513				hypothetical protein
+FLJFNABI_00113	gene	258	acpM			
+FLJFNABI_00113	CDS	258	acpM			Meromycolate extension acyl carrier protein
+FLJFNABI_00114	gene	1245				
+FLJFNABI_00114	CDS	1245				hypothetical protein
+FLJFNABI_00115	gene	435				
+FLJFNABI_00115	CDS	435				hypothetical protein
+FLJFNABI_00116	gene	75				
+FLJFNABI_00116	tRNA	75				tRNA-Val(tac)
+FLJFNABI_00117	gene	1560	nuoN			
+FLJFNABI_00117	CDS	1560	nuoN	1.6.99.5		NADH-quinone oxidoreductase subunit N
+FLJFNABI_00118	gene	1530	nuoM			
+FLJFNABI_00118	CDS	1530	nuoM	1.6.99.5		NADH-quinone oxidoreductase subunit M
+FLJFNABI_00119	gene	1929				
+FLJFNABI_00119	CDS	1929		1.6.99.5		NADH-quinone oxidoreductase subunit 12
+FLJFNABI_00120	gene	303				
+FLJFNABI_00120	CDS	303		1.6.99.5		NADH-quinone oxidoreductase subunit 11
+FLJFNABI_00121	gene	858				
+FLJFNABI_00121	CDS	858				hypothetical protein
+FLJFNABI_00122	gene	540	ndhI			
+FLJFNABI_00122	CDS	540	ndhI	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit I, chloroplastic
+FLJFNABI_00123	gene	1290	ndhA			
+FLJFNABI_00123	CDS	1290	ndhA	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit 1, chloroplastic
+FLJFNABI_00124	gene	2331	nqo3			
+FLJFNABI_00124	CDS	2331	nqo3	1.6.99.5		NADH-quinone oxidoreductase subunit 3
+FLJFNABI_00125	gene	1311	nuoF			
+FLJFNABI_00125	CDS	1311	nuoF	1.6.99.5		NADH-quinone oxidoreductase subunit F
+FLJFNABI_00126	gene	699	nuoE			
+FLJFNABI_00126	CDS	699	nuoE	1.6.99.5		NADH-quinone oxidoreductase subunit E
+FLJFNABI_00127	gene	1371	nqo4			
+FLJFNABI_00127	CDS	1371	nqo4	1.6.99.5		NADH-quinone oxidoreductase subunit 4
+FLJFNABI_00128	gene	702	ndhJ			
+FLJFNABI_00128	CDS	702	ndhJ	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit J, chloroplastic
+FLJFNABI_00129	gene	597	ndhK			
+FLJFNABI_00129	CDS	597	ndhK	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit K, chloroplastic
+FLJFNABI_00130	gene	360	ndhC			
+FLJFNABI_00130	CDS	360	ndhC	1.6.5.-		NAD(P)H-quinone oxidoreductase subunit 3
+FLJFNABI_00131	gene	453				
+FLJFNABI_00131	CDS	453				putative response regulatory protein/MT3230
+FLJFNABI_00132	gene	321				
+FLJFNABI_00132	CDS	321				hypothetical protein
+FLJFNABI_00133	gene	702				
+FLJFNABI_00133	CDS	702		3.1.3.5		5'-nucleotidase
+FLJFNABI_00134	gene	873				
+FLJFNABI_00134	CDS	873		3.5.4.16		Putative GTP cyclohydrolase 1 type 2
+FLJFNABI_00135	gene	474	lrp			
+FLJFNABI_00135	CDS	474	lrp			Leucine-responsive regulatory protein
+FLJFNABI_00136	gene	1104	ald			
+FLJFNABI_00136	CDS	1104	ald	1.4.1.1		Alanine dehydrogenase
+FLJFNABI_00137	gene	213				
+FLJFNABI_00137	CDS	213				hypothetical protein
+FLJFNABI_00138	gene	1683	caeA			
+FLJFNABI_00138	CDS	1683	caeA	3.1.1.-		Carboxylesterase A precursor
+FLJFNABI_00139	gene	1341	glnA_1			
+FLJFNABI_00139	CDS	1341	glnA_1	6.3.1.2		putative glutamine synthetase 2
+FLJFNABI_00140	gene	3045	glnE			
+FLJFNABI_00140	CDS	3045	glnE	2.7.7.42		Glutamate-ammonia-ligase adenylyltransferase
+FLJFNABI_00141	gene	477				
+FLJFNABI_00141	CDS	477				hypothetical protein
+FLJFNABI_00142	gene	1092	btuF			
+FLJFNABI_00142	CDS	1092	btuF			Vitamin B12-binding protein
+FLJFNABI_00143	gene	1065	hmuU			
+FLJFNABI_00143	CDS	1065	hmuU			Hemin transport system permease protein HmuU
+FLJFNABI_00144	gene	807	hmuV			
+FLJFNABI_00144	CDS	807	hmuV	3.6.3.-		Hemin import ATP-binding protein HmuV
+FLJFNABI_00145	gene	915				
+FLJFNABI_00145	CDS	915				hypothetical protein
+FLJFNABI_00146	gene	1077	btuD_1			
+FLJFNABI_00146	CDS	1077	btuD_1	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00147	gene	1437	glnA_2			
+FLJFNABI_00147	CDS	1437	glnA_2	6.3.1.2		Glutamine synthetase 1
+FLJFNABI_00148	gene	777				
+FLJFNABI_00148	CDS	777				hypothetical protein
+FLJFNABI_00149	gene	1008	lipA			
+FLJFNABI_00149	CDS	1008	lipA	2.8.1.8		Lipoyl synthase
+FLJFNABI_00150	gene	762	lipB			
+FLJFNABI_00150	CDS	762	lipB	2.3.1.181		Octanoyltransferase
+FLJFNABI_00151	gene	1842				
+FLJFNABI_00151	CDS	1842				hypothetical protein
+FLJFNABI_00152	gene	1113	ilvE			
+FLJFNABI_00152	CDS	1113	ilvE	2.6.1.42		Branched-chain-amino-acid aminotransferase
+FLJFNABI_00153	gene	795	cobS			
+FLJFNABI_00153	CDS	795	cobS	2.-.-.-		Cobalamin synthase
+FLJFNABI_00154	gene	804				
+FLJFNABI_00154	CDS	804				hypothetical protein
+FLJFNABI_00155	gene	348	erpA			
+FLJFNABI_00155	CDS	348	erpA			Iron-sulfur cluster insertion protein ErpA
+FLJFNABI_00156	gene	1926	asnB			
+FLJFNABI_00156	CDS	1926	asnB	6.3.5.4		Putative asparagine synthetase [glutamine-hydrolyzing]
+FLJFNABI_00157	gene	1479	uvrC_1			
+FLJFNABI_00157	CDS	1479	uvrC_1			UvrABC system protein C
+FLJFNABI_00158	gene	879				
+FLJFNABI_00158	CDS	879				hypothetical protein
+FLJFNABI_00159	gene	1026				
+FLJFNABI_00159	CDS	1026				hypothetical protein
+FLJFNABI_00160	gene	1173	pimB			
+FLJFNABI_00160	CDS	1173	pimB	2.4.1.57		GDP-mannose-dependent alpha-(1-6)-phosphatidylinositol monomannoside mannosyltransferase
+FLJFNABI_00161	gene	960	glkA			
+FLJFNABI_00161	CDS	960	glkA	2.7.1.2		Glucokinase
+FLJFNABI_00162	gene	495				
+FLJFNABI_00162	CDS	495		3.1.13.-		3'-5' exoribonuclease/MT2234.1
+FLJFNABI_00163	gene	1386	aroG			
+FLJFNABI_00163	CDS	1386	aroG	2.5.1.54		Phospho-2-dehydro-3-deoxyheptonate aldolase AroG
+FLJFNABI_00164	gene	1425	pknD_1			
+FLJFNABI_00164	CDS	1425	pknD_1	2.7.11.1		Serine/threonine-protein kinase PknD
+FLJFNABI_00165	gene	396				
+FLJFNABI_00165	CDS	396				DNA-binding protein
+FLJFNABI_00166	gene	1614				
+FLJFNABI_00166	CDS	1614				hypothetical protein
+FLJFNABI_00167	gene	1008	ispB_1			
+FLJFNABI_00167	CDS	1008	ispB_1	2.5.1.90		Octaprenyl-diphosphate synthase
+FLJFNABI_00168	gene	603				
+FLJFNABI_00168	CDS	603				hypothetical protein
+FLJFNABI_00169	gene	369				
+FLJFNABI_00169	CDS	369				hypothetical protein
+FLJFNABI_00170	gene	432				
+FLJFNABI_00170	CDS	432				hypothetical protein
+FLJFNABI_00171	gene	165				
+FLJFNABI_00171	CDS	165				hypothetical protein
+FLJFNABI_00172	gene	432	mraZ			
+FLJFNABI_00172	CDS	432	mraZ			Protein MraZ
+FLJFNABI_00173	gene	987	rsmH			
+FLJFNABI_00173	CDS	987	rsmH	2.1.1.199		Ribosomal RNA small subunit methyltransferase H
+FLJFNABI_00174	gene	708				
+FLJFNABI_00174	CDS	708				hypothetical protein
+FLJFNABI_00175	gene	1944	pbpB			
+FLJFNABI_00175	CDS	1944	pbpB	2.4.1.129		Penicillin-binding protein PbpB
+FLJFNABI_00176	gene	1521	murE_2			
+FLJFNABI_00176	CDS	1521	murE_2	6.3.2.13		UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+FLJFNABI_00177	gene	1491	murF			
+FLJFNABI_00177	CDS	1491	murF	6.3.2.10		UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+FLJFNABI_00178	gene	1092	mraY			
+FLJFNABI_00178	CDS	1092	mraY	2.7.8.13		Phospho-N-acetylmuramoyl-pentapeptide-transferase
+FLJFNABI_00179	gene	1425	murD_1			
+FLJFNABI_00179	CDS	1425	murD_1	6.3.2.9		UDP-N-acetylmuramoylalanine--D-glutamate ligase
+FLJFNABI_00180	gene	1659	ftsW_1			
+FLJFNABI_00180	CDS	1659	ftsW_1			Lipid II flippase FtsW
+FLJFNABI_00181	gene	1191	murG			
+FLJFNABI_00181	CDS	1191	murG	2.4.1.227		UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+FLJFNABI_00182	gene	1458	murC			
+FLJFNABI_00182	CDS	1458	murC	6.3.2.8		UDP-N-acetylmuramate--L-alanine ligase
+FLJFNABI_00183	gene	693	ftsQ			
+FLJFNABI_00183	CDS	693	ftsQ			Cell division protein FtsQ
+FLJFNABI_00184	gene	1098	ftsZ			
+FLJFNABI_00184	CDS	1098	ftsZ			Cell division protein FtsZ
+FLJFNABI_00185	gene	786	yfiH			
+FLJFNABI_00185	CDS	786	yfiH			Laccase domain protein YfiH
+FLJFNABI_00186	gene	756				
+FLJFNABI_00186	CDS	756				hypothetical protein
+FLJFNABI_00187	gene	522	sepF			
+FLJFNABI_00187	CDS	522	sepF			Cell division protein SepF
+FLJFNABI_00188	gene	321				
+FLJFNABI_00188	CDS	321				hypothetical protein
+FLJFNABI_00189	gene	708				
+FLJFNABI_00189	CDS	708				Cell wall synthesis protein Wag31
+FLJFNABI_00190	gene	303				
+FLJFNABI_00190	CDS	303				hypothetical protein
+FLJFNABI_00191	gene	3219	ileS			
+FLJFNABI_00191	CDS	3219	ileS	6.1.1.5		Isoleucine--tRNA ligase
+FLJFNABI_00192	gene	573				
+FLJFNABI_00192	CDS	573				hypothetical protein
+FLJFNABI_00193	gene	1380	dinB			
+FLJFNABI_00193	CDS	1380	dinB	2.7.7.7		DNA polymerase IV
+FLJFNABI_00194	gene	1026				
+FLJFNABI_00194	CDS	1026				hypothetical protein
+FLJFNABI_00195	gene	498				
+FLJFNABI_00195	CDS	498				hypothetical protein
+FLJFNABI_00196	gene	582	lspA			
+FLJFNABI_00196	CDS	582	lspA	3.4.23.36		Lipoprotein signal peptidase
+FLJFNABI_00197	gene	927	rluD			
+FLJFNABI_00197	CDS	927	rluD	5.4.99.23		Ribosomal large subunit pseudouridine synthase D
+FLJFNABI_00198	gene	3549	dnaE			
+FLJFNABI_00198	CDS	3549	dnaE	2.7.7.7		DNA polymerase III subunit alpha
+FLJFNABI_00199	gene	1254	ilvA			
+FLJFNABI_00199	CDS	1254	ilvA	4.3.1.19		L-threonine dehydratase biosynthetic IlvA
+FLJFNABI_00200	gene	792				
+FLJFNABI_00200	CDS	792				hypothetical protein
+FLJFNABI_00201	gene	1050				
+FLJFNABI_00201	CDS	1050				hypothetical protein
+FLJFNABI_00202	gene	2337				
+FLJFNABI_00202	CDS	2337				hypothetical protein
+FLJFNABI_00203	gene	1383	bioA			
+FLJFNABI_00203	CDS	1383	bioA	2.6.1.62		Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+FLJFNABI_00204	gene	813	bioD			
+FLJFNABI_00204	CDS	813	bioD	6.3.3.3		ATP-dependent dethiobiotin synthetase BioD
+FLJFNABI_00205	gene	579	tetR			
+FLJFNABI_00205	CDS	579	tetR			Tetracycline repressor protein class A from transposon 1721
+FLJFNABI_00206	gene	1095	bioB			
+FLJFNABI_00206	CDS	1095	bioB	2.8.1.6		Biotin synthase
+FLJFNABI_00207	gene	735				
+FLJFNABI_00207	CDS	735				hypothetical protein
+FLJFNABI_00208	gene	1059	nadA			
+FLJFNABI_00208	CDS	1059	nadA	2.5.1.72		Quinolinate synthase A
+FLJFNABI_00209	gene	1665	nadB			
+FLJFNABI_00209	CDS	1665	nadB	1.4.3.16		L-aspartate oxidase
+FLJFNABI_00210	gene	900	nadC			
+FLJFNABI_00210	CDS	900	nadC	2.4.2.19		Nicotinate-nucleotide pyrophosphorylase [carboxylating]
+FLJFNABI_00211	gene	1341	hisD			
+FLJFNABI_00211	CDS	1341	hisD	1.1.1.23		Histidinol dehydrogenase
+FLJFNABI_00212	gene	1134	hisC			
+FLJFNABI_00212	CDS	1134	hisC	2.6.1.9		Histidinol-phosphate aminotransferase
+FLJFNABI_00213	gene	615	hisB			
+FLJFNABI_00213	CDS	615	hisB	4.2.1.19		Imidazoleglycerol-phosphate dehydratase
+FLJFNABI_00214	gene	681	hisH			
+FLJFNABI_00214	CDS	681	hisH	2.4.2.-		Imidazole glycerol phosphate synthase subunit HisH
+FLJFNABI_00215	gene	744	priA			
+FLJFNABI_00215	CDS	744	priA	5.3.1.16		Phosphoribosyl isomerase A
+FLJFNABI_00216	gene	774	hisF			
+FLJFNABI_00216	CDS	774	hisF	4.1.3.-		Imidazole glycerol phosphate synthase subunit HisF
+FLJFNABI_00217	gene	417	hisI			
+FLJFNABI_00217	CDS	417	hisI	3.5.4.19		Phosphoribosyl-AMP cyclohydrolase
+FLJFNABI_00218	gene	810	trpC			
+FLJFNABI_00218	CDS	810	trpC	4.1.1.48		Indole-3-glycerol phosphate synthase
+FLJFNABI_00219	gene	906	lgt			
+FLJFNABI_00219	CDS	906	lgt	2.4.99.-		Prolipoprotein diacylglyceryl transferase
+FLJFNABI_00220	gene	1419	pyk			
+FLJFNABI_00220	CDS	1419	pyk	2.7.1.40		Pyruvate kinase
+FLJFNABI_00221	gene	1377				
+FLJFNABI_00221	CDS	1377				hypothetical protein
+FLJFNABI_00222	gene	75				
+FLJFNABI_00222	tRNA	75				tRNA-Leu(caa)
+FLJFNABI_00223	gene	2706	polA			
+FLJFNABI_00223	CDS	2706	polA	2.7.7.7		DNA polymerase I
+FLJFNABI_00224	gene	1449	pnp_1			
+FLJFNABI_00224	CDS	1449	pnp_1	2.7.7.8		Polyribonucleotide nucleotidyltransferase
+FLJFNABI_00225	gene	594	coaE			
+FLJFNABI_00225	CDS	594	coaE	2.7.1.24		Dephospho-CoA kinase
+FLJFNABI_00226	gene	507	ptpA			
+FLJFNABI_00226	CDS	507	ptpA	3.1.3.48		putative low molecular weight protein-tyrosine-phosphatase
+FLJFNABI_00227	gene	1029	cytR			
+FLJFNABI_00227	CDS	1029	cytR			HTH-type transcriptional repressor CytR
+FLJFNABI_00228	gene	240				
+FLJFNABI_00228	CDS	240				hypothetical protein
+FLJFNABI_00229	gene	1413				
+FLJFNABI_00229	CDS	1413				hypothetical protein
+FLJFNABI_00230	gene	1809				
+FLJFNABI_00230	CDS	1809		6.2.1.3		Long-chain-fatty-acid--CoA ligase FadD15
+FLJFNABI_00231	gene	2202	uvrB			
+FLJFNABI_00231	CDS	2202	uvrB			UvrABC system protein B
+FLJFNABI_00232	gene	2355				
+FLJFNABI_00232	CDS	2355				hypothetical protein
+FLJFNABI_00233	gene	2859	uvrA			
+FLJFNABI_00233	CDS	2859	uvrA			UvrABC system protein A
+FLJFNABI_00234	gene	453	infC			
+FLJFNABI_00234	CDS	453	infC			Translation initiation factor IF-3
+FLJFNABI_00235	gene	192	rpmI			
+FLJFNABI_00235	CDS	192	rpmI			50S ribosomal protein L35
+FLJFNABI_00236	gene	384	rplT			
+FLJFNABI_00236	CDS	384	rplT			50S ribosomal protein L20
+FLJFNABI_00237	gene	828	aviRb			
+FLJFNABI_00237	CDS	828	aviRb	2.1.1.208		23S rRNA (uridine(2479)-2'-O)-methyltransferase
+FLJFNABI_00238	gene	1050	pheS			
+FLJFNABI_00238	CDS	1050	pheS	6.1.1.20		Phenylalanine--tRNA ligase alpha subunit
+FLJFNABI_00239	gene	2493	pheT			
+FLJFNABI_00239	CDS	2493	pheT	6.1.1.20		Phenylalanine--tRNA ligase beta subunit
+FLJFNABI_00240	gene	846	thiD			
+FLJFNABI_00240	CDS	846	thiD	2.7.1.49		Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+FLJFNABI_00241	gene	1062	argC			
+FLJFNABI_00241	CDS	1062	argC	1.2.1.38		N-acetyl-gamma-glutamyl-phosphate reductase
+FLJFNABI_00242	gene	1194	argJ			
+FLJFNABI_00242	CDS	1194	argJ			Arginine biosynthesis bifunctional protein ArgJ
+FLJFNABI_00243	gene	933	argB			
+FLJFNABI_00243	CDS	933	argB	2.7.2.8		Acetylglutamate kinase
+FLJFNABI_00244	gene	1233	argD			
+FLJFNABI_00244	CDS	1233	argD	2.6.1.11		Acetylornithine aminotransferase
+FLJFNABI_00245	gene	930	argF			
+FLJFNABI_00245	CDS	930	argF	2.1.3.3		Ornithine carbamoyltransferase
+FLJFNABI_00246	gene	525	argR			
+FLJFNABI_00246	CDS	525	argR			Arginine repressor
+FLJFNABI_00247	gene	1206	argG			
+FLJFNABI_00247	CDS	1206	argG	6.3.4.5		Argininosuccinate synthase
+FLJFNABI_00248	gene	1449	argH			
+FLJFNABI_00248	CDS	1449	argH	4.3.2.1		Argininosuccinate lyase
+FLJFNABI_00249	gene	222				
+FLJFNABI_00249	CDS	222				hypothetical protein
+FLJFNABI_00250	gene	1269	tyrS			
+FLJFNABI_00250	CDS	1269	tyrS	6.1.1.1		Tyrosine--tRNA ligase
+FLJFNABI_00251	gene	1209				
+FLJFNABI_00251	CDS	1209				hypothetical protein
+FLJFNABI_00252	gene	597	rnhA			
+FLJFNABI_00252	CDS	597	rnhA	3.1.26.4		Ribonuclease H
+FLJFNABI_00253	gene	357				
+FLJFNABI_00253	CDS	357				hypothetical protein
+FLJFNABI_00254	gene	465				
+FLJFNABI_00254	CDS	465				hypothetical protein
+FLJFNABI_00255	gene	771				
+FLJFNABI_00255	CDS	771		1.-.-.-		Putative NAD(P)H nitroreductase
+FLJFNABI_00256	gene	1362				
+FLJFNABI_00256	CDS	1362				hypothetical protein
+FLJFNABI_00257	gene	1110				
+FLJFNABI_00257	CDS	1110				hypothetical protein
+FLJFNABI_00258	gene	1230	yycB			
+FLJFNABI_00258	CDS	1230	yycB			putative transporter YycB
+FLJFNABI_00259	gene	705				
+FLJFNABI_00259	CDS	705				hypothetical protein
+FLJFNABI_00260	gene	204				
+FLJFNABI_00260	CDS	204				hypothetical protein
+FLJFNABI_00261	gene	582				
+FLJFNABI_00261	CDS	582				hypothetical protein
+FLJFNABI_00262	gene	561				
+FLJFNABI_00262	CDS	561				hypothetical protein
+FLJFNABI_00263	gene	1068				
+FLJFNABI_00263	CDS	1068				hypothetical protein
+FLJFNABI_00264	gene	1095				
+FLJFNABI_00264	CDS	1095				hypothetical protein
+FLJFNABI_00265	gene	267				
+FLJFNABI_00265	CDS	267				hypothetical protein
+FLJFNABI_00266	gene	912				
+FLJFNABI_00266	CDS	912				hypothetical protein
+FLJFNABI_00267	gene	76				
+FLJFNABI_00267	tRNA	76				tRNA-Thr(cgt)
+FLJFNABI_00268	gene	1305				
+FLJFNABI_00268	CDS	1305				hypothetical protein
+FLJFNABI_00269	gene	1401	sstT			
+FLJFNABI_00269	CDS	1401	sstT			Serine/threonine transporter SstT
+FLJFNABI_00270	gene	2811	topA			
+FLJFNABI_00270	CDS	2811	topA	5.99.1.2		DNA topoisomerase 1
+FLJFNABI_00271	gene	615				
+FLJFNABI_00271	CDS	615				hypothetical protein
+FLJFNABI_00272	gene	324				
+FLJFNABI_00272	CDS	324				hypothetical protein
+FLJFNABI_00273	gene	174				
+FLJFNABI_00273	CDS	174				hypothetical protein
+FLJFNABI_00274	gene	582				
+FLJFNABI_00274	CDS	582				hypothetical protein
+FLJFNABI_00275	gene	945				
+FLJFNABI_00275	CDS	945				hypothetical protein
+FLJFNABI_00276	gene	1896				
+FLJFNABI_00276	CDS	1896				hypothetical protein
+FLJFNABI_00277	gene	85				
+FLJFNABI_00277	tRNA	85				tRNA-Leu(cag)
+FLJFNABI_00278	gene	1419	hmp_1			
+FLJFNABI_00278	CDS	1419	hmp_1	1.14.12.17		Flavohemoprotein
+FLJFNABI_00279	gene	849				
+FLJFNABI_00279	CDS	849				hypothetical protein
+FLJFNABI_00280	gene	495	fhaB			
+FLJFNABI_00280	CDS	495	fhaB			FHA domain-containing protein FhaB
+FLJFNABI_00281	gene	1629				
+FLJFNABI_00281	CDS	1629				hypothetical protein
+FLJFNABI_00282	gene	1704	ftsW_2			
+FLJFNABI_00282	CDS	1704	ftsW_2			Lipid II flippase FtsW
+FLJFNABI_00283	gene	1629	pbpA			
+FLJFNABI_00283	CDS	1629	pbpA			Penicillin-binding protein A
+FLJFNABI_00284	gene	1560	pknD_2			
+FLJFNABI_00284	CDS	1560	pknD_2	2.7.11.1		Serine/threonine-protein kinase PknD
+FLJFNABI_00285	gene	2109	pknD_3			
+FLJFNABI_00285	CDS	2109	pknD_3	2.7.11.1		Serine/threonine-protein kinase PknD
+FLJFNABI_00286	gene	2541	pknD_4			
+FLJFNABI_00286	CDS	2541	pknD_4	2.7.11.1		Serine/threonine-protein kinase PknD
+FLJFNABI_00287	gene	1347	pepC			
+FLJFNABI_00287	CDS	1347	pepC	3.4.22.40		Aminopeptidase C
+FLJFNABI_00288	gene	615	ala			
+FLJFNABI_00288	CDS	615	ala	1.4.1.1		Alanine dehydrogenase
+FLJFNABI_00289	gene	420				
+FLJFNABI_00289	CDS	420				hypothetical protein
+FLJFNABI_00290	gene	1029				
+FLJFNABI_00290	CDS	1029				hypothetical protein
+FLJFNABI_00291	gene	678	uacT_1			
+FLJFNABI_00291	CDS	678	uacT_1			Uric acid transporter UacT
+FLJFNABI_00292	gene	798	uacT_2			
+FLJFNABI_00292	CDS	798	uacT_2			Uric acid transporter UacT
+FLJFNABI_00293	gene	264	crgA			
+FLJFNABI_00293	CDS	264	crgA			Cell division protein CrgA
+FLJFNABI_00294	gene	132				
+FLJFNABI_00294	CDS	132				hypothetical protein
+FLJFNABI_00295	gene	531				
+FLJFNABI_00295	CDS	531				hypothetical protein
+FLJFNABI_00296	gene	984				
+FLJFNABI_00296	CDS	984				hypothetical protein
+FLJFNABI_00297	gene	2028				
+FLJFNABI_00297	CDS	2028				hypothetical protein
+FLJFNABI_00298	gene	237				
+FLJFNABI_00298	CDS	237				hypothetical protein
+FLJFNABI_00299	gene	957				
+FLJFNABI_00299	CDS	957				hypothetical protein
+FLJFNABI_00300	gene	1752				
+FLJFNABI_00300	CDS	1752				hypothetical protein
+FLJFNABI_00301	gene	621	sodA			
+FLJFNABI_00301	CDS	621	sodA	1.15.1.1		Superoxide dismutase [Mn]
+FLJFNABI_00302	gene	1503				
+FLJFNABI_00302	CDS	1503				hypothetical protein
+FLJFNABI_00303	gene	1842				
+FLJFNABI_00303	CDS	1842				hypothetical protein
+FLJFNABI_00304	gene	711				
+FLJFNABI_00304	CDS	711				hypothetical protein
+FLJFNABI_00305	gene	1248				
+FLJFNABI_00305	CDS	1248				hypothetical protein
+FLJFNABI_00306	gene	906				
+FLJFNABI_00306	CDS	906				hypothetical protein
+FLJFNABI_00307	gene	1365	lytR_1			
+FLJFNABI_00307	CDS	1365	lytR_1			Transcriptional regulator LytR
+FLJFNABI_00308	gene	915				
+FLJFNABI_00308	CDS	915				hypothetical protein
+FLJFNABI_00309	gene	189				
+FLJFNABI_00309	CDS	189				hypothetical protein
+FLJFNABI_00310	gene	684				
+FLJFNABI_00310	CDS	684				hypothetical protein
+FLJFNABI_00311	gene	216				
+FLJFNABI_00311	CDS	216				hypothetical protein
+FLJFNABI_00312	gene	2256				
+FLJFNABI_00312	CDS	2256				hypothetical protein
+FLJFNABI_00313	gene	861				
+FLJFNABI_00313	CDS	861				hypothetical protein
+FLJFNABI_00314	gene	849				
+FLJFNABI_00314	CDS	849				hypothetical protein
+FLJFNABI_00315	gene	855				
+FLJFNABI_00315	CDS	855				hypothetical protein
+FLJFNABI_00316	gene	861				
+FLJFNABI_00316	CDS	861				hypothetical protein
+FLJFNABI_00317	gene	924	pheA			
+FLJFNABI_00317	CDS	924	pheA	4.2.1.51		Prephenate dehydratase
+FLJFNABI_00318	gene	960	gpmA_1			
+FLJFNABI_00318	CDS	960	gpmA_1	5.4.2.11		2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+FLJFNABI_00319	gene	1110				
+FLJFNABI_00319	CDS	1110				hypothetical protein
+FLJFNABI_00320	gene	1263	serS			
+FLJFNABI_00320	CDS	1263	serS	6.1.1.11		Serine--tRNA ligase
+FLJFNABI_00321	gene	192				
+FLJFNABI_00321	CDS	192				hypothetical protein
+FLJFNABI_00322	gene	1290				
+FLJFNABI_00322	CDS	1290				hypothetical protein
+FLJFNABI_00323	gene	132				
+FLJFNABI_00323	CDS	132				hypothetical protein
+FLJFNABI_00324	gene	1443				
+FLJFNABI_00324	CDS	1443				hypothetical protein
+FLJFNABI_00325	gene	1521	glpK_1			
+FLJFNABI_00325	CDS	1521	glpK_1	2.7.1.30		Glycerol kinase
+FLJFNABI_00326	gene	774	glpF			
+FLJFNABI_00326	CDS	774	glpF			putative glycerol uptake facilitator protein
+FLJFNABI_00327	gene	1734	glpD			
+FLJFNABI_00327	CDS	1734	glpD	1.1.5.3		Aerobic glycerol-3-phosphate dehydrogenase
+FLJFNABI_00328	gene	1512				
+FLJFNABI_00328	CDS	1512				hypothetical protein
+FLJFNABI_00329	gene	702				
+FLJFNABI_00329	CDS	702				hypothetical protein
+FLJFNABI_00330	gene	168				
+FLJFNABI_00330	CDS	168				hypothetical protein
+FLJFNABI_00331	gene	1311				
+FLJFNABI_00331	CDS	1311				putative inactive lipase/MT1628
+FLJFNABI_00332	gene	1287				
+FLJFNABI_00332	CDS	1287				putative inactive lipase/MT1628
+FLJFNABI_00333	gene	1248				
+FLJFNABI_00333	CDS	1248				putative inactive lipase/MT1628
+FLJFNABI_00334	gene	1203	glf			
+FLJFNABI_00334	CDS	1203	glf	5.4.99.9		UDP-galactopyranose mutase
+FLJFNABI_00335	gene	2154	glfT2_1			
+FLJFNABI_00335	CDS	2154	glfT2_1	2.4.1.288		Galactofuranosyl transferase GlfT2
+FLJFNABI_00336	gene	576				
+FLJFNABI_00336	CDS	576				hypothetical protein
+FLJFNABI_00337	gene	987				
+FLJFNABI_00337	CDS	987				hypothetical protein
+FLJFNABI_00338	gene	1914				
+FLJFNABI_00338	CDS	1914		6.2.1.-		Long-chain-fatty-acid--AMP ligase FadD32
+FLJFNABI_00339	gene	5058	acpP			
+FLJFNABI_00339	CDS	5058	acpP			Acyl carrier protein
+FLJFNABI_00340	gene	1008				
+FLJFNABI_00340	CDS	1008		2.4.2.45		Decaprenyl-phosphate phosphoribosyltransferase
+FLJFNABI_00341	gene	732				
+FLJFNABI_00341	CDS	732				hypothetical protein
+FLJFNABI_00342	gene	1026	fbpC			
+FLJFNABI_00342	CDS	1026	fbpC	2.3.1.122		Diacylglycerol acyltransferase/mycolyltransferase Ag85C precursor
+FLJFNABI_00343	gene	1767				
+FLJFNABI_00343	CDS	1767				hypothetical protein
+FLJFNABI_00344	gene	480				
+FLJFNABI_00344	CDS	480				hypothetical protein
+FLJFNABI_00345	gene	945				
+FLJFNABI_00345	CDS	945				hypothetical protein
+FLJFNABI_00346	gene	1548	accD5_1			
+FLJFNABI_00346	CDS	1548	accD5_1	6.4.1.3		putative propionyl-CoA carboxylase beta chain 5
+FLJFNABI_00347	gene	3486	embB			
+FLJFNABI_00347	CDS	3486	embB	2.4.2.-		putative arabinosyltransferase B
+FLJFNABI_00348	gene	3540	embC			
+FLJFNABI_00348	CDS	3540	embC	2.4.2.-		putative arabinosyltransferase C
+FLJFNABI_00349	gene	1395				
+FLJFNABI_00349	CDS	1395				hypothetical protein
+FLJFNABI_00350	gene	543				
+FLJFNABI_00350	CDS	543				hypothetical protein
+FLJFNABI_00351	gene	2157	aftA			
+FLJFNABI_00351	CDS	2157	aftA	2.4.2.46		Arabinofuranosyltransferase AftA
+FLJFNABI_00352	gene	1254				
+FLJFNABI_00352	CDS	1254				hypothetical protein
+FLJFNABI_00353	gene	1173				
+FLJFNABI_00353	CDS	1173				hypothetical protein
+FLJFNABI_00354	gene	1197				
+FLJFNABI_00354	CDS	1197				hypothetical protein
+FLJFNABI_00355	gene	762				
+FLJFNABI_00355	CDS	762				hypothetical protein
+FLJFNABI_00356	gene	1440	dprE1			
+FLJFNABI_00356	CDS	1440	dprE1	1.-.-.-		putative decaprenylphosphoryl-beta-D-ribose oxidase
+FLJFNABI_00357	gene	2736				
+FLJFNABI_00357	CDS	2736				hypothetical protein
+FLJFNABI_00358	gene	1377				
+FLJFNABI_00358	CDS	1377				hypothetical protein
+FLJFNABI_00359	gene	699				
+FLJFNABI_00359	CDS	699				hypothetical protein
+FLJFNABI_00360	gene	852				
+FLJFNABI_00360	CDS	852				hypothetical protein
+FLJFNABI_00361	gene	636				
+FLJFNABI_00361	CDS	636				hypothetical protein
+FLJFNABI_00362	gene	678				
+FLJFNABI_00362	CDS	678				hypothetical protein
+FLJFNABI_00363	gene	222				
+FLJFNABI_00363	CDS	222				hypothetical protein
+FLJFNABI_00364	gene	318				
+FLJFNABI_00364	CDS	318				hypothetical protein
+FLJFNABI_00365	gene	1500				
+FLJFNABI_00365	CDS	1500				hypothetical protein
+FLJFNABI_00366	gene	1044				
+FLJFNABI_00366	CDS	1044				hypothetical protein
+FLJFNABI_00367	gene	471				
+FLJFNABI_00367	CDS	471				hypothetical protein
+FLJFNABI_00368	gene	423				
+FLJFNABI_00368	CDS	423				hypothetical protein
+FLJFNABI_00369	gene	864	yxlF			
+FLJFNABI_00369	CDS	864	yxlF	3.6.3.-		putative ABC transporter ATP-binding protein YxlF
+FLJFNABI_00370	gene	819				
+FLJFNABI_00370	CDS	819				hypothetical protein
+FLJFNABI_00371	gene	225				
+FLJFNABI_00371	CDS	225				hypothetical protein
+FLJFNABI_00372	gene	1398	yhjE			
+FLJFNABI_00372	CDS	1398	yhjE			Inner membrane metabolite transport protein YhjE
+FLJFNABI_00373	gene	381				
+FLJFNABI_00373	CDS	381				hypothetical protein
+FLJFNABI_00374	gene	855				
+FLJFNABI_00374	CDS	855				hypothetical protein
+FLJFNABI_00375	gene	1167				
+FLJFNABI_00375	CDS	1167				hypothetical protein
+FLJFNABI_00376	gene	1158				
+FLJFNABI_00376	CDS	1158				hypothetical protein
+FLJFNABI_00377	gene	513				
+FLJFNABI_00377	CDS	513				hypothetical protein
+FLJFNABI_00378	gene	1005	rutD_1			
+FLJFNABI_00378	CDS	1005	rutD_1			Putative aminoacrylate hydrolase RutD
+FLJFNABI_00379	gene	1236				
+FLJFNABI_00379	CDS	1236				hypothetical protein
+FLJFNABI_00380	gene	810	pdg			
+FLJFNABI_00380	CDS	810	pdg			Ultraviolet N-glycosylase/AP lyase
+FLJFNABI_00381	gene	270				
+FLJFNABI_00381	CDS	270				hypothetical protein
+FLJFNABI_00382	gene	729	crp			
+FLJFNABI_00382	CDS	729	crp			cAMP receptor protein
+FLJFNABI_00383	gene	246				
+FLJFNABI_00383	CDS	246				hypothetical protein
+FLJFNABI_00384	gene	459				
+FLJFNABI_00384	CDS	459				hypothetical protein
+FLJFNABI_00385	gene	156				
+FLJFNABI_00385	CDS	156				hypothetical protein
+FLJFNABI_00386	gene	477	whiB			
+FLJFNABI_00386	CDS	477	whiB			Transcriptional regulator WhiB
+FLJFNABI_00387	gene	777	pstB			
+FLJFNABI_00387	CDS	777	pstB	3.6.3.27		Phosphate import ATP-binding protein PstB
+FLJFNABI_00388	gene	963	pstA			
+FLJFNABI_00388	CDS	963	pstA			Phosphate transport system permease protein PstA
+FLJFNABI_00389	gene	936	pstC			
+FLJFNABI_00389	CDS	936	pstC			Phosphate transport system permease protein PstC
+FLJFNABI_00390	gene	1089	pstS2			
+FLJFNABI_00390	CDS	1089	pstS2			Phosphate-binding protein PstS 2 precursor
+FLJFNABI_00391	gene	1071	mshD_1			
+FLJFNABI_00391	CDS	1071	mshD_1	2.3.1.189		Mycothiol acetyltransferase
+FLJFNABI_00392	gene	729				
+FLJFNABI_00392	CDS	729				hypothetical protein
+FLJFNABI_00393	gene	876				
+FLJFNABI_00393	CDS	876				hypothetical protein
+FLJFNABI_00394	gene	414				
+FLJFNABI_00394	CDS	414				hypothetical protein
+FLJFNABI_00395	gene	675				
+FLJFNABI_00395	CDS	675				hypothetical protein
+FLJFNABI_00396	gene	1710				
+FLJFNABI_00396	CDS	1710				putative ABC transporter ATP-binding protein
+FLJFNABI_00397	gene	1773	cydD			
+FLJFNABI_00397	CDS	1773	cydD			ATP-binding/permease protein CydD
+FLJFNABI_00398	gene	1038	cydB			
+FLJFNABI_00398	CDS	1038	cydB	1.10.3.10		Cytochrome bd-I ubiquinol oxidase subunit 2
+FLJFNABI_00399	gene	1626	appC			
+FLJFNABI_00399	CDS	1626	appC	1.10.3.10		Cytochrome bd-II ubiquinol oxidase subunit 1
+FLJFNABI_00400	gene	1143	ygfZ			
+FLJFNABI_00400	CDS	1143	ygfZ			tRNA-modifying protein YgfZ
+FLJFNABI_00401	gene	207				
+FLJFNABI_00401	CDS	207				hypothetical protein
+FLJFNABI_00402	gene	1080	purM			
+FLJFNABI_00402	CDS	1080	purM	6.3.3.1		Phosphoribosylformylglycinamidine cyclo-ligase
+FLJFNABI_00403	gene	1554	purF			
+FLJFNABI_00403	CDS	1554	purF	2.4.2.14		Amidophosphoribosyltransferase precursor
+FLJFNABI_00404	gene	405				
+FLJFNABI_00404	CDS	405				hypothetical protein
+FLJFNABI_00405	gene	2298	purL			
+FLJFNABI_00405	CDS	2298	purL	6.3.5.3		Phosphoribosylformylglycinamidine synthase 2
+FLJFNABI_00406	gene	678	purQ			
+FLJFNABI_00406	CDS	678	purQ	6.3.5.3		Phosphoribosylformylglycinamidine synthase 1
+FLJFNABI_00407	gene	249				
+FLJFNABI_00407	CDS	249				hypothetical protein
+FLJFNABI_00408	gene	2244	ptrB			
+FLJFNABI_00408	CDS	2244	ptrB	3.4.21.83		Protease 2
+FLJFNABI_00409	gene	894	purC			
+FLJFNABI_00409	CDS	894	purC	6.3.2.6		Phosphoribosylaminoimidazole-succinocarboxamide synthase
+FLJFNABI_00410	gene	1437	purB			
+FLJFNABI_00410	CDS	1437	purB	4.3.2.2		Adenylosuccinate lyase
+FLJFNABI_00411	gene	990				
+FLJFNABI_00411	CDS	990				hypothetical protein
+FLJFNABI_00412	gene	1131				
+FLJFNABI_00412	CDS	1131				hypothetical protein
+FLJFNABI_00413	gene	1326	purD			
+FLJFNABI_00413	CDS	1326	purD	6.3.4.13		Phosphoribosylamine--glycine ligase
+FLJFNABI_00414	gene	435				
+FLJFNABI_00414	CDS	435				hypothetical protein
+FLJFNABI_00415	gene	1599	sasA_1			
+FLJFNABI_00415	CDS	1599	sasA_1			Adaptive-response sensory-kinase SasA
+FLJFNABI_00416	gene	792	tcrX			
+FLJFNABI_00416	CDS	792	tcrX			putative transcriptional regulatory protein TcrX
+FLJFNABI_00417	gene	1353	bglA			
+FLJFNABI_00417	CDS	1353	bglA	3.2.1.21		Beta-glucosidase
+FLJFNABI_00418	gene	756				
+FLJFNABI_00418	CDS	756				hypothetical protein
+FLJFNABI_00419	gene	76				
+FLJFNABI_00419	tRNA	76				tRNA-Thr(tgt)
+FLJFNABI_00420	gene	174				
+FLJFNABI_00420	CDS	174				hypothetical protein
+FLJFNABI_00421	gene	1554	otsA			
+FLJFNABI_00421	CDS	1554	otsA	2.4.1.-		Trehalose-phosphate synthase
+FLJFNABI_00422	gene	678				
+FLJFNABI_00422	CDS	678				hypothetical protein
+FLJFNABI_00423	gene	843				
+FLJFNABI_00423	CDS	843				hypothetical protein
+FLJFNABI_00424	gene	2598	mdtD_1			
+FLJFNABI_00424	CDS	2598	mdtD_1			Putative multidrug resistance protein MdtD
+FLJFNABI_00425	gene	1080	ccpA			
+FLJFNABI_00425	CDS	1080	ccpA			Catabolite control protein A
+FLJFNABI_00426	gene	1014				
+FLJFNABI_00426	CDS	1014				hypothetical protein
+FLJFNABI_00427	gene	834				
+FLJFNABI_00427	CDS	834				putative ABC transporter ATP-binding protein
+FLJFNABI_00428	gene	846	znuB			
+FLJFNABI_00428	CDS	846	znuB			High-affinity zinc uptake system membrane protein ZnuB
+FLJFNABI_00429	gene	960				
+FLJFNABI_00429	CDS	960				hypothetical protein
+FLJFNABI_00430	gene	1416	cysS			
+FLJFNABI_00430	CDS	1416	cysS	6.1.1.16		Cysteine--tRNA ligase
+FLJFNABI_00431	gene	591	ispF			
+FLJFNABI_00431	CDS	591	ispF	4.6.1.12		2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+FLJFNABI_00432	gene	756	ispD			
+FLJFNABI_00432	CDS	756	ispD	2.7.7.60		2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+FLJFNABI_00433	gene	561	carD			
+FLJFNABI_00433	CDS	561	carD			RNA polymerase-binding transcription factor CarD
+FLJFNABI_00434	gene	855				
+FLJFNABI_00434	CDS	855				hypothetical protein
+FLJFNABI_00435	gene	927	mutY			
+FLJFNABI_00435	CDS	927	mutY	3.2.2.-		A/G-specific adenine glycosylase
+FLJFNABI_00436	gene	981	draG			
+FLJFNABI_00436	CDS	981	draG	3.2.2.24		ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+FLJFNABI_00437	gene	2577	clpC1			
+FLJFNABI_00437	CDS	2577	clpC1			ATP-dependent Clp protease ATP-binding subunit ClpC1
+FLJFNABI_00438	gene	1641	lysX			
+FLJFNABI_00438	CDS	1641	lysX			Lysylphosphatidylglycerol biosynthesis bifunctional protein LysX
+FLJFNABI_00439	gene	1545	glpT			
+FLJFNABI_00439	CDS	1545	glpT			Glycerol-3-phosphate transporter
+FLJFNABI_00440	gene	1089				
+FLJFNABI_00440	CDS	1089				hypothetical protein
+FLJFNABI_00441	gene	849	panC_1			
+FLJFNABI_00441	CDS	849	panC_1	6.3.2.1		Pantothenate synthetase
+FLJFNABI_00442	gene	1239				
+FLJFNABI_00442	CDS	1239				hypothetical protein
+FLJFNABI_00443	gene	528				
+FLJFNABI_00443	CDS	528				hypothetical protein
+FLJFNABI_00444	gene	549				
+FLJFNABI_00444	CDS	549				hypothetical protein
+FLJFNABI_00445	gene	423	folB			
+FLJFNABI_00445	CDS	423	folB	4.1.2.25		putative dihydroneopterin aldolase
+FLJFNABI_00446	gene	864	folP1			
+FLJFNABI_00446	CDS	864	folP1	2.5.1.15		Dihydropteroate synthase 1
+FLJFNABI_00447	gene	588	folE			
+FLJFNABI_00447	CDS	588	folE	3.5.4.16		GTP cyclohydrolase 1
+FLJFNABI_00448	gene	2241	ftsH			
+FLJFNABI_00448	CDS	2241	ftsH	3.4.24.-		ATP-dependent zinc metalloprotease FtsH
+FLJFNABI_00449	gene	645	gpt_1			
+FLJFNABI_00449	CDS	645	gpt_1	2.4.2.22		Xanthine phosphoribosyltransferase
+FLJFNABI_00450	gene	1017	tilS			
+FLJFNABI_00450	CDS	1017	tilS	6.3.4.19		tRNA(Ile)-lysidine synthase
+FLJFNABI_00451	gene	1443				
+FLJFNABI_00451	CDS	1443				hypothetical protein
+FLJFNABI_00452	gene	1398				
+FLJFNABI_00452	CDS	1398				hypothetical protein
+FLJFNABI_00453	gene	477	ppa			
+FLJFNABI_00453	CDS	477	ppa	3.6.1.1		Inorganic pyrophosphatase
+FLJFNABI_00454	gene	1221	icd			
+FLJFNABI_00454	CDS	1221	icd	1.1.1.42		Isocitrate dehydrogenase [NADP]
+FLJFNABI_00455	gene	1224	ydhP			
+FLJFNABI_00455	CDS	1224	ydhP			Inner membrane transport protein YdhP
+FLJFNABI_00456	gene	903	exoA			
+FLJFNABI_00456	CDS	903	exoA	3.1.11.2		Exodeoxyribonuclease
+FLJFNABI_00457	gene	1032	trpS			
+FLJFNABI_00457	CDS	1032	trpS	6.1.1.2		Tryptophan--tRNA ligase
+FLJFNABI_00458	gene	3300				
+FLJFNABI_00458	CDS	3300				hypothetical protein
+FLJFNABI_00459	gene	1224	alaA			
+FLJFNABI_00459	CDS	1224	alaA	2.6.1.2		Glutamate-pyruvate aminotransferase AlaA
+FLJFNABI_00460	gene	1032				
+FLJFNABI_00460	CDS	1032				hypothetical protein
+FLJFNABI_00461	gene	1020	nrdF2_1			
+FLJFNABI_00461	CDS	1020	nrdF2_1	1.17.4.1		Ribonucleoside-diphosphate reductase subunit beta nrdF2
+FLJFNABI_00462	gene	1680				
+FLJFNABI_00462	CDS	1680				hypothetical protein
+FLJFNABI_00463	gene	522				
+FLJFNABI_00463	CDS	522				hypothetical protein
+FLJFNABI_00464	gene	594	dcd			
+FLJFNABI_00464	CDS	594	dcd	3.5.4.13		Deoxycytidine triphosphate deaminase
+FLJFNABI_00465	gene	74				
+FLJFNABI_00465	tRNA	74				tRNA-Gly(ccc)
+FLJFNABI_00466	gene	1284				
+FLJFNABI_00466	CDS	1284		2.4.1.-		Polyprenol-phosphate-mannose-dependent alpha-(1-2)-phosphatidylinositol mannoside mannosyltransferase
+FLJFNABI_00467	gene	498				
+FLJFNABI_00467	CDS	498				hypothetical protein
+FLJFNABI_00468	gene	477				
+FLJFNABI_00468	CDS	477				hypothetical protein
+FLJFNABI_00469	gene	684				
+FLJFNABI_00469	CDS	684				hypothetical protein
+FLJFNABI_00470	gene	1275				
+FLJFNABI_00470	CDS	1275				hypothetical protein
+FLJFNABI_00471	gene	861				
+FLJFNABI_00471	CDS	861				hypothetical protein
+FLJFNABI_00472	gene	201				
+FLJFNABI_00472	CDS	201				hypothetical protein
+FLJFNABI_00473	gene	249				
+FLJFNABI_00473	CDS	249				hypothetical protein
+FLJFNABI_00474	gene	1833	pckG			
+FLJFNABI_00474	CDS	1833	pckG	4.1.1.32		Phosphoenolpyruvate carboxykinase [GTP]
+FLJFNABI_00475	gene	543				
+FLJFNABI_00475	CDS	543				hypothetical protein
+FLJFNABI_00476	gene	816				
+FLJFNABI_00476	CDS	816				hypothetical protein
+FLJFNABI_00477	gene	762				
+FLJFNABI_00477	CDS	762				hypothetical protein
+FLJFNABI_00478	gene	822	trmB			
+FLJFNABI_00478	CDS	822	trmB	2.1.1.33		tRNA (guanine-N(7)-)-methyltransferase
+FLJFNABI_00479	gene	783				
+FLJFNABI_00479	CDS	783				hypothetical protein
+FLJFNABI_00480	gene	3147				
+FLJFNABI_00480	CDS	3147				hypothetical protein
+FLJFNABI_00481	gene	1485				
+FLJFNABI_00481	CDS	1485				hypothetical protein
+FLJFNABI_00482	gene	870				
+FLJFNABI_00482	CDS	870				hypothetical protein
+FLJFNABI_00483	gene	2061	pepO			
+FLJFNABI_00483	CDS	2061	pepO	3.4.24.-		Neutral endopeptidase
+FLJFNABI_00484	gene	912				
+FLJFNABI_00484	CDS	912				hypothetical protein
+FLJFNABI_00485	gene	900				
+FLJFNABI_00485	CDS	900				Universal stress protein/MT2052
+FLJFNABI_00486	gene	1158				
+FLJFNABI_00486	CDS	1158				hypothetical protein
+FLJFNABI_00487	gene	1686				
+FLJFNABI_00487	CDS	1686				hypothetical protein
+FLJFNABI_00488	gene	1815	pld			
+FLJFNABI_00488	CDS	1815	pld	3.1.4.4		Phospholipase D precursor
+FLJFNABI_00489	gene	693				
+FLJFNABI_00489	CDS	693				hypothetical protein
+FLJFNABI_00490	gene	1716	stp_1			
+FLJFNABI_00490	CDS	1716	stp_1			Multidrug resistance protein stp
+FLJFNABI_00491	gene	399	crcB_1			
+FLJFNABI_00491	CDS	399	crcB_1			Putative fluoride ion transporter CrcB
+FLJFNABI_00492	gene	480	crcB_2			
+FLJFNABI_00492	CDS	480	crcB_2			Putative fluoride ion transporter CrcB
+FLJFNABI_00493	gene	1275				
+FLJFNABI_00493	CDS	1275				hypothetical protein
+FLJFNABI_00494	gene	1428	dnaB			
+FLJFNABI_00494	CDS	1428	dnaB	3.6.4.12		Replicative DNA helicase
+FLJFNABI_00495	gene	453	rplI			
+FLJFNABI_00495	CDS	453	rplI			50S ribosomal protein L9
+FLJFNABI_00496	gene	489	ssb_2			
+FLJFNABI_00496	CDS	489	ssb_2			Single-stranded DNA-binding protein
+FLJFNABI_00497	gene	288	rpsF			
+FLJFNABI_00497	CDS	288	rpsF			30S ribosomal protein S6
+FLJFNABI_00498	gene	2520	mtgA			
+FLJFNABI_00498	CDS	2520	mtgA			Monofunctional biosynthetic peptidoglycan transglycosylase
+FLJFNABI_00499	gene	549				
+FLJFNABI_00499	CDS	549				hypothetical protein
+FLJFNABI_00500	gene	1149	ino1			
+FLJFNABI_00500	CDS	1149	ino1	5.5.1.4		Inositol-3-phosphate synthase
+FLJFNABI_00501	gene	750				
+FLJFNABI_00501	CDS	750				hypothetical protein
+FLJFNABI_00502	gene	1761	poxB			
+FLJFNABI_00502	CDS	1761	poxB	1.2.5.1		Pyruvate dehydrogenase [ubiquinone]
+FLJFNABI_00503	gene	300				
+FLJFNABI_00503	CDS	300				hypothetical protein
+FLJFNABI_00504	gene	867	sugB			
+FLJFNABI_00504	CDS	867	sugB			Trehalose transport system permease protein SugB
+FLJFNABI_00505	gene	969	sugA			
+FLJFNABI_00505	CDS	969	sugA			Trehalose transport system permease protein SugA
+FLJFNABI_00506	gene	1290				
+FLJFNABI_00506	CDS	1290				putative ABC transporter-binding protein precursor
+FLJFNABI_00507	gene	1179	btuD_2			
+FLJFNABI_00507	CDS	1179	btuD_2	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00508	gene	1668	yhdG			
+FLJFNABI_00508	CDS	1668	yhdG			putative amino acid permease YhdG
+FLJFNABI_00509	gene	597				
+FLJFNABI_00509	CDS	597				hypothetical protein
+FLJFNABI_00510	gene	222				
+FLJFNABI_00510	CDS	222				hypothetical protein
+FLJFNABI_00511	gene	987				
+FLJFNABI_00511	CDS	987				hypothetical protein
+FLJFNABI_00512	gene	900				
+FLJFNABI_00512	CDS	900				hypothetical protein
+FLJFNABI_00513	gene	504	tpx			
+FLJFNABI_00513	CDS	504	tpx	1.11.1.-		putative thiol peroxidase
+FLJFNABI_00514	gene	1404				
+FLJFNABI_00514	CDS	1404				hypothetical protein
+FLJFNABI_00515	gene	936				
+FLJFNABI_00515	CDS	936				Epimerase family protein
+FLJFNABI_00516	gene	720	queE			
+FLJFNABI_00516	CDS	720	queE	4.3.99.3		7-carboxy-7-deazaguanine synthase
+FLJFNABI_00517	gene	408	panD			
+FLJFNABI_00517	CDS	408	panD	4.1.1.11		Aspartate 1-decarboxylase precursor
+FLJFNABI_00518	gene	888	panC_2			
+FLJFNABI_00518	CDS	888	panC_2	6.3.2.1		Pantothenate synthetase
+FLJFNABI_00519	gene	1506	coaBC			
+FLJFNABI_00519	CDS	1506	coaBC			Coenzyme A biosynthesis bifunctional protein CoaBC
+FLJFNABI_00520	gene	795	panB			
+FLJFNABI_00520	CDS	795	panB	2.1.2.11		3-methyl-2-oxobutanoate hydroxymethyltransferase
+FLJFNABI_00521	gene	1977	nrdD			
+FLJFNABI_00521	CDS	1977	nrdD	1.17.4.2		Anaerobic ribonucleoside-triphosphate reductase
+FLJFNABI_00522	gene	1284	murA			
+FLJFNABI_00522	CDS	1284	murA	2.5.1.7		UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+FLJFNABI_00523	gene	702				
+FLJFNABI_00523	CDS	702				hypothetical protein
+FLJFNABI_00524	gene	144				
+FLJFNABI_00524	CDS	144				hypothetical protein
+FLJFNABI_00525	gene	1239	yciC			
+FLJFNABI_00525	CDS	1239	yciC			Putative metal chaperone YciC
+FLJFNABI_00526	gene	76				
+FLJFNABI_00526	tRNA	76				tRNA-Asp(gtc)
+FLJFNABI_00527	gene	75				
+FLJFNABI_00527	tRNA	75				tRNA-Phe(gaa)
+FLJFNABI_00528	gene	77				
+FLJFNABI_00528	tRNA	77				tRNA-Asp(gtc)
+FLJFNABI_00529	gene	76				
+FLJFNABI_00529	tRNA	76				tRNA-Glu(ttc)
+FLJFNABI_00530	gene	74				
+FLJFNABI_00530	tRNA	74				tRNA-Lys(ttt)
+FLJFNABI_00531	gene	660				
+FLJFNABI_00531	CDS	660				hypothetical protein
+FLJFNABI_00532	gene	1239				
+FLJFNABI_00532	CDS	1239				hypothetical protein
+FLJFNABI_00533	gene	594				
+FLJFNABI_00533	CDS	594				hypothetical protein
+FLJFNABI_00534	gene	1590	guaA			
+FLJFNABI_00534	CDS	1590	guaA	6.3.5.2		GMP synthase [glutamine-hydrolyzing]
+FLJFNABI_00535	gene	1161				
+FLJFNABI_00535	CDS	1161		1.-.-.-		putative oxidoreductase/MSMEI_1564
+FLJFNABI_00536	gene	1533	guaB			
+FLJFNABI_00536	CDS	1533	guaB	1.1.1.205		Inosine-5'-monophosphate dehydrogenase
+FLJFNABI_00537	gene	1059				
+FLJFNABI_00537	CDS	1059				hypothetical protein
+FLJFNABI_00538	gene	642	sigD			
+FLJFNABI_00538	CDS	642	sigD			ECF RNA polymerase sigma factor SigD
+FLJFNABI_00539	gene	1623	groL1_1			
+FLJFNABI_00539	CDS	1623	groL1_1			60 kDa chaperonin 1
+FLJFNABI_00540	gene	297	groS			
+FLJFNABI_00540	CDS	297	groS			10 kDa chaperonin
+FLJFNABI_00541	gene	414				
+FLJFNABI_00541	CDS	414				hypothetical protein
+FLJFNABI_00542	gene	1167	tsaD			
+FLJFNABI_00542	CDS	1167	tsaD	2.3.1.-		tRNA N6-adenosine threonylcarbamoyltransferase
+FLJFNABI_00543	gene	537	mshD_2			
+FLJFNABI_00543	CDS	537	mshD_2	2.3.1.189		Mycothiol acetyltransferase
+FLJFNABI_00544	gene	792	tsaB			
+FLJFNABI_00544	CDS	792	tsaB			tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+FLJFNABI_00545	gene	1698				
+FLJFNABI_00545	CDS	1698		5.1.1.1		Alanine racemase
+FLJFNABI_00546	gene	1641	APOA1BP			
+FLJFNABI_00546	CDS	1641	APOA1BP	5.1.99.6		NAD(P)H-hydrate epimerase
+FLJFNABI_00547	gene	393				
+FLJFNABI_00547	CDS	393				hypothetical protein
+FLJFNABI_00548	gene	1878	glmS			
+FLJFNABI_00548	CDS	1878	glmS	2.6.1.16		Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+FLJFNABI_00549	gene	864				
+FLJFNABI_00549	CDS	864				hypothetical protein
+FLJFNABI_00550	gene	219				
+FLJFNABI_00550	CDS	219				hypothetical protein
+FLJFNABI_00551	gene	2142				
+FLJFNABI_00551	CDS	2142				hypothetical protein
+FLJFNABI_00552	gene	303				
+FLJFNABI_00552	CDS	303				hypothetical protein
+FLJFNABI_00553	gene	1344	glmM			
+FLJFNABI_00553	CDS	1344	glmM	5.4.2.10		Phosphoglucosamine mutase
+FLJFNABI_00554	gene	525	rpsI			
+FLJFNABI_00554	CDS	525	rpsI			30S ribosomal protein S9
+FLJFNABI_00555	gene	444	rplM			
+FLJFNABI_00555	CDS	444	rplM			50S ribosomal protein L13
+FLJFNABI_00556	gene	288	esxA			
+FLJFNABI_00556	CDS	288	esxA			6 kDa early secretory antigenic target
+FLJFNABI_00557	gene	300				
+FLJFNABI_00557	CDS	300				hypothetical protein
+FLJFNABI_00558	gene	1326				
+FLJFNABI_00558	CDS	1326				hypothetical protein
+FLJFNABI_00559	gene	1080	eccCb1			
+FLJFNABI_00559	CDS	1080	eccCb1			ESX-1 secretion system protein EccCb1
+FLJFNABI_00560	gene	2901				
+FLJFNABI_00560	CDS	2901				hypothetical protein
+FLJFNABI_00561	gene	1401				
+FLJFNABI_00561	CDS	1401				hypothetical protein
+FLJFNABI_00562	gene	1398				
+FLJFNABI_00562	CDS	1398				hypothetical protein
+FLJFNABI_00563	gene	1170				
+FLJFNABI_00563	CDS	1170				hypothetical protein
+FLJFNABI_00564	gene	1245				
+FLJFNABI_00564	CDS	1245				hypothetical protein
+FLJFNABI_00565	gene	849	truA			
+FLJFNABI_00565	CDS	849	truA	5.4.99.12		tRNA pseudouridine synthase A
+FLJFNABI_00566	gene	705	rplQ			
+FLJFNABI_00566	CDS	705	rplQ			50S ribosomal protein L17
+FLJFNABI_00567	gene	1026	rpoA			
+FLJFNABI_00567	CDS	1026	rpoA	2.7.7.6		DNA-directed RNA polymerase subunit alpha
+FLJFNABI_00568	gene	606	rpsD			
+FLJFNABI_00568	CDS	606	rpsD			30S ribosomal protein S4
+FLJFNABI_00569	gene	399	rpsK			
+FLJFNABI_00569	CDS	399	rpsK			30S ribosomal protein S11
+FLJFNABI_00570	gene	414	rpsM			
+FLJFNABI_00570	CDS	414	rpsM			30S ribosomal protein S13
+FLJFNABI_00571	gene	222	infA			
+FLJFNABI_00571	CDS	222	infA			Translation initiation factor IF-1
+FLJFNABI_00572	gene	795	map-1			
+FLJFNABI_00572	CDS	795	map-1	3.4.11.18		Methionine aminopeptidase 1
+FLJFNABI_00573	gene	546	adk			
+FLJFNABI_00573	CDS	546	adk	2.7.4.3		Adenylate kinase
+FLJFNABI_00574	gene	1347	secY			
+FLJFNABI_00574	CDS	1347	secY			Protein translocase subunit SecY
+FLJFNABI_00575	gene	447	rplO			
+FLJFNABI_00575	CDS	447	rplO			50S ribosomal protein L15
+FLJFNABI_00576	gene	186	rpmD			
+FLJFNABI_00576	CDS	186	rpmD			50S ribosomal protein L30
+FLJFNABI_00577	gene	624	rpsE			
+FLJFNABI_00577	CDS	624	rpsE			30S ribosomal protein S5
+FLJFNABI_00578	gene	393	rplR			
+FLJFNABI_00578	CDS	393	rplR			50S ribosomal protein L18
+FLJFNABI_00579	gene	540	rplF			
+FLJFNABI_00579	CDS	540	rplF			50S ribosomal protein L6
+FLJFNABI_00580	gene	399	rpsH			
+FLJFNABI_00580	CDS	399	rpsH			30S ribosomal protein S8
+FLJFNABI_00581	gene	567	rplE			
+FLJFNABI_00581	CDS	567	rplE			50S ribosomal protein L5
+FLJFNABI_00582	gene	315	rplX			
+FLJFNABI_00582	CDS	315	rplX			50S ribosomal protein L24
+FLJFNABI_00583	gene	369	rplN			
+FLJFNABI_00583	CDS	369	rplN			50S ribosomal protein L14
+FLJFNABI_00584	gene	771				
+FLJFNABI_00584	CDS	771				hypothetical protein
+FLJFNABI_00585	gene	1551	xylB			
+FLJFNABI_00585	CDS	1551	xylB	2.7.1.17		Xylulose kinase
+FLJFNABI_00586	gene	270	rpsQ			
+FLJFNABI_00586	CDS	270	rpsQ			30S ribosomal protein S17
+FLJFNABI_00587	gene	231	rpmC			
+FLJFNABI_00587	CDS	231	rpmC			50S ribosomal protein L29
+FLJFNABI_00588	gene	417	rplP			
+FLJFNABI_00588	CDS	417	rplP			50S ribosomal protein L16
+FLJFNABI_00589	gene	765	rpsC			
+FLJFNABI_00589	CDS	765	rpsC			30S ribosomal protein S3
+FLJFNABI_00590	gene	402	rplV			
+FLJFNABI_00590	CDS	402	rplV			50S ribosomal protein L22
+FLJFNABI_00591	gene	282	rpsS			
+FLJFNABI_00591	CDS	282	rpsS			30S ribosomal protein S19
+FLJFNABI_00592	gene	837	rplB			
+FLJFNABI_00592	CDS	837	rplB			50S ribosomal protein L2
+FLJFNABI_00593	gene	306	rplW			
+FLJFNABI_00593	CDS	306	rplW			50S ribosomal protein L23
+FLJFNABI_00594	gene	648	rplD			
+FLJFNABI_00594	CDS	648	rplD			50S ribosomal protein L4
+FLJFNABI_00595	gene	663	rplC			
+FLJFNABI_00595	CDS	663	rplC			50S ribosomal protein L3
+FLJFNABI_00596	gene	306	rpsJ			
+FLJFNABI_00596	CDS	306	rpsJ			30S ribosomal protein S10
+FLJFNABI_00597	gene	432				
+FLJFNABI_00597	CDS	432				hypothetical protein
+FLJFNABI_00598	gene	318				
+FLJFNABI_00598	CDS	318				hypothetical protein
+FLJFNABI_00599	gene	180				
+FLJFNABI_00599	CDS	180				hypothetical protein
+FLJFNABI_00600	gene	468				
+FLJFNABI_00600	CDS	468				hypothetical protein
+FLJFNABI_00601	gene	570				
+FLJFNABI_00601	CDS	570				hypothetical protein
+FLJFNABI_00602	gene	690				
+FLJFNABI_00602	CDS	690				hypothetical protein
+FLJFNABI_00603	gene	1212	tuf			
+FLJFNABI_00603	CDS	1212	tuf			Elongation factor Tu
+FLJFNABI_00604	gene	2109	fusA			
+FLJFNABI_00604	CDS	2109	fusA			Elongation factor G
+FLJFNABI_00605	gene	471	rpsG			
+FLJFNABI_00605	CDS	471	rpsG			30S ribosomal protein S7
+FLJFNABI_00606	gene	372	rpsL			
+FLJFNABI_00606	CDS	372	rpsL			30S ribosomal protein S12
+FLJFNABI_00607	gene	831				
+FLJFNABI_00607	CDS	831				hypothetical protein
+FLJFNABI_00608	gene	144				
+FLJFNABI_00608	CDS	144				hypothetical protein
+FLJFNABI_00609	gene	309				
+FLJFNABI_00609	CDS	309				hypothetical protein
+FLJFNABI_00610	gene	906				
+FLJFNABI_00610	CDS	906				hypothetical protein
+FLJFNABI_00611	gene	3954	rpoC			
+FLJFNABI_00611	CDS	3954	rpoC	2.7.7.6		DNA-directed RNA polymerase subunit beta'
+FLJFNABI_00612	gene	3531	rpoB			
+FLJFNABI_00612	CDS	3531	rpoB	2.7.7.6		DNA-directed RNA polymerase subunit beta
+FLJFNABI_00613	gene	390	rplL			
+FLJFNABI_00613	CDS	390	rplL			50S ribosomal protein L7/L12
+FLJFNABI_00614	gene	519	rplJ			
+FLJFNABI_00614	CDS	519	rplJ			50S ribosomal protein L10
+FLJFNABI_00615	gene	717	rplA			
+FLJFNABI_00615	CDS	717	rplA			50S ribosomal protein L1
+FLJFNABI_00616	gene	435	rplK			
+FLJFNABI_00616	CDS	435	rplK			50S ribosomal protein L11
+FLJFNABI_00617	gene	744	nusG			
+FLJFNABI_00617	CDS	744	nusG			Transcription termination/antitermination protein NusG
+FLJFNABI_00618	gene	438	secE			
+FLJFNABI_00618	CDS	438	secE			Protein translocase subunit SecE
+FLJFNABI_00619	gene	76				
+FLJFNABI_00619	tRNA	76				tRNA-Trp(cca)
+FLJFNABI_00620	gene	75				
+FLJFNABI_00620	tRNA	75				tRNA-Met(cat)
+FLJFNABI_00621	gene	74				
+FLJFNABI_00621	tRNA	74				tRNA-Thr(ggt)
+FLJFNABI_00622	gene	83				
+FLJFNABI_00622	tRNA	83				tRNA-Tyr(gta)
+FLJFNABI_00623	gene	1029	ispB_2			
+FLJFNABI_00623	CDS	1029	ispB_2	2.5.1.90		Octaprenyl-diphosphate synthase
+FLJFNABI_00624	gene	714	ubiE			
+FLJFNABI_00624	CDS	714	ubiE	2.1.1.163		Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+FLJFNABI_00625	gene	663				
+FLJFNABI_00625	CDS	663				hypothetical protein
+FLJFNABI_00626	gene	1842	menD			
+FLJFNABI_00626	CDS	1842	menD	2.2.1.9		2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+FLJFNABI_00627	gene	1395				
+FLJFNABI_00627	CDS	1395				hypothetical protein
+FLJFNABI_00628	gene	1053				
+FLJFNABI_00628	CDS	1053				hypothetical protein
+FLJFNABI_00629	gene	1059	menC			
+FLJFNABI_00629	CDS	1059	menC	4.2.1.113		o-succinylbenzoate synthase
+FLJFNABI_00630	gene	1038	menB			
+FLJFNABI_00630	CDS	1038	menB	4.1.3.36		1,4-Dihydroxy-2-naphthoyl-CoA synthase
+FLJFNABI_00631	gene	1248				
+FLJFNABI_00631	CDS	1248				hypothetical protein
+FLJFNABI_00632	gene	294				
+FLJFNABI_00632	CDS	294				hypothetical protein
+FLJFNABI_00633	gene	1281	menE			
+FLJFNABI_00633	CDS	1281	menE	6.2.1.26		2-succinylbenzoate--CoA ligase
+FLJFNABI_00634	gene	981	menA			
+FLJFNABI_00634	CDS	981	menA	2.5.1.74		1,4-dihydroxy-2-naphthoate octaprenyltransferase
+FLJFNABI_00635	gene	3201				
+FLJFNABI_00635	CDS	3201				hypothetical protein
+FLJFNABI_00636	gene	747	gpmB			
+FLJFNABI_00636	CDS	747	gpmB			phosphoglycerate mutase GpmB
+FLJFNABI_00637	gene	2313	copA			
+FLJFNABI_00637	CDS	2313	copA	3.6.3.54		Copper-exporting P-type ATPase A
+FLJFNABI_00638	gene	204	copZ			
+FLJFNABI_00638	CDS	204	copZ			Copper chaperone CopZ
+FLJFNABI_00639	gene	474				
+FLJFNABI_00639	CDS	474				hypothetical protein
+FLJFNABI_00640	gene	990				
+FLJFNABI_00640	CDS	990				hypothetical protein
+FLJFNABI_00641	gene	681				
+FLJFNABI_00641	CDS	681				hypothetical protein
+FLJFNABI_00642	gene	954	ydjH			
+FLJFNABI_00642	CDS	954	ydjH	2.7.1.-		putative sugar kinase YdjH
+FLJFNABI_00643	gene	678				
+FLJFNABI_00643	CDS	678				hypothetical protein
+FLJFNABI_00644	gene	102				
+FLJFNABI_00644	CDS	102				hypothetical protein
+FLJFNABI_00645	gene	225				
+FLJFNABI_00645	CDS	225				hypothetical protein
+FLJFNABI_00646	gene	813	proC			
+FLJFNABI_00646	CDS	813	proC	1.5.1.2		Pyrroline-5-carboxylate reductase
+FLJFNABI_00647	gene	687	regX3			
+FLJFNABI_00647	CDS	687	regX3			Sensory transduction protein regX3
+FLJFNABI_00648	gene	1272	senX3			
+FLJFNABI_00648	CDS	1272	senX3	2.7.13.3		Signal-transduction histidine kinase senX3
+FLJFNABI_00649	gene	840	gpmA_2			
+FLJFNABI_00649	CDS	840	gpmA_2	5.4.2.11		2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+FLJFNABI_00650	gene	1404	mshA			
+FLJFNABI_00650	CDS	1404	mshA	2.4.1.250		D-inositol 3-phosphate glycosyltransferase
+FLJFNABI_00651	gene	1773	fadD			
+FLJFNABI_00651	CDS	1773	fadD	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+FLJFNABI_00652	gene	1266	murB			
+FLJFNABI_00652	CDS	1266	murB	1.3.1.98		UDP-N-acetylenolpyruvoylglucosamine reductase
+FLJFNABI_00653	gene	1068				
+FLJFNABI_00653	CDS	1068				hypothetical protein
+FLJFNABI_00654	gene	834				
+FLJFNABI_00654	CDS	834				hypothetical protein
+FLJFNABI_00655	gene	744	deoC			
+FLJFNABI_00655	CDS	744	deoC	4.1.2.4		Deoxyribose-phosphate aldolase
+FLJFNABI_00656	gene	906	purU			
+FLJFNABI_00656	CDS	906	purU	3.5.1.10		Formyltetrahydrofolate deformylase
+FLJFNABI_00657	gene	348				
+FLJFNABI_00657	CDS	348				hypothetical protein
+FLJFNABI_00658	gene	1317				
+FLJFNABI_00658	CDS	1317				hypothetical protein
+FLJFNABI_00659	gene	699				
+FLJFNABI_00659	CDS	699				hypothetical protein
+FLJFNABI_00660	gene	1089				
+FLJFNABI_00660	CDS	1089				hypothetical protein
+FLJFNABI_00661	gene	750	frdB			
+FLJFNABI_00661	CDS	750	frdB	1.3.99.1		Fumarate reductase iron-sulfur subunit
+FLJFNABI_00662	gene	2010	frdA			
+FLJFNABI_00662	CDS	2010	frdA	1.3.5.4		Fumarate reductase flavoprotein subunit
+FLJFNABI_00663	gene	885				
+FLJFNABI_00663	CDS	885				hypothetical protein
+FLJFNABI_00664	gene	2427	treP			
+FLJFNABI_00664	CDS	2427	treP	2.4.1.64		Alpha,alpha-trehalose phosphorylase
+FLJFNABI_00665	gene	834	gph_1			
+FLJFNABI_00665	CDS	834	gph_1	3.1.3.18		Phosphoglycolate phosphatase
+FLJFNABI_00666	gene	1107				
+FLJFNABI_00666	CDS	1107				hypothetical protein
+FLJFNABI_00667	gene	1548	lpd			
+FLJFNABI_00667	CDS	1548	lpd	1.8.1.4		Dihydrolipoyl dehydrogenase
+FLJFNABI_00668	gene	657				
+FLJFNABI_00668	CDS	657				hypothetical protein
+FLJFNABI_00669	gene	963				
+FLJFNABI_00669	CDS	963				hypothetical protein
+FLJFNABI_00670	gene	1029				
+FLJFNABI_00670	CDS	1029				hypothetical protein
+FLJFNABI_00671	gene	855				
+FLJFNABI_00671	CDS	855				hypothetical protein
+FLJFNABI_00672	gene	1620	groL1_2			
+FLJFNABI_00672	CDS	1620	groL1_2			60 kDa chaperonin 1
+FLJFNABI_00673	gene	474				
+FLJFNABI_00673	CDS	474				hypothetical protein
+FLJFNABI_00674	gene	432				
+FLJFNABI_00674	CDS	432				hypothetical protein
+FLJFNABI_00675	gene	1404	dapE_1			
+FLJFNABI_00675	CDS	1404	dapE_1	3.5.1.18		Succinyl-diaminopimelate desuccinylase
+FLJFNABI_00676	gene	639				
+FLJFNABI_00676	CDS	639				hypothetical protein
+FLJFNABI_00677	gene	243				
+FLJFNABI_00677	CDS	243				hypothetical protein
+FLJFNABI_00678	gene	1473	thrC			
+FLJFNABI_00678	CDS	1473	thrC	4.2.3.1		Threonine synthase
+FLJFNABI_00679	gene	654	def_1			
+FLJFNABI_00679	CDS	654	def_1	3.5.1.88		Peptide deformylase
+FLJFNABI_00680	gene	822	xthA			
+FLJFNABI_00680	CDS	822	xthA	3.1.11.2		Exodeoxyribonuclease III
+FLJFNABI_00681	gene	327				
+FLJFNABI_00681	CDS	327				hypothetical protein
+FLJFNABI_00682	gene	936				
+FLJFNABI_00682	CDS	936				hypothetical protein
+FLJFNABI_00683	gene	1797	thiC			
+FLJFNABI_00683	CDS	1797	thiC	4.1.99.17		Phosphomethylpyrimidine synthase
+FLJFNABI_00684	gene	834				
+FLJFNABI_00684	CDS	834				hypothetical protein
+FLJFNABI_00685	gene	969	btuD_3			
+FLJFNABI_00685	CDS	969	btuD_3	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00686	gene	864	thiG			
+FLJFNABI_00686	CDS	864	thiG	2.8.1.10		Thiazole synthase
+FLJFNABI_00687	gene	201				
+FLJFNABI_00687	CDS	201				hypothetical protein
+FLJFNABI_00688	gene	1182	dadA			
+FLJFNABI_00688	CDS	1182	dadA	1.4.99.1		D-amino acid dehydrogenase small subunit
+FLJFNABI_00689	gene	762	thiE			
+FLJFNABI_00689	CDS	762	thiE	2.5.1.3		Thiamine-phosphate synthase
+FLJFNABI_00690	gene	1434				
+FLJFNABI_00690	CDS	1434				hypothetical protein
+FLJFNABI_00691	gene	2427	pknG			
+FLJFNABI_00691	CDS	2427	pknG	2.7.11.1		Serine/threonine-protein kinase PknG
+FLJFNABI_00692	gene	1197	ackA			
+FLJFNABI_00692	CDS	1197	ackA	2.7.2.1		Acetate kinase
+FLJFNABI_00693	gene	1776				
+FLJFNABI_00693	CDS	1776				hypothetical protein
+FLJFNABI_00694	gene	894	nagD			
+FLJFNABI_00694	CDS	894	nagD	3.1.3.5		Ribonucleotide monophosphatase NagD
+FLJFNABI_00695	gene	1074				
+FLJFNABI_00695	CDS	1074				hypothetical protein
+FLJFNABI_00696	gene	1422	fprA			
+FLJFNABI_00696	CDS	1422	fprA	1.18.1.2		NADPH-ferredoxin reductase FprA
+FLJFNABI_00697	gene	540	yajL			
+FLJFNABI_00697	CDS	540	yajL			Chaperone protein YajL
+FLJFNABI_00698	gene	633	recR			
+FLJFNABI_00698	CDS	633	recR			Recombination protein RecR
+FLJFNABI_00699	gene	2202				
+FLJFNABI_00699	CDS	2202				hypothetical protein
+FLJFNABI_00700	gene	249				
+FLJFNABI_00700	CDS	249				hypothetical protein
+FLJFNABI_00701	gene	939				
+FLJFNABI_00701	CDS	939				hypothetical protein
+FLJFNABI_00702	gene	1278				
+FLJFNABI_00702	CDS	1278				Putative aminotransferase/MSMEI_6121
+FLJFNABI_00703	gene	924	gluQ			
+FLJFNABI_00703	CDS	924	gluQ	6.1.1.-		Glutamyl-Q tRNA(Asp) synthetase
+FLJFNABI_00704	gene	1077				
+FLJFNABI_00704	CDS	1077				hypothetical protein
+FLJFNABI_00705	gene	555				
+FLJFNABI_00705	CDS	555				hypothetical protein
+FLJFNABI_00706	gene	255				
+FLJFNABI_00706	CDS	255				hypothetical protein
+FLJFNABI_00707	gene	1989	feoB			
+FLJFNABI_00707	CDS	1989	feoB			Ferrous iron transport protein B
+FLJFNABI_00708	gene	699				
+FLJFNABI_00708	CDS	699				hypothetical protein
+FLJFNABI_00709	gene	91				
+FLJFNABI_00709	tRNA	91				tRNA-Ser(gga)
+FLJFNABI_00710	gene	807				
+FLJFNABI_00710	CDS	807				hypothetical protein
+FLJFNABI_00711	gene	1332	tgt			
+FLJFNABI_00711	CDS	1332	tgt	2.4.2.29		Queuine tRNA-ribosyltransferase
+FLJFNABI_00712	gene	969	fbpA			
+FLJFNABI_00712	CDS	969	fbpA	2.3.1.122		Diacylglycerol acyltransferase/mycolyltransferase Ag85A precursor
+FLJFNABI_00713	gene	549				
+FLJFNABI_00713	CDS	549				hypothetical protein
+FLJFNABI_00714	gene	90				
+FLJFNABI_00714	tRNA	90				tRNA-Ser(cga)
+FLJFNABI_00715	gene	519	tadA			
+FLJFNABI_00715	CDS	519	tadA	3.5.4.33		tRNA-specific adenosine deaminase
+FLJFNABI_00716	gene	567				
+FLJFNABI_00716	CDS	567				hypothetical protein
+FLJFNABI_00717	gene	900				
+FLJFNABI_00717	CDS	900				hypothetical protein
+FLJFNABI_00718	gene	1947	mdtD_2			
+FLJFNABI_00718	CDS	1947	mdtD_2			Putative multidrug resistance protein MdtD
+FLJFNABI_00719	gene	651				
+FLJFNABI_00719	CDS	651				hypothetical protein
+FLJFNABI_00720	gene	594				
+FLJFNABI_00720	CDS	594				hypothetical protein
+FLJFNABI_00721	gene	153				
+FLJFNABI_00721	CDS	153				hypothetical protein
+FLJFNABI_00722	gene	74				
+FLJFNABI_00722	tRNA	74				tRNA-Arg(acg)
+FLJFNABI_00723	gene	88				
+FLJFNABI_00723	tRNA	88				tRNA-Ser(gct)
+FLJFNABI_00724	gene	282				
+FLJFNABI_00724	CDS	282				hypothetical protein
+FLJFNABI_00725	gene	537				
+FLJFNABI_00725	CDS	537				hypothetical protein
+FLJFNABI_00726	gene	927				
+FLJFNABI_00726	CDS	927				hypothetical protein
+FLJFNABI_00727	gene	804	btuD_4			
+FLJFNABI_00727	CDS	804	btuD_4	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00728	gene	1083				
+FLJFNABI_00728	CDS	1083				putative periplasmic iron-binding protein precursor
+FLJFNABI_00729	gene	282				
+FLJFNABI_00729	CDS	282				hypothetical protein
+FLJFNABI_00730	gene	624	pat			
+FLJFNABI_00730	CDS	624	pat	2.6.1.-		Putative phenylalanine aminotransferase
+FLJFNABI_00731	gene	819				
+FLJFNABI_00731	CDS	819				hypothetical protein
+FLJFNABI_00732	gene	1083				
+FLJFNABI_00732	CDS	1083				hypothetical protein
+FLJFNABI_00733	gene	501	bsaA			
+FLJFNABI_00733	CDS	501	bsaA			Glutathione peroxidase BsaA
+FLJFNABI_00734	gene	609	dapH			
+FLJFNABI_00734	CDS	609	dapH	2.3.1.89		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+FLJFNABI_00735	gene	399				
+FLJFNABI_00735	CDS	399				hypothetical protein
+FLJFNABI_00736	gene	639				
+FLJFNABI_00736	CDS	639				hypothetical protein
+FLJFNABI_00737	gene	279				
+FLJFNABI_00737	CDS	279				hypothetical protein
+FLJFNABI_00738	gene	1386				
+FLJFNABI_00738	CDS	1386				hypothetical protein
+FLJFNABI_00739	gene	600				
+FLJFNABI_00739	CDS	600				hypothetical protein
+FLJFNABI_00740	gene	888	nudI			
+FLJFNABI_00740	CDS	888	nudI			Nucleoside triphosphatase NudI
+FLJFNABI_00741	gene	1263				
+FLJFNABI_00741	CDS	1263				hypothetical protein
+FLJFNABI_00742	gene	429				
+FLJFNABI_00742	CDS	429				hypothetical protein
+FLJFNABI_00743	gene	1110				
+FLJFNABI_00743	CDS	1110				hypothetical protein
+FLJFNABI_00744	gene	1299				
+FLJFNABI_00744	CDS	1299				hypothetical protein
+FLJFNABI_00745	gene	1161				
+FLJFNABI_00745	CDS	1161				hypothetical protein
+FLJFNABI_00746	gene	89				
+FLJFNABI_00746	tRNA	89				tRNA-Ser(tga)
+FLJFNABI_00747	gene	1152				
+FLJFNABI_00747	CDS	1152				hypothetical protein
+FLJFNABI_00748	gene	1098	qorA			
+FLJFNABI_00748	CDS	1098	qorA	1.6.5.5		Quinone oxidoreductase 1
+FLJFNABI_00749	gene	909				
+FLJFNABI_00749	CDS	909				hypothetical protein
+FLJFNABI_00750	gene	975	btuD_5			
+FLJFNABI_00750	CDS	975	btuD_5	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00751	gene	984	glfT1			
+FLJFNABI_00751	CDS	984	glfT1	2.4.1.287		Galactofuranosyl transferase GlfT1
+FLJFNABI_00752	gene	1785				
+FLJFNABI_00752	CDS	1785				hypothetical protein
+FLJFNABI_00753	gene	1602				
+FLJFNABI_00753	CDS	1602				hypothetical protein
+FLJFNABI_00754	gene	579				
+FLJFNABI_00754	CDS	579				hypothetical protein
+FLJFNABI_00755	gene	1014				
+FLJFNABI_00755	CDS	1014				hypothetical protein
+FLJFNABI_00756	gene	1890	glfT2_2			
+FLJFNABI_00756	CDS	1890	glfT2_2	2.4.1.288		Galactofuranosyl transferase GlfT2
+FLJFNABI_00757	gene	1659				
+FLJFNABI_00757	CDS	1659		1.3.99.5		3-oxo-5-alpha-steroid 4-dehydrogenase
+FLJFNABI_00758	gene	1437				
+FLJFNABI_00758	CDS	1437				hypothetical protein
+FLJFNABI_00759	gene	1410				
+FLJFNABI_00759	CDS	1410				hypothetical protein
+FLJFNABI_00760	gene	660				
+FLJFNABI_00760	CDS	660				hypothetical protein
+FLJFNABI_00761	gene	1653				
+FLJFNABI_00761	CDS	1653				hypothetical protein
+FLJFNABI_00762	gene	2268				
+FLJFNABI_00762	CDS	2268				hypothetical protein
+FLJFNABI_00763	gene	1149				
+FLJFNABI_00763	CDS	1149				hypothetical protein
+FLJFNABI_00764	gene	414				
+FLJFNABI_00764	CDS	414				hypothetical protein
+FLJFNABI_00765	gene	789				
+FLJFNABI_00765	CDS	789				hypothetical protein
+FLJFNABI_00766	gene	327				
+FLJFNABI_00766	CDS	327				hypothetical protein
+FLJFNABI_00767	gene	831				
+FLJFNABI_00767	CDS	831				hypothetical protein
+FLJFNABI_00768	gene	1005				
+FLJFNABI_00768	CDS	1005				hypothetical protein
+FLJFNABI_00769	gene	1149				
+FLJFNABI_00769	CDS	1149				hypothetical protein
+FLJFNABI_00770	gene	1122	serC			
+FLJFNABI_00770	CDS	1122	serC	2.6.1.52		Phosphoserine aminotransferase
+FLJFNABI_00771	gene	1038	galM			
+FLJFNABI_00771	CDS	1038	galM	5.1.3.3		Aldose 1-epimerase
+FLJFNABI_00772	gene	1305	gltA2			
+FLJFNABI_00772	CDS	1305	gltA2	2.3.3.1		Citrate synthase 1
+FLJFNABI_00773	gene	1575				
+FLJFNABI_00773	CDS	1575				hypothetical protein
+FLJFNABI_00774	gene	1686				
+FLJFNABI_00774	CDS	1686				hypothetical protein
+FLJFNABI_00775	gene	852				
+FLJFNABI_00775	CDS	852		1.-.-.-		putative oxidoreductase/MSMEI_2347
+FLJFNABI_00776	gene	801	echA6			
+FLJFNABI_00776	CDS	801	echA6	4.2.1.17		putative enoyl-CoA hydratase echA6
+FLJFNABI_00777	gene	1629				
+FLJFNABI_00777	CDS	1629				hypothetical protein
+FLJFNABI_00778	gene	2715				
+FLJFNABI_00778	CDS	2715		3.6.3.8		Calcium-transporting ATPase
+FLJFNABI_00779	gene	74				
+FLJFNABI_00779	tRNA	74				tRNA-Arg(cct)
+FLJFNABI_00780	gene	582				
+FLJFNABI_00780	CDS	582				hypothetical protein
+FLJFNABI_00781	gene	975				
+FLJFNABI_00781	CDS	975				hypothetical protein
+FLJFNABI_00782	gene	1308				
+FLJFNABI_00782	CDS	1308				hypothetical protein
+FLJFNABI_00783	gene	720				
+FLJFNABI_00783	CDS	720				hypothetical protein
+FLJFNABI_00784	gene	513	folA			
+FLJFNABI_00784	CDS	513	folA	1.5.1.3		Dihydrofolate reductase
+FLJFNABI_00785	gene	798	thyA			
+FLJFNABI_00785	CDS	798	thyA	2.1.1.45		Thymidylate synthase
+FLJFNABI_00786	gene	756	cysQ			
+FLJFNABI_00786	CDS	756	cysQ	3.1.3.7		3'-phosphoadenosine 5'-phosphate phosphatase
+FLJFNABI_00787	gene	1728	pgi			
+FLJFNABI_00787	CDS	1728	pgi	5.3.1.9		Glucose-6-phosphate isomerase
+FLJFNABI_00788	gene	342				
+FLJFNABI_00788	CDS	342				hypothetical protein
+FLJFNABI_00789	gene	2640	uvrD1			
+FLJFNABI_00789	CDS	2640	uvrD1	3.6.4.12		ATP-dependent DNA helicase UvrD1
+FLJFNABI_00790	gene	741				
+FLJFNABI_00790	CDS	741				hypothetical protein
+FLJFNABI_00791	gene	1194	sucC			
+FLJFNABI_00791	CDS	1194	sucC	6.2.1.5		Succinyl-CoA ligase [ADP-forming] subunit beta
+FLJFNABI_00792	gene	903	sucD			
+FLJFNABI_00792	CDS	903	sucD	6.2.1.5		Succinyl-CoA ligase [ADP-forming] subunit alpha
+FLJFNABI_00793	gene	1467				
+FLJFNABI_00793	CDS	1467				hypothetical protein
+FLJFNABI_00794	gene	627	purN			
+FLJFNABI_00794	CDS	627	purN	2.1.2.2		Phosphoribosylglycinamide formyltransferase
+FLJFNABI_00795	gene	1593	purH			
+FLJFNABI_00795	CDS	1593	purH			Bifunctional purine biosynthesis protein PurH
+FLJFNABI_00796	gene	936				
+FLJFNABI_00796	CDS	936				hypothetical protein
+FLJFNABI_00797	gene	255	rpsR1			
+FLJFNABI_00797	CDS	255	rpsR1			30S ribosomal protein S18 1
+FLJFNABI_00798	gene	306	rpsN			
+FLJFNABI_00798	CDS	306	rpsN			30S ribosomal protein S14
+FLJFNABI_00799	gene	165	rpmG2			
+FLJFNABI_00799	CDS	165	rpmG2			50S ribosomal protein L33 2
+FLJFNABI_00800	gene	237	rpmB			
+FLJFNABI_00800	CDS	237	rpmB			50S ribosomal protein L28
+FLJFNABI_00801	gene	267	rpmE2			
+FLJFNABI_00801	CDS	267	rpmE2			50S ribosomal protein L31 type B
+FLJFNABI_00802	gene	168	rpmF			
+FLJFNABI_00802	CDS	168	rpmF			50S ribosomal protein L32
+FLJFNABI_00803	gene	690	mprA			
+FLJFNABI_00803	CDS	690	mprA			Response regulator MprA
+FLJFNABI_00804	gene	1527	mprB			
+FLJFNABI_00804	CDS	1527	mprB	2.7.13.3		Signal transduction histidine-protein kinase/phosphatase MprB
+FLJFNABI_00805	gene	1191				
+FLJFNABI_00805	CDS	1191				hypothetical protein
+FLJFNABI_00806	gene	495	moaB			
+FLJFNABI_00806	CDS	495	moaB			Molybdenum cofactor biosynthesis protein B
+FLJFNABI_00807	gene	303				
+FLJFNABI_00807	CDS	303				hypothetical protein
+FLJFNABI_00808	gene	240				
+FLJFNABI_00808	CDS	240				hypothetical protein
+FLJFNABI_00809	gene	387				
+FLJFNABI_00809	CDS	387				hypothetical protein
+FLJFNABI_00810	gene	645				
+FLJFNABI_00810	CDS	645				hypothetical protein
+FLJFNABI_00811	gene	936	gtaB			
+FLJFNABI_00811	CDS	936	gtaB	2.7.7.9		UTP--glucose-1-phosphate uridylyltransferase
+FLJFNABI_00812	gene	1251	moeA			
+FLJFNABI_00812	CDS	1251	moeA	2.10.1.1		Molybdopterin molybdenumtransferase
+FLJFNABI_00813	gene	1458				
+FLJFNABI_00813	CDS	1458				hypothetical protein
+FLJFNABI_00814	gene	74				
+FLJFNABI_00814	tRNA	74				tRNA-Ala(cgc)
+FLJFNABI_00815	gene	1323				
+FLJFNABI_00815	CDS	1323				hypothetical protein
+FLJFNABI_00816	gene	1740	pmt			
+FLJFNABI_00816	CDS	1740	pmt	2.4.1.109		putative dolichyl-phosphate-mannose--protein mannosyltransferase
+FLJFNABI_00817	gene	858	rsmI			
+FLJFNABI_00817	CDS	858	rsmI	2.1.1.198		Ribosomal RNA small subunit methyltransferase I
+FLJFNABI_00818	gene	1857	metG			
+FLJFNABI_00818	CDS	1857	metG	6.1.1.10		Methionine--tRNA ligase
+FLJFNABI_00819	gene	846	ycfH			
+FLJFNABI_00819	CDS	846	ycfH	3.1.21.-		putative deoxyribonuclease YcfH
+FLJFNABI_00820	gene	1143	rpf2			
+FLJFNABI_00820	CDS	1143	rpf2	3.-.-.-		Resuscitation-promoting factor Rpf2 precursor
+FLJFNABI_00821	gene	921	rsmA			
+FLJFNABI_00821	CDS	921	rsmA	2.1.1.182		Ribosomal RNA small subunit methyltransferase A
+FLJFNABI_00822	gene	942	ispE			
+FLJFNABI_00822	CDS	942	ispE	2.7.1.148		4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+FLJFNABI_00823	gene	1845	btuD_6			
+FLJFNABI_00823	CDS	1845	btuD_6	3.6.3.33		Vitamin B12 import ATP-binding protein BtuD
+FLJFNABI_00824	gene	1431	mdtL			
+FLJFNABI_00824	CDS	1431	mdtL			Multidrug resistance protein MdtL
+FLJFNABI_00825	gene	444				
+FLJFNABI_00825	CDS	444				hypothetical protein
+FLJFNABI_00826	gene	675				
+FLJFNABI_00826	CDS	675				hypothetical protein
+FLJFNABI_00827	gene	984	ddh			
+FLJFNABI_00827	CDS	984	ddh	1.4.1.16		Meso-diaminopimelate D-dehydrogenase
+FLJFNABI_00828	gene	1590	dtpT			
+FLJFNABI_00828	CDS	1590	dtpT			Di-/tripeptide transporter
+FLJFNABI_00829	gene	1626	prfC			
+FLJFNABI_00829	CDS	1626	prfC			Peptide chain release factor 3
+FLJFNABI_00830	gene	723	pth			
+FLJFNABI_00830	CDS	723	pth	3.1.1.29		Peptidyl-tRNA hydrolase
+FLJFNABI_00831	gene	633	ctc			
+FLJFNABI_00831	CDS	633	ctc			General stress protein CTC
+FLJFNABI_00832	gene	195				
+FLJFNABI_00832	CDS	195				hypothetical protein
+FLJFNABI_00833	gene	195				
+FLJFNABI_00833	CDS	195				hypothetical protein
+FLJFNABI_00834	gene	978	prs			
+FLJFNABI_00834	CDS	978	prs	2.7.6.1		Ribose-phosphate pyrophosphokinase
+FLJFNABI_00835	gene	1527	glmU			
+FLJFNABI_00835	CDS	1527	glmU			Bifunctional protein GlmU
+FLJFNABI_00836	gene	933	cysK1			
+FLJFNABI_00836	CDS	933	cysK1	2.5.1.47		O-acetylserine sulfhydrylase
+FLJFNABI_00837	gene	585	cysE			
+FLJFNABI_00837	CDS	585	cysE	2.3.1.30		Serine acetyltransferase
+FLJFNABI_00838	gene	73				
+FLJFNABI_00838	tRNA	73				tRNA-Gln(ttg)
+FLJFNABI_00839	gene	870	rmlA			
+FLJFNABI_00839	CDS	870	rmlA	2.7.7.24		Glucose-1-phosphate thymidylyltransferase
+FLJFNABI_00840	gene	3825	mfd			
+FLJFNABI_00840	CDS	3825	mfd	3.6.4.-		Transcription-repair-coupling factor
+FLJFNABI_00841	gene	906				
+FLJFNABI_00841	CDS	906				hypothetical protein
+FLJFNABI_00842	gene	768				
+FLJFNABI_00842	CDS	768				hypothetical protein
+FLJFNABI_00843	gene	1278	eno			
+FLJFNABI_00843	CDS	1278	eno	4.2.1.11		Enolase
+FLJFNABI_00844	gene	528				
+FLJFNABI_00844	CDS	528				hypothetical protein
+FLJFNABI_00845	gene	561				
+FLJFNABI_00845	CDS	561				hypothetical protein
+FLJFNABI_00846	gene	1002	gppA			
+FLJFNABI_00846	CDS	1002	gppA	3.6.1.40		Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+FLJFNABI_00847	gene	75				
+FLJFNABI_00847	tRNA	75				tRNA-Leu(taa)
+FLJFNABI_00848	gene	849				
+FLJFNABI_00848	CDS	849				hypothetical protein
+FLJFNABI_00849	gene	1851	oatA			
+FLJFNABI_00849	CDS	1851	oatA	2.3.1.-		O-acetyltransferase OatA
+FLJFNABI_00850	gene	498	greA			
+FLJFNABI_00850	CDS	498	greA			Transcription elongation factor GreA
+FLJFNABI_00851	gene	909	mca			
+FLJFNABI_00851	CDS	909	mca	3.5.1.115		Mycothiol S-conjugate amidase
+FLJFNABI_00852	gene	816	uppS_2			
+FLJFNABI_00852	CDS	816	uppS_2	2.5.1.68		(2Z,6E)-farnesyl diphosphate synthase
+FLJFNABI_00853	gene	933	coaA			
+FLJFNABI_00853	CDS	933	coaA	2.7.1.33		Pantothenate kinase
+FLJFNABI_00854	gene	1365	glyA1			
+FLJFNABI_00854	CDS	1365	glyA1	2.1.2.1		Serine hydroxymethyltransferase 1
+FLJFNABI_00855	gene	957				
+FLJFNABI_00855	CDS	957				hypothetical protein
+FLJFNABI_00856	gene	1032	glpX			
+FLJFNABI_00856	CDS	1032	glpX	3.1.3.11		Fructose-1,6-bisphosphatase class 2
+FLJFNABI_00857	gene	276	xseB			
+FLJFNABI_00857	CDS	276	xseB	3.1.11.6		Exodeoxyribonuclease 7 small subunit
+FLJFNABI_00858	gene	1293	xseA			
+FLJFNABI_00858	CDS	1293	xseA	3.1.11.6		Exodeoxyribonuclease 7 large subunit
+FLJFNABI_00859	gene	942	ispH			
+FLJFNABI_00859	CDS	942	ispH	1.17.1.2		4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+FLJFNABI_00860	gene	1296				
+FLJFNABI_00860	CDS	1296				hypothetical protein
+FLJFNABI_00861	gene	1110				
+FLJFNABI_00861	CDS	1110				hypothetical protein
+FLJFNABI_00862	gene	1575				
+FLJFNABI_00862	CDS	1575				hypothetical protein
+FLJFNABI_00863	gene	120				
+FLJFNABI_00863	CDS	120				hypothetical protein
+FLJFNABI_00864	gene	1653				
+FLJFNABI_00864	CDS	1653				hypothetical protein
+FLJFNABI_00865	gene	1623				
+FLJFNABI_00865	CDS	1623				hypothetical protein
+FLJFNABI_00866	gene	1080	ychF			
+FLJFNABI_00866	CDS	1080	ychF			Ribosome-binding ATPase YchF
+FLJFNABI_00867	gene	1044	adhT			
+FLJFNABI_00867	CDS	1044	adhT	1.1.1.1		Alcohol dehydrogenase
+FLJFNABI_00868	gene	591	cobB			
+FLJFNABI_00868	CDS	591	cobB	3.5.1.-		NAD-dependent protein deacylase
+FLJFNABI_00869	gene	180	SIRT5			
+FLJFNABI_00869	CDS	180	SIRT5			NAD-dependent protein deacylase sirtuin-5, mitochondrial
+FLJFNABI_00870	gene	435				
+FLJFNABI_00870	CDS	435				18 kDa heat shock protein
+FLJFNABI_00871	gene	1680	fumA			
+FLJFNABI_00871	CDS	1680	fumA	4.2.1.2		Fumarate hydratase class I, aerobic
+FLJFNABI_00872	gene	1443	fumC			
+FLJFNABI_00872	CDS	1443	fumC	4.2.1.2		Fumarate hydratase class II
+FLJFNABI_00873	gene	1488	putP			
+FLJFNABI_00873	CDS	1488	putP			Sodium/proline symporter
+FLJFNABI_00874	gene	1908	typA			
+FLJFNABI_00874	CDS	1908	typA			GTP-binding protein TypA/BipA
+FLJFNABI_00875	gene	2016				
+FLJFNABI_00875	CDS	2016				hypothetical protein
+FLJFNABI_00876	gene	1089	mshB			
+FLJFNABI_00876	CDS	1089	mshB	3.5.1.103		1D-myo-inositol 2-acetamido-2-deoxy-alpha-D-glucopyranoside deacetylase
+FLJFNABI_00877	gene	327	fdxA			
+FLJFNABI_00877	CDS	327	fdxA			Ferredoxin
+FLJFNABI_00878	gene	1122	alaC			
+FLJFNABI_00878	CDS	1122	alaC	2.6.1.2		Glutamate-pyruvate aminotransferase AlaC
+FLJFNABI_00879	gene	1461	gabP			
+FLJFNABI_00879	CDS	1461	gabP			GABA permease
+FLJFNABI_00880	gene	966	dapD			
+FLJFNABI_00880	CDS	966	dapD	2.3.1.117		2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase
+FLJFNABI_00881	gene	1194	dapE_2			
+FLJFNABI_00881	CDS	1194	dapE_2	3.5.1.18		Succinyl-diaminopimelate desuccinylase
+FLJFNABI_00882	gene	807				
+FLJFNABI_00882	CDS	807				hypothetical protein
+FLJFNABI_00883	gene	300				
+FLJFNABI_00883	CDS	300				hypothetical protein
+FLJFNABI_00884	gene	168				
+FLJFNABI_00884	CDS	168				hypothetical protein
+FLJFNABI_00885	gene	867	rlmAII			
+FLJFNABI_00885	CDS	867	rlmAII	2.1.1.188		23S rRNA (guanine(748)-N(1))-methyltransferase
+FLJFNABI_00886	gene	642				
+FLJFNABI_00886	CDS	642		2.1.1.-		Putative O-methyltransferase/MSMEI_4947
+FLJFNABI_00887	gene	630				
+FLJFNABI_00887	CDS	630				hypothetical protein
+FLJFNABI_00888	gene	462				
+FLJFNABI_00888	CDS	462				hypothetical protein
+FLJFNABI_00889	gene	675	tatB			
+FLJFNABI_00889	CDS	675	tatB			Sec-independent protein translocase protein TatB
+FLJFNABI_00890	gene	1128				
+FLJFNABI_00890	CDS	1128				hypothetical protein
+FLJFNABI_00891	gene	552				
+FLJFNABI_00891	CDS	552				hypothetical protein
+FLJFNABI_00892	gene	1293				
+FLJFNABI_00892	CDS	1293				hypothetical protein
+FLJFNABI_00893	gene	984	apbE			
+FLJFNABI_00893	CDS	984	apbE			Thiamine biosynthesis lipoprotein ApbE precursor
+FLJFNABI_00894	gene	1089	corA			
+FLJFNABI_00894	CDS	1089	corA			Magnesium transport protein CorA
+FLJFNABI_00895	gene	642	strM			
+FLJFNABI_00895	CDS	642	strM	5.1.3.13		dTDP-4-dehydrorhamnose 3,5-epimerase
+FLJFNABI_00896	gene	1224				
+FLJFNABI_00896	CDS	1224		1.1.1.38		NAD-dependent malic enzyme
+FLJFNABI_00897	gene	684	odhA			
+FLJFNABI_00897	CDS	684	odhA			2-oxoglutarate dehydrogenase E1/E2 component
+FLJFNABI_00898	gene	3099	kgd			
+FLJFNABI_00898	CDS	3099	kgd	2.2.1.5		Multifunctional 2-oxoglutarate metabolism enzyme
+FLJFNABI_00899	gene	699	betI			
+FLJFNABI_00899	CDS	699	betI			HTH-type transcriptional regulator BetI
+FLJFNABI_00900	gene	1371	dapE_3			
+FLJFNABI_00900	CDS	1371	dapE_3	3.5.1.18		Succinyl-diaminopimelate desuccinylase
+FLJFNABI_00901	gene	1329	mdtG			
+FLJFNABI_00901	CDS	1329	mdtG			Multidrug resistance protein MdtG
+FLJFNABI_00902	gene	1881	deaD_1			
+FLJFNABI_00902	CDS	1881	deaD_1	3.6.4.13		ATP-dependent RNA helicase DeaD
+FLJFNABI_00903	gene	807				
+FLJFNABI_00903	CDS	807				hypothetical protein
+FLJFNABI_00904	gene	2937	rapA			
+FLJFNABI_00904	CDS	2937	rapA			RNA polymerase-associated protein RapA
+FLJFNABI_00905	gene	897				
+FLJFNABI_00905	CDS	897				hypothetical protein
+FLJFNABI_00906	gene	1167				
+FLJFNABI_00906	CDS	1167				hypothetical protein
+FLJFNABI_00907	gene	2604	smc_1			
+FLJFNABI_00907	CDS	2604	smc_1			Chromosome partition protein Smc
+FLJFNABI_00908	gene	76				
+FLJFNABI_00908	tRNA	76				tRNA-Arg(ccg)
+FLJFNABI_00909	gene	1665	argS			
+FLJFNABI_00909	CDS	1665	argS	6.1.1.19		Arginine--tRNA ligase
+FLJFNABI_00910	gene	1416	lysA			
+FLJFNABI_00910	CDS	1416	lysA	4.1.1.20		Diaminopimelate decarboxylase
+FLJFNABI_00911	gene	1368	hom			
+FLJFNABI_00911	CDS	1368	hom	1.1.1.3		Homoserine dehydrogenase
+FLJFNABI_00912	gene	942	thrB			
+FLJFNABI_00912	CDS	942	thrB	2.7.1.39		Homoserine kinase
+FLJFNABI_00913	gene	1815	rho			
+FLJFNABI_00913	CDS	1815	rho	3.6.4.-		Transcription termination factor Rho
+FLJFNABI_00914	gene	1074	prfA			
+FLJFNABI_00914	CDS	1074	prfA			Peptide chain release factor 1
+FLJFNABI_00915	gene	933	prmC_1			
+FLJFNABI_00915	CDS	933	prmC_1	2.1.1.-		Release factor glutamine methyltransferase
+FLJFNABI_00916	gene	660	ywlC			
+FLJFNABI_00916	CDS	660	ywlC	2.7.7.87		Threonylcarbamoyl-AMP synthase
+FLJFNABI_00917	gene	1299	wecA			
+FLJFNABI_00917	CDS	1299	wecA	2.7.8.35		Decaprenyl-phosphate N-acetylglucosaminephosphotransferase
+FLJFNABI_00918	gene	489				
+FLJFNABI_00918	CDS	489				hypothetical protein
+FLJFNABI_00919	gene	783	atpB			
+FLJFNABI_00919	CDS	783	atpB			ATP synthase subunit a
+FLJFNABI_00920	gene	240	atpE			
+FLJFNABI_00920	CDS	240	atpE			ATP synthase subunit c
+FLJFNABI_00921	gene	588	atpF			
+FLJFNABI_00921	CDS	588	atpF			ATP synthase subunit b
+FLJFNABI_00922	gene	831	atpH			
+FLJFNABI_00922	CDS	831	atpH			ATP synthase subunit delta
+FLJFNABI_00923	gene	1635	atpA			
+FLJFNABI_00923	CDS	1635	atpA	3.6.3.14		ATP synthase subunit alpha
+FLJFNABI_00924	gene	969	atpG			
+FLJFNABI_00924	CDS	969	atpG			ATP synthase gamma chain
+FLJFNABI_00925	gene	1446	atpD			
+FLJFNABI_00925	CDS	1446	atpD	3.6.3.14		ATP synthase subunit beta
+FLJFNABI_00926	gene	387	atpC			
+FLJFNABI_00926	CDS	387	atpC			ATP synthase epsilon chain
+FLJFNABI_00927	gene	435				
+FLJFNABI_00927	CDS	435				hypothetical protein
+FLJFNABI_00928	gene	1731				
+FLJFNABI_00928	CDS	1731				hypothetical protein
+FLJFNABI_00929	gene	507	nudF			
+FLJFNABI_00929	CDS	507	nudF	3.6.1.13		ADP-ribose pyrophosphatase
+FLJFNABI_00930	gene	630	nucS			
+FLJFNABI_00930	CDS	630	nucS			Endonuclease NucS
+FLJFNABI_00931	gene	1044				
+FLJFNABI_00931	CDS	1044				hypothetical protein
+FLJFNABI_00932	gene	2007	glgE			
+FLJFNABI_00932	CDS	2007	glgE	2.4.99.16		Alpha-1,4-glucan:maltose-1-phosphate maltosyltransferase
+FLJFNABI_00933	gene	891	ylmA			
+FLJFNABI_00933	CDS	891	ylmA	3.6.3.-		putative ABC transporter ATP-binding protein YlmA
+FLJFNABI_00934	gene	1320				
+FLJFNABI_00934	CDS	1320				hypothetical protein
+FLJFNABI_00935	gene	792	etfB			
+FLJFNABI_00935	CDS	792	etfB			Electron transfer flavoprotein subunit beta
+FLJFNABI_00936	gene	981	fixB			
+FLJFNABI_00936	CDS	981	fixB			Protein FixB
+FLJFNABI_00937	gene	1221	iscS			
+FLJFNABI_00937	CDS	1221	iscS	2.8.1.7		Cysteine desulfurase
+FLJFNABI_00938	gene	1224	mnmA			
+FLJFNABI_00938	CDS	1224	mnmA	2.8.1.-		tRNA-specific 2-thiouridylase MnmA
+FLJFNABI_00939	gene	870				
+FLJFNABI_00939	CDS	870				hypothetical protein
+FLJFNABI_00940	gene	717	polC			
+FLJFNABI_00940	CDS	717	polC	2.7.7.7		DNA polymerase III PolC-type
+FLJFNABI_00941	gene	2160	ligA			
+FLJFNABI_00941	CDS	2160	ligA	6.5.1.2		DNA ligase
+FLJFNABI_00942	gene	537				
+FLJFNABI_00942	CDS	537				hypothetical protein
+FLJFNABI_00943	gene	303	gatC			
+FLJFNABI_00943	CDS	303	gatC	6.3.5.-		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit C
+FLJFNABI_00944	gene	1500	gatA			
+FLJFNABI_00944	CDS	1500	gatA	6.3.5.-		Glutamyl-tRNA(Gln) amidotransferase subunit A
+FLJFNABI_00945	gene	1041	pfkA			
+FLJFNABI_00945	CDS	1041	pfkA	2.7.1.11		6-phosphofructokinase
+FLJFNABI_00946	gene	1509	gatB			
+FLJFNABI_00946	CDS	1509	gatB	6.3.5.-		Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+FLJFNABI_00947	gene	1179				
+FLJFNABI_00947	CDS	1179				hypothetical protein
+FLJFNABI_00948	gene	1845	ilvD			
+FLJFNABI_00948	CDS	1845	ilvD	4.2.1.9		Dihydroxy-acid dehydratase
+FLJFNABI_00949	gene	1863	ilvB1			
+FLJFNABI_00949	CDS	1863	ilvB1	2.2.1.6		Acetolactate synthase large subunit IlvB1
+FLJFNABI_00950	gene	504	ilvH			
+FLJFNABI_00950	CDS	504	ilvH	2.2.1.6		Acetolactate synthase small subunit
+FLJFNABI_00951	gene	1014	ilvC			
+FLJFNABI_00951	CDS	1014	ilvC	1.1.1.86		Ketol-acid reductoisomerase
+FLJFNABI_00952	gene	1608	serA			
+FLJFNABI_00952	CDS	1608	serA	1.1.1.95		D-3-phosphoglycerate dehydrogenase
+FLJFNABI_00953	gene	1029	leuB			
+FLJFNABI_00953	CDS	1029	leuB	1.1.1.85		3-isopropylmalate dehydrogenase
+FLJFNABI_00954	gene	876				
+FLJFNABI_00954	CDS	876				hypothetical protein
+FLJFNABI_00955	gene	1191	dhbC			
+FLJFNABI_00955	CDS	1191	dhbC	5.4.4.2		Isochorismate synthase DhbC
+FLJFNABI_00956	gene	1512	gltX			
+FLJFNABI_00956	CDS	1512	gltX	6.1.1.17		Glutamate--tRNA ligase
+FLJFNABI_00957	gene	73				
+FLJFNABI_00957	tRNA	73				tRNA-Gln(ctg)
+FLJFNABI_00958	gene	76				
+FLJFNABI_00958	tRNA	76				tRNA-Glu(ctc)
+FLJFNABI_00959	gene	903				
+FLJFNABI_00959	CDS	903				hypothetical protein
+FLJFNABI_00960	gene	207	cspA			
+FLJFNABI_00960	CDS	207	cspA			putative cold shock protein A
+FLJFNABI_00961	gene	702	rhmR			
+FLJFNABI_00961	CDS	702	rhmR			putative HTH-type transcriptional regulator RhmR
+FLJFNABI_00962	gene	1434	leuC			
+FLJFNABI_00962	CDS	1434	leuC	4.2.1.33		3-isopropylmalate dehydratase large subunit
+FLJFNABI_00963	gene	588	leuD			
+FLJFNABI_00963	CDS	588	leuD	4.2.1.33		3-isopropylmalate dehydratase small subunit
+FLJFNABI_00964	gene	444	ihfA			
+FLJFNABI_00964	CDS	444	ihfA			Integration host factor subunit alpha
+FLJFNABI_00965	gene	1056				
+FLJFNABI_00965	CDS	1056				hypothetical protein
+FLJFNABI_00966	gene	1137	ddl			
+FLJFNABI_00966	CDS	1137	ddl	6.3.2.4		D-alanine--D-alanine ligase
+FLJFNABI_00967	gene	1110	thiL			
+FLJFNABI_00967	CDS	1110	thiL	2.7.4.16		Thiamine-monophosphate kinase
+FLJFNABI_00968	gene	690	ung			
+FLJFNABI_00968	CDS	690	ung	3.2.2.27		Uracil-DNA glycosylase
+FLJFNABI_00969	gene	2319	recG			
+FLJFNABI_00969	CDS	2319	recG	3.6.4.12		ATP-dependent DNA helicase RecG
+FLJFNABI_00970	gene	258				
+FLJFNABI_00970	CDS	258				hypothetical protein
+FLJFNABI_00971	gene	591	rsmD			
+FLJFNABI_00971	CDS	591	rsmD	2.1.1.171		Ribosomal RNA small subunit methyltransferase D
+FLJFNABI_00972	gene	471	coaD			
+FLJFNABI_00972	CDS	471	coaD	2.7.7.3		Phosphopantetheine adenylyltransferase
+FLJFNABI_00973	gene	870				
+FLJFNABI_00973	CDS	870				hypothetical protein
+FLJFNABI_00974	gene	660				
+FLJFNABI_00974	CDS	660				hypothetical protein
+FLJFNABI_00975	gene	891	rnc			
+FLJFNABI_00975	CDS	891	rnc	3.1.26.3		Ribonuclease 3
+FLJFNABI_00976	gene	879	fpg1			
+FLJFNABI_00976	CDS	879	fpg1	3.2.2.23		Formamidopyrimidine-DNA glycosylase 1
+FLJFNABI_00977	gene	3606	smc_2			
+FLJFNABI_00977	CDS	3606	smc_2			Chromosome partition protein Smc
+FLJFNABI_00978	gene	282	acyP			
+FLJFNABI_00978	CDS	282	acyP	3.6.1.7		Acylphosphatase
+FLJFNABI_00979	gene	351				
+FLJFNABI_00979	CDS	351				hypothetical protein
+FLJFNABI_00980	gene	1509	ftsY			
+FLJFNABI_00980	CDS	1509	ftsY			Signal recognition particle receptor FtsY
+FLJFNABI_00981	gene	1533	ffh			
+FLJFNABI_00981	CDS	1533	ffh			Signal recognition particle protein
+FLJFNABI_00982	gene	498	rpsP			
+FLJFNABI_00982	CDS	498	rpsP			30S ribosomal protein S16
+FLJFNABI_00983	gene	249				
+FLJFNABI_00983	CDS	249				hypothetical protein
+FLJFNABI_00984	gene	525	rimM			
+FLJFNABI_00984	CDS	525	rimM			Ribosome maturation factor RimM
+FLJFNABI_00985	gene	741	trmD			
+FLJFNABI_00985	CDS	741	trmD	2.1.1.228		tRNA (guanine-N(1)-)-methyltransferase
+FLJFNABI_00986	gene	342	rplS			
+FLJFNABI_00986	CDS	342	rplS			50S ribosomal protein L19
+FLJFNABI_00987	gene	768	lepB			
+FLJFNABI_00987	CDS	768	lepB	3.4.21.89		Signal peptidase I
+FLJFNABI_00988	gene	549	rnhB			
+FLJFNABI_00988	CDS	549	rnhB	3.1.26.4		Ribonuclease HII
+FLJFNABI_00989	gene	303				
+FLJFNABI_00989	CDS	303				hypothetical protein
+FLJFNABI_00990	gene	402				
+FLJFNABI_00990	CDS	402				hypothetical protein
+FLJFNABI_00991	gene	1533	comM			
+FLJFNABI_00991	CDS	1533	comM			Competence protein ComM
+FLJFNABI_00992	gene	1167				
+FLJFNABI_00992	CDS	1167				hypothetical protein
+FLJFNABI_00993	gene	1017	hemH			
+FLJFNABI_00993	CDS	1017	hemH	4.99.1.1		Ferrochelatase
+FLJFNABI_00994	gene	984	xerC_2			
+FLJFNABI_00994	CDS	984	xerC_2			Tyrosine recombinase XerC
+FLJFNABI_00995	gene	576				
+FLJFNABI_00995	CDS	576				hypothetical protein
+FLJFNABI_00996	gene	96				
+FLJFNABI_00996	CDS	96				hypothetical protein
+FLJFNABI_00997	gene	867	rpsB			
+FLJFNABI_00997	CDS	867	rpsB			30S ribosomal protein S2
+FLJFNABI_00998	gene	816	tsf			
+FLJFNABI_00998	CDS	816	tsf			Elongation factor Ts
+FLJFNABI_00999	gene	732	pyrH			
+FLJFNABI_00999	CDS	732	pyrH	2.7.4.22		Uridylate kinase
+FLJFNABI_01000	gene	561	frr			
+FLJFNABI_01000	CDS	561	frr			Ribosome-recycling factor
+FLJFNABI_01001	gene	918				
+FLJFNABI_01001	CDS	918				hypothetical protein
+FLJFNABI_01002	gene	1110	rlmN			
+FLJFNABI_01002	CDS	1110	rlmN	2.1.1.-		Dual-specificity RNA methyltransferase RlmN
+FLJFNABI_01003	gene	1170	dxr			
+FLJFNABI_01003	CDS	1170	dxr	1.1.1.267		1-deoxy-D-xylulose 5-phosphate reductoisomerase
+FLJFNABI_01004	gene	1236	rip1			
+FLJFNABI_01004	CDS	1236	rip1	3.4.24.-		Zinc metalloprotease Rip1
+FLJFNABI_01005	gene	1128	ispG			
+FLJFNABI_01005	CDS	1128	ispG	1.17.7.1		4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+FLJFNABI_01006	gene	888	map			
+FLJFNABI_01006	CDS	888	map	3.4.11.18		Methionine aminopeptidase 2
+FLJFNABI_01007	gene	990				
+FLJFNABI_01007	CDS	990				hypothetical protein
+FLJFNABI_01008	gene	1428	mtr			
+FLJFNABI_01008	CDS	1428	mtr	1.8.1.15		Mycothione reductase
+FLJFNABI_01009	gene	1485	efpA			
+FLJFNABI_01009	CDS	1485	efpA			putative MFS-type transporter EfpA
+FLJFNABI_01010	gene	1734	proS			
+FLJFNABI_01010	CDS	1734	proS	6.1.1.15		Proline--tRNA ligase
+FLJFNABI_01011	gene	636				
+FLJFNABI_01011	CDS	636				hypothetical protein
+FLJFNABI_01012	gene	477				
+FLJFNABI_01012	CDS	477				hypothetical protein
+FLJFNABI_01013	gene	597	rimP			
+FLJFNABI_01013	CDS	597	rimP			Ribosome maturation factor RimP
+FLJFNABI_01014	gene	1017	nusA			
+FLJFNABI_01014	CDS	1017	nusA			Transcription termination/antitermination protein NusA
+FLJFNABI_01015	gene	2817	infB			
+FLJFNABI_01015	CDS	2817	infB			Translation initiation factor IF-2
+FLJFNABI_01016	gene	450	rbfA			
+FLJFNABI_01016	CDS	450	rbfA			Ribosome-binding factor A
+FLJFNABI_01017	gene	1011	nrnA			
+FLJFNABI_01017	CDS	1011	nrnA	3.1.-.-		Bifunctional oligoribonuclease and PAP phosphatase NrnA
+FLJFNABI_01018	gene	1356	dinF			
+FLJFNABI_01018	CDS	1356	dinF			DNA-damage-inducible protein F
+FLJFNABI_01019	gene	915				
+FLJFNABI_01019	CDS	915				hypothetical protein
+FLJFNABI_01020	gene	951	truB			
+FLJFNABI_01020	CDS	951	truB	5.4.99.25		tRNA pseudouridine synthase B
+FLJFNABI_01021	gene	990	ribF			
+FLJFNABI_01021	CDS	990	ribF			Riboflavin biosynthesis protein RibF
+FLJFNABI_01022	gene	270	rpsO			
+FLJFNABI_01022	CDS	270	rpsO			30S ribosomal protein S15
+FLJFNABI_01023	gene	492	gpt_2			
+FLJFNABI_01023	CDS	492	gpt_2	2.4.2.22		Xanthine phosphoribosyltransferase
+FLJFNABI_01024	gene	2247	pnp_2			
+FLJFNABI_01024	CDS	2247	pnp_2	2.7.7.8		Polyribonucleotide nucleotidyltransferase
+FLJFNABI_01025	gene	1719				
+FLJFNABI_01025	CDS	1719				hypothetical protein
+FLJFNABI_01026	gene	336				
+FLJFNABI_01026	CDS	336				hypothetical protein
+FLJFNABI_01027	gene	1182	galT			
+FLJFNABI_01027	CDS	1182	galT	2.7.7.12		Galactose-1-phosphate uridylyltransferase
+FLJFNABI_01028	gene	1305	galK			
+FLJFNABI_01028	CDS	1305	galK	2.7.1.6		Galactokinase
+FLJFNABI_01029	gene	756	dapB			
+FLJFNABI_01029	CDS	756	dapB	1.17.1.8		4-hydroxy-tetrahydrodipicolinate reductase
+FLJFNABI_01030	gene	750	thyX			
+FLJFNABI_01030	CDS	750	thyX	2.1.1.148		Thymidylate synthase ThyX
+FLJFNABI_01031	gene	909	dapA			
+FLJFNABI_01031	CDS	909	dapA	4.3.3.7		4-hydroxy-tetrahydrodipicolinate synthase
+FLJFNABI_01032	gene	1869				
+FLJFNABI_01032	CDS	1869		3.1.-.-		Putative ribonuclease J
+FLJFNABI_01033	gene	2421	spoIIIE			
+FLJFNABI_01033	CDS	2421	spoIIIE			DNA translocase SpoIIIE
+FLJFNABI_01034	gene	1155				
+FLJFNABI_01034	CDS	1155				hypothetical protein
+FLJFNABI_01035	gene	288				
+FLJFNABI_01035	CDS	288				hypothetical protein
+FLJFNABI_01036	gene	546	argA			
+FLJFNABI_01036	CDS	546	argA	2.3.1.1		Amino-acid acetyltransferase
+FLJFNABI_01037	gene	636	pgsA2			
+FLJFNABI_01037	CDS	636	pgsA2	2.7.8.5		Putative CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyl-transferase 2
+FLJFNABI_01038	gene	486	cinA			
+FLJFNABI_01038	CDS	486	cinA			Putative competence-damage inducible protein
+FLJFNABI_01039	gene	312				
+FLJFNABI_01039	CDS	312				hypothetical protein
+FLJFNABI_01040	gene	765				
+FLJFNABI_01040	CDS	765				hypothetical protein
+FLJFNABI_01041	gene	636	bioN			
+FLJFNABI_01041	CDS	636	bioN			Energy-coupling factor transporter transmembrane protein BioN
+FLJFNABI_01042	gene	702	bioM			
+FLJFNABI_01042	CDS	702	bioM	3.6.3.-		Biotin transport ATP-binding protein BioM
+FLJFNABI_01043	gene	768				
+FLJFNABI_01043	CDS	768				hypothetical protein
+FLJFNABI_01044	gene	231				
+FLJFNABI_01044	CDS	231				hypothetical protein
+FLJFNABI_01045	gene	1062	recA			
+FLJFNABI_01045	CDS	1062	recA			Protein RecA
+FLJFNABI_01046	gene	603	recX			
+FLJFNABI_01046	CDS	603	recX			Regulatory protein RecX
+FLJFNABI_01047	gene	1473	miaB			
+FLJFNABI_01047	CDS	1473	miaB	2.-.-.-		(Dimethylallyl)adenosine tRNA methylthiotransferase MiaB
+FLJFNABI_01048	gene	1338				
+FLJFNABI_01048	CDS	1338				hypothetical protein
+FLJFNABI_01049	gene	918	miaA			
+FLJFNABI_01049	CDS	918	miaA	2.5.1.75		tRNA dimethylallyltransferase
+FLJFNABI_01050	gene	771	iclR			
+FLJFNABI_01050	CDS	771	iclR			Acetate operon repressor
+FLJFNABI_01051	gene	870	dapF			
+FLJFNABI_01051	CDS	870	dapF	5.1.1.7		Diaminopimelate epimerase
+FLJFNABI_01052	gene	1386	hflX			
+FLJFNABI_01052	CDS	1386	hflX			GTPase HflX
+FLJFNABI_01053	gene	261				
+FLJFNABI_01053	CDS	261				hypothetical protein
+FLJFNABI_01054	gene	2073	fruA			
+FLJFNABI_01054	CDS	2073	fruA			PTS system fructose-specific EIIABC component
+FLJFNABI_01055	gene	1740	ptsI			
+FLJFNABI_01055	CDS	1740	ptsI	2.7.3.9		Phosphoenolpyruvate-protein phosphotransferase
+FLJFNABI_01056	gene	684	lexA			
+FLJFNABI_01056	CDS	684	lexA	3.4.21.88		LexA repressor
+FLJFNABI_01057	gene	621				
+FLJFNABI_01057	CDS	621				hypothetical protein
+FLJFNABI_01058	gene	486	nrdR			
+FLJFNABI_01058	CDS	486	nrdR			Transcriptional repressor NrdR
+FLJFNABI_01059	gene	3897				
+FLJFNABI_01059	CDS	3897				hypothetical protein
+FLJFNABI_01060	gene	2115	bglB			
+FLJFNABI_01060	CDS	2115	bglB	3.2.1.21		Thermostable beta-glucosidase B
+FLJFNABI_01061	gene	591	ahpC			
+FLJFNABI_01061	CDS	591	ahpC	1.11.1.15		Alkyl hydroperoxide reductase subunit C
+FLJFNABI_01062	gene	951	oxyR			
+FLJFNABI_01062	CDS	951	oxyR			putative hydrogen peroxide-inducible genes activator
+FLJFNABI_01063	gene	897				
+FLJFNABI_01063	CDS	897				hypothetical protein
+FLJFNABI_01064	gene	678				
+FLJFNABI_01064	CDS	678				hypothetical protein
+FLJFNABI_01065	gene	2529				
+FLJFNABI_01065	CDS	2529				hypothetical protein
+FLJFNABI_01066	gene	951				
+FLJFNABI_01066	CDS	951				hypothetical protein
+FLJFNABI_01067	gene	894				
+FLJFNABI_01067	CDS	894				hypothetical protein
+FLJFNABI_01068	gene	999				
+FLJFNABI_01068	CDS	999				hypothetical protein
+FLJFNABI_01069	gene	990	galE			
+FLJFNABI_01069	CDS	990	galE	5.1.3.2		UDP-glucose 4-epimerase
+FLJFNABI_01070	gene	690	ideR			
+FLJFNABI_01070	CDS	690	ideR			Iron-dependent repressor IdeR
+FLJFNABI_01071	gene	978	sigB			
+FLJFNABI_01071	CDS	978	sigB			RNA polymerase sigma factor SigB
+FLJFNABI_01072	gene	408				
+FLJFNABI_01072	CDS	408				hypothetical protein
+FLJFNABI_01073	gene	1062	prmC_2			
+FLJFNABI_01073	CDS	1062	prmC_2			Release factor glutamine methyltransferase
+FLJFNABI_01074	gene	243				
+FLJFNABI_01074	CDS	243				hypothetical protein
+FLJFNABI_01075	gene	1671	sigA			
+FLJFNABI_01075	CDS	1671	sigA			RNA polymerase sigma factor SigA
+FLJFNABI_01076	gene	774	ppgK			
+FLJFNABI_01076	CDS	774	ppgK	2.7.1.63		Polyphosphate glucokinase
+FLJFNABI_01077	gene	921	suhB_1			
+FLJFNABI_01077	CDS	921	suhB_1	3.1.3.25		Inositol-1-monophosphatase SuhB
+FLJFNABI_01078	gene	1659				
+FLJFNABI_01078	CDS	1659		1.18.1.2		Ferredoxin--NADP reductase
+FLJFNABI_01079	gene	1215				
+FLJFNABI_01079	CDS	1215				hypothetical protein
+FLJFNABI_01080	gene	1281	porA			
+FLJFNABI_01080	CDS	1281	porA	1.2.7.1		Pyruvate synthase subunit PorA
+FLJFNABI_01081	gene	579	porC			
+FLJFNABI_01081	CDS	579	porC	1.2.7.1		Pyruvate synthase subunit PorC
+FLJFNABI_01082	gene	306				
+FLJFNABI_01082	CDS	306				hypothetical protein
+FLJFNABI_01083	gene	477	dut			
+FLJFNABI_01083	CDS	477	dut	3.6.1.23		Deoxyuridine 5'-triphosphate nucleotidohydrolase
+FLJFNABI_01084	gene	828				
+FLJFNABI_01084	CDS	828				hypothetical protein
+FLJFNABI_01085	gene	699				
+FLJFNABI_01085	CDS	699				hypothetical protein
+FLJFNABI_01086	gene	1359				
+FLJFNABI_01086	CDS	1359		2.1.1.-		putative RNA methyltransferase/cg2084
+FLJFNABI_01087	gene	1875	dxs			
+FLJFNABI_01087	CDS	1875	dxs	2.2.1.7		1-deoxy-D-xylulose-5-phosphate synthase
+FLJFNABI_01088	gene	1254	rnd			
+FLJFNABI_01088	CDS	1254	rnd	3.1.13.5		Ribonuclease D
+FLJFNABI_01089	gene	588				
+FLJFNABI_01089	CDS	588				hypothetical protein
+FLJFNABI_01090	gene	1227				
+FLJFNABI_01090	CDS	1227		2.4.2.47		Alpha-(1->3)-arabinofuranosyltransferase
+FLJFNABI_01091	gene	678				
+FLJFNABI_01091	CDS	678				hypothetical protein
+FLJFNABI_01092	gene	75				
+FLJFNABI_01092	tRNA	75				tRNA-Val(gac)
+FLJFNABI_01093	gene	72				
+FLJFNABI_01093	tRNA	72				tRNA-Cys(gca)
+FLJFNABI_01094	gene	76				
+FLJFNABI_01094	tRNA	76				tRNA-Gly(gcc)
+FLJFNABI_01095	gene	73				
+FLJFNABI_01095	tRNA	73				tRNA-Val(cac)
+FLJFNABI_01096	gene	2088	thrS			
+FLJFNABI_01096	CDS	2088	thrS	6.1.1.3		Threonine--tRNA ligase
+FLJFNABI_01097	gene	597				
+FLJFNABI_01097	CDS	597		2.7.7.53		AP-4-A phosphorylase
+FLJFNABI_01098	gene	657	pgsA1			
+FLJFNABI_01098	CDS	657	pgsA1	2.7.8.11		CDP-diacylglycerol--inositol 3-phosphatidyltransferase
+FLJFNABI_01099	gene	960				
+FLJFNABI_01099	CDS	960		2.3.1.-		Phosphatidylinositol mannoside acyltransferase
+FLJFNABI_01100	gene	1125	pimA			
+FLJFNABI_01100	CDS	1125	pimA	2.4.1.57		GDP-mannose-dependent alpha-(1-2)-phosphatidylinositol mannosyltransferase
+FLJFNABI_01101	gene	648				
+FLJFNABI_01101	CDS	648				hypothetical protein
+FLJFNABI_01102	gene	894	pdxS			
+FLJFNABI_01102	CDS	894	pdxS	4.-.-.-		Pyridoxal biosynthesis lyase PdxS
+FLJFNABI_01103	gene	606	pdxT			
+FLJFNABI_01103	CDS	606	pdxT	2.6.-.-		Glutamine amidotransferase subunit PdxT
+FLJFNABI_01104	gene	765				
+FLJFNABI_01104	CDS	765				putative transcriptional regulatory protein/MSMEI_2866
+FLJFNABI_01105	gene	576	ruvC			
+FLJFNABI_01105	CDS	576	ruvC	3.1.22.4		Crossover junction endodeoxyribonuclease RuvC
+FLJFNABI_01106	gene	600	ruvA			
+FLJFNABI_01106	CDS	600	ruvA	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvA
+FLJFNABI_01107	gene	1143	ruvB			
+FLJFNABI_01107	CDS	1143	ruvB	3.6.4.12		Holliday junction ATP-dependent DNA helicase RuvB
+FLJFNABI_01108	gene	474				
+FLJFNABI_01108	CDS	474				hypothetical protein
+FLJFNABI_01109	gene	1701	secD			
+FLJFNABI_01109	CDS	1701	secD			Protein translocase subunit SecD
+FLJFNABI_01110	gene	1119	secF			
+FLJFNABI_01110	CDS	1119	secF			Protein-export membrane protein SecF
+FLJFNABI_01111	gene	1707				
+FLJFNABI_01111	CDS	1707				hypothetical protein
+FLJFNABI_01112	gene	528	apt			
+FLJFNABI_01112	CDS	528	apt	2.4.2.7		Adenine phosphoribosyltransferase
+FLJFNABI_01113	gene	2283	relA			
+FLJFNABI_01113	CDS	2283	relA			Bifunctional (p)ppGpp synthase/hydrolase relA
+FLJFNABI_01114	gene	1167				
+FLJFNABI_01114	CDS	1167				hypothetical protein
+FLJFNABI_01115	gene	672				
+FLJFNABI_01115	CDS	672		3.-.-.-		putative metallo-hydrolase
+FLJFNABI_01116	gene	1332	hisS			
+FLJFNABI_01116	CDS	1332	hisS	6.1.1.21		Histidine--tRNA ligase
+FLJFNABI_01117	gene	1809	aspS			
+FLJFNABI_01117	CDS	1809	aspS	6.1.1.12		Aspartate--tRNA ligase
+FLJFNABI_01118	gene	1134				
+FLJFNABI_01118	CDS	1134				hypothetical protein
+FLJFNABI_01119	gene	1404	rarA			
+FLJFNABI_01119	CDS	1404	rarA			Replication-associated recombination protein A
+FLJFNABI_01120	gene	2685	alaS			
+FLJFNABI_01120	CDS	2685	alaS	6.1.1.7		Alanine--tRNA ligase
+FLJFNABI_01121	gene	507	yrrK			
+FLJFNABI_01121	CDS	507	yrrK	3.1.-.-		Putative Holliday junction resolvase
+FLJFNABI_01122	gene	1281				
+FLJFNABI_01122	CDS	1281				hypothetical protein
+FLJFNABI_01123	gene	825	aroE			
+FLJFNABI_01123	CDS	825	aroE	1.1.1.25		Shikimate dehydrogenase
+FLJFNABI_01124	gene	510				
+FLJFNABI_01124	CDS	510				hypothetical protein
+FLJFNABI_01125	gene	1197	aroC			
+FLJFNABI_01125	CDS	1197	aroC	4.2.3.5		Chorismate synthase
+FLJFNABI_01126	gene	549	aroK			
+FLJFNABI_01126	CDS	549	aroK	2.7.1.71		Shikimate kinase
+FLJFNABI_01127	gene	1086	aroB			
+FLJFNABI_01127	CDS	1086	aroB	4.2.3.4		3-dehydroquinate synthase
+FLJFNABI_01128	gene	432	aroQ			
+FLJFNABI_01128	CDS	432	aroQ	4.2.1.10		3-dehydroquinate dehydratase
+FLJFNABI_01129	gene	1164				
+FLJFNABI_01129	CDS	1164		3.4.11.18		Methionine aminopeptidase 1, mitochondrial
+FLJFNABI_01130	gene	564	efp			
+FLJFNABI_01130	CDS	564	efp			Elongation factor P
+FLJFNABI_01131	gene	567				
+FLJFNABI_01131	CDS	567				hypothetical protein
+FLJFNABI_01132	gene	570	pyrR			
+FLJFNABI_01132	CDS	570	pyrR			Bifunctional protein PyrR
+FLJFNABI_01133	gene	945	pyrB			
+FLJFNABI_01133	CDS	945	pyrB	2.1.3.2		Aspartate carbamoyltransferase
+FLJFNABI_01134	gene	1320	pyrC			
+FLJFNABI_01134	CDS	1320	pyrC	3.5.2.3		Dihydroorotase
+FLJFNABI_01135	gene	1182	carA_1			
+FLJFNABI_01135	CDS	1182	carA_1	6.3.5.5		Carbamoyl-phosphate synthase small chain
+FLJFNABI_01136	gene	3351	carB_1			
+FLJFNABI_01136	CDS	3351	carB_1	6.3.5.5		Carbamoyl-phosphate synthase large chain
+FLJFNABI_01137	gene	882				
+FLJFNABI_01137	CDS	882				hypothetical protein
+FLJFNABI_01138	gene	321				
+FLJFNABI_01138	CDS	321				hypothetical protein
+FLJFNABI_01139	gene	546	gmk			
+FLJFNABI_01139	CDS	546	gmk	2.7.4.8		Guanylate kinase
+FLJFNABI_01140	gene	294	rpoZ			
+FLJFNABI_01140	CDS	294	rpoZ	2.7.7.6		DNA-directed RNA polymerase subunit omega
+FLJFNABI_01141	gene	1215	metK			
+FLJFNABI_01141	CDS	1215	metK	2.5.1.6		S-adenosylmethionine synthase
+FLJFNABI_01142	gene	2052				
+FLJFNABI_01142	CDS	2052				hypothetical protein
+FLJFNABI_01143	gene	522	def_2			
+FLJFNABI_01143	CDS	522	def_2	3.5.1.88		Peptide deformylase
+FLJFNABI_01144	gene	957	fmt			
+FLJFNABI_01144	CDS	957	fmt	2.1.2.9		Methionyl-tRNA formyltransferase
+FLJFNABI_01145	gene	1569	rsmB			
+FLJFNABI_01145	CDS	1569	rsmB	2.1.1.176		Ribosomal RNA small subunit methyltransferase B
+FLJFNABI_01146	gene	660	rpe			
+FLJFNABI_01146	CDS	660	rpe	5.1.3.1		Ribulose-phosphate 3-epimerase
+FLJFNABI_01147	gene	1107	ribD			
+FLJFNABI_01147	CDS	1107	ribD			Riboflavin biosynthesis protein RibD
+FLJFNABI_01148	gene	597	ribE			
+FLJFNABI_01148	CDS	597	ribE	2.5.1.9		Riboflavin synthase
+FLJFNABI_01149	gene	633	ribBA_1			
+FLJFNABI_01149	CDS	633	ribBA_1			Riboflavin biosynthesis protein RibBA
+FLJFNABI_01150	gene	1326	ribBA_2			
+FLJFNABI_01150	CDS	1326	ribBA_2			Riboflavin biosynthesis protein RibBA
+FLJFNABI_01151	gene	477	ribH			
+FLJFNABI_01151	CDS	477	ribH	2.5.1.78		6,7-dimethyl-8-ribityllumazine synthase
+FLJFNABI_01152	gene	1929	uvrC_2			
+FLJFNABI_01152	CDS	1929	uvrC_2			UvrABC system protein C
+FLJFNABI_01153	gene	930				
+FLJFNABI_01153	CDS	930				hypothetical protein
+FLJFNABI_01154	gene	987	whiA			
+FLJFNABI_01154	CDS	987	whiA			Putative sporulation transcription regulator WhiA
+FLJFNABI_01155	gene	1017	gapA			
+FLJFNABI_01155	CDS	1017	gapA	1.2.1.12		Glyceraldehyde-3-phosphate dehydrogenase
+FLJFNABI_01156	gene	1212	pgk			
+FLJFNABI_01156	CDS	1212	pgk	2.7.2.3		Phosphoglycerate kinase
+FLJFNABI_01157	gene	783	tpiA			
+FLJFNABI_01157	CDS	783	tpiA	5.3.1.1		Triosephosphate isomerase
+FLJFNABI_01158	gene	237				
+FLJFNABI_01158	CDS	237				hypothetical protein
+FLJFNABI_01159	gene	1113	tal			
+FLJFNABI_01159	CDS	1113	tal	2.2.1.2		Transaldolase
+FLJFNABI_01160	gene	2094	tkt			
+FLJFNABI_01160	CDS	2094	tkt	2.2.1.1		Transketolase
+FLJFNABI_01161	gene	1431				
+FLJFNABI_01161	CDS	1431				hypothetical protein
+FLJFNABI_01162	gene	723				
+FLJFNABI_01162	CDS	723				hypothetical protein
+FLJFNABI_01163	gene	1446	sufB			
+FLJFNABI_01163	CDS	1446	sufB			FeS cluster assembly protein SufB
+FLJFNABI_01164	gene	1152				
+FLJFNABI_01164	CDS	1152				hypothetical protein
+FLJFNABI_01165	gene	768	yurY			
+FLJFNABI_01165	CDS	768	yurY			Vegetative protein 296
+FLJFNABI_01166	gene	1239	csd			
+FLJFNABI_01166	CDS	1239	csd	2.8.1.7		putative cysteine desulfurase
+FLJFNABI_01167	gene	513	nifU			
+FLJFNABI_01167	CDS	513	nifU			NifU-like protein
+FLJFNABI_01168	gene	687				
+FLJFNABI_01168	CDS	687				hypothetical protein
+FLJFNABI_01169	gene	240				
+FLJFNABI_01169	CDS	240				hypothetical protein
+FLJFNABI_01170	gene	1632	yheS_2			
+FLJFNABI_01170	CDS	1632	yheS_2			putative ABC transporter ATP-binding protein YheS
+FLJFNABI_01171	gene	2697	acn			
+FLJFNABI_01171	CDS	2697	acn	4.2.1.3		Aconitate hydratase
+FLJFNABI_01172	gene	594				
+FLJFNABI_01172	CDS	594				hypothetical protein
+FLJFNABI_01173	gene	1641				
+FLJFNABI_01173	CDS	1641				hypothetical protein
+FLJFNABI_01174	gene	813				
+FLJFNABI_01174	CDS	813				hypothetical protein
+FLJFNABI_01175	gene	831				
+FLJFNABI_01175	CDS	831				hypothetical protein
+FLJFNABI_01176	gene	768				
+FLJFNABI_01176	CDS	768				hypothetical protein
+FLJFNABI_01177	gene	90				
+FLJFNABI_01177	tRNA	90				tRNA-Leu(gag)
+FLJFNABI_01178	gene	1071	pyrD			
+FLJFNABI_01178	CDS	1071	pyrD	1.3.5.2		Dihydroorotate dehydrogenase (quinone)
+FLJFNABI_01179	gene	837	uppP			
+FLJFNABI_01179	CDS	837	uppP	3.6.1.27		Undecaprenyl-diphosphatase
+FLJFNABI_01180	gene	597				
+FLJFNABI_01180	CDS	597				hypothetical protein
+FLJFNABI_01181	gene	1251	mshC			
+FLJFNABI_01181	CDS	1251	mshC	6.3.1.13		L-cysteine:1D-myo-inositol 2-amino-2-deoxy-alpha-D-glucopyranoside ligase
+FLJFNABI_01182	gene	807	macB			
+FLJFNABI_01182	CDS	807	macB	3.6.3.-		Macrolide export ATP-binding/permease protein MacB
+FLJFNABI_01183	gene	1389				
+FLJFNABI_01183	CDS	1389				hypothetical protein
+FLJFNABI_01184	gene	660				
+FLJFNABI_01184	CDS	660		3.1.3.-		Phosphorylated carbohydrates phosphatase
+FLJFNABI_01185	gene	264	hisE			
+FLJFNABI_01185	CDS	264	hisE	3.6.1.31		Phosphoribosyl-ATP pyrophosphatase
+FLJFNABI_01186	gene	858	hisG			
+FLJFNABI_01186	CDS	858	hisG	2.4.2.17		ATP phosphoribosyltransferase
+FLJFNABI_01187	gene	873				
+FLJFNABI_01187	CDS	873				hypothetical protein
+FLJFNABI_01188	gene	840	trmI			
+FLJFNABI_01188	CDS	840	trmI	2.1.1.220		tRNA (adenine(58)-N(1))-methyltransferase TrmI
+FLJFNABI_01189	gene	1650	mpa			
+FLJFNABI_01189	CDS	1650	mpa			Proteasome-associated ATPase
+FLJFNABI_01190	gene	1530	dop			
+FLJFNABI_01190	CDS	1530	dop	3.4.-.-		Pup deamidase/depupylase
+FLJFNABI_01191	gene	186	pup			
+FLJFNABI_01191	CDS	186	pup			Prokaryotic ubiquitin-like protein Pup
+FLJFNABI_01192	gene	1377	pafA			
+FLJFNABI_01192	CDS	1377	pafA	6.3.2.-		Pup--protein ligase
+FLJFNABI_01193	gene	1026				
+FLJFNABI_01193	CDS	1026				hypothetical protein
+FLJFNABI_01194	gene	924				
+FLJFNABI_01194	CDS	924				hypothetical protein
+FLJFNABI_01195	gene	312	tatA			
+FLJFNABI_01195	CDS	312	tatA			Sec-independent protein translocase protein TatA
+FLJFNABI_01196	gene	1002	tatC			
+FLJFNABI_01196	CDS	1002	tatC			Sec-independent protein translocase protein TatC
+FLJFNABI_01197	gene	2631				
+FLJFNABI_01197	CDS	2631				hypothetical protein
+FLJFNABI_01198	gene	759				
+FLJFNABI_01198	CDS	759				hypothetical protein
+FLJFNABI_01199	gene	1221				
+FLJFNABI_01199	CDS	1221				hypothetical protein
+FLJFNABI_01200	gene	1779	lnt			
+FLJFNABI_01200	CDS	1779	lnt	2.3.1.-		Apolipoprotein N-acyltransferase
+FLJFNABI_01201	gene	768				
+FLJFNABI_01201	CDS	768		2.4.1.54		Undecaprenyl-phosphate mannosyltransferase
+FLJFNABI_01202	gene	354	rbpA			
+FLJFNABI_01202	CDS	354	rbpA			RNA polymerase-binding protein RbpA
+FLJFNABI_01203	gene	339				
+FLJFNABI_01203	CDS	339				hypothetical protein
+FLJFNABI_01204	gene	1221				
+FLJFNABI_01204	CDS	1221				hypothetical protein
+FLJFNABI_01205	gene	474	entH			
+FLJFNABI_01205	CDS	474	entH			Proofreading thioesterase EntH
+FLJFNABI_01206	gene	690				
+FLJFNABI_01206	CDS	690				hypothetical protein
+FLJFNABI_01207	gene	1374				
+FLJFNABI_01207	CDS	1374				hypothetical protein
+FLJFNABI_01208	gene	1065				
+FLJFNABI_01208	CDS	1065				hypothetical protein
+FLJFNABI_01209	gene	654				
+FLJFNABI_01209	CDS	654				hypothetical protein
+FLJFNABI_01210	gene	576				
+FLJFNABI_01210	CDS	576				hypothetical protein
+FLJFNABI_01211	gene	546				
+FLJFNABI_01211	CDS	546				hypothetical protein
+FLJFNABI_01212	gene	729				
+FLJFNABI_01212	CDS	729				hypothetical protein
+FLJFNABI_01213	gene	453	garA			
+FLJFNABI_01213	CDS	453	garA			Glycogen accumulation regulator GarA
+FLJFNABI_01214	gene	720	pgsA			
+FLJFNABI_01214	CDS	720	pgsA	2.7.8.5		CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+FLJFNABI_01215	gene	1341	gdhA			
+FLJFNABI_01215	CDS	1341	gdhA	1.4.1.4		NADP-specific glutamate dehydrogenase
+FLJFNABI_01216	gene	2298	secA_1			
+FLJFNABI_01216	CDS	2298	secA_1			Protein translocase subunit SecA
+FLJFNABI_01217	gene	75				
+FLJFNABI_01217	tRNA	75				tRNA-Pro(ggg)
+FLJFNABI_01218	gene	2136	der			
+FLJFNABI_01218	CDS	2136	der			GTPase Der
+FLJFNABI_01219	gene	786	rluB			
+FLJFNABI_01219	CDS	786	rluB	5.4.99.22		Ribosomal large subunit pseudouridine synthase B
+FLJFNABI_01220	gene	684	scpB			
+FLJFNABI_01220	CDS	684	scpB			Segregation and condensation protein B
+FLJFNABI_01221	gene	789	scpA			
+FLJFNABI_01221	CDS	789	scpA			Segregation and condensation protein A
+FLJFNABI_01222	gene	903	soj_2			
+FLJFNABI_01222	CDS	903	soj_2	3.6.-.-		Sporulation initiation inhibitor protein Soj
+FLJFNABI_01223	gene	930	xerD			
+FLJFNABI_01223	CDS	930	xerD			Tyrosine recombinase XerD
+FLJFNABI_01224	gene	645				
+FLJFNABI_01224	CDS	645				hypothetical protein
+FLJFNABI_01225	gene	1677	pyrG			
+FLJFNABI_01225	CDS	1677	pyrG	6.3.4.2		CTP synthase
+FLJFNABI_01226	gene	801				
+FLJFNABI_01226	CDS	801				hypothetical protein
+FLJFNABI_01227	gene	1182				
+FLJFNABI_01227	CDS	1182				hypothetical protein
+FLJFNABI_01228	gene	1788	recN			
+FLJFNABI_01228	CDS	1788	recN			DNA repair protein RecN
+FLJFNABI_01229	gene	954	ppnK			
+FLJFNABI_01229	CDS	954	ppnK	2.7.1.23		Inorganic polyphosphate/ATP-NAD kinase
+FLJFNABI_01230	gene	885	tlyA			
+FLJFNABI_01230	CDS	885	tlyA	2.1.1.226		16S/23S rRNA (cytidine-2'-O)-methyltransferase TlyA
+FLJFNABI_01231	gene	237				
+FLJFNABI_01231	CDS	237				hypothetical protein
+FLJFNABI_01232	gene	1017				
+FLJFNABI_01232	CDS	1017				hypothetical protein
+FLJFNABI_01233	gene	1107				
+FLJFNABI_01233	CDS	1107				hypothetical protein
+FLJFNABI_01234	gene	219				
+FLJFNABI_01234	CDS	219				hypothetical protein
+FLJFNABI_01235	gene	600				
+FLJFNABI_01235	CDS	600				hypothetical protein
+FLJFNABI_01236	gene	810				
+FLJFNABI_01236	CDS	810				hypothetical protein
+FLJFNABI_01237	gene	645	orn			
+FLJFNABI_01237	CDS	645	orn	3.1.-.-		Oligoribonuclease
+FLJFNABI_01238	gene	74				
+FLJFNABI_01238	tRNA	74				tRNA-His(gtg)
+FLJFNABI_01239	gene	228				
+FLJFNABI_01239	CDS	228				hypothetical protein
+FLJFNABI_01240	gene	74				
+FLJFNABI_01240	tRNA	74				tRNA-Lys(ctt)
+FLJFNABI_01241	gene	1164	lppS			
+FLJFNABI_01241	CDS	1164	lppS	2.-.-.-		Putative L,D-transpeptidase LppS precursor
+FLJFNABI_01242	gene	234				
+FLJFNABI_01242	CDS	234				hypothetical protein
+FLJFNABI_01243	gene	480	bcp			
+FLJFNABI_01243	CDS	480	bcp	1.11.1.15		Putative peroxiredoxin/MT2597
+FLJFNABI_01244	gene	83				
+FLJFNABI_01244	tRNA	83				tRNA-Leu(tag)
+FLJFNABI_01245	gene	654				
+FLJFNABI_01245	CDS	654		3.6.1.19		Non-canonical purine NTP pyrophosphatase
+FLJFNABI_01246	gene	780	rph			
+FLJFNABI_01246	CDS	780	rph	2.7.7.56		Ribonuclease PH
+FLJFNABI_01247	gene	726	rbn			
+FLJFNABI_01247	CDS	726	rbn	3.1.26.11		Ribonuclease BN
+FLJFNABI_01248	gene	930	murI			
+FLJFNABI_01248	CDS	930	murI	5.1.1.3		Glutamate racemase
+FLJFNABI_01249	gene	1329	pncB1			
+FLJFNABI_01249	CDS	1329	pncB1	6.3.4.21		Nicotinate phosphoribosyltransferase pncB1
+FLJFNABI_01250	gene	2142	dinG			
+FLJFNABI_01250	CDS	2142	dinG	3.6.4.12		putative ATP-dependent helicase DinG
+FLJFNABI_01251	gene	1206	serB			
+FLJFNABI_01251	CDS	1206	serB	3.1.3.3		Phosphoserine phosphatase
+FLJFNABI_01252	gene	2148	nrdE2			
+FLJFNABI_01252	CDS	2148	nrdE2	1.17.4.1		Ribonucleoside-diphosphate reductase subunit alpha 2
+FLJFNABI_01253	gene	234	nrdH			
+FLJFNABI_01253	CDS	234	nrdH			Glutaredoxin-like protein NrdH
+FLJFNABI_01254	gene	123	ykgO			
+FLJFNABI_01254	CDS	123	ykgO			50S ribosomal protein L36 2
+FLJFNABI_01255	gene	1446	iolT			
+FLJFNABI_01255	CDS	1446	iolT			Major myo-inositol transporter IolT
+FLJFNABI_01256	gene	834	nadE			
+FLJFNABI_01256	CDS	834	nadE	6.3.1.5		NH(3)-dependent NAD(+) synthetase
+FLJFNABI_01257	gene	840				
+FLJFNABI_01257	CDS	840				hypothetical protein
+FLJFNABI_01258	gene	74				
+FLJFNABI_01258	tRNA	74				tRNA-Ala(ggc)
+FLJFNABI_01259	gene	792				
+FLJFNABI_01259	CDS	792				hypothetical protein
+FLJFNABI_01260	gene	555				
+FLJFNABI_01260	CDS	555				hypothetical protein
+FLJFNABI_01261	gene	684				
+FLJFNABI_01261	CDS	684				hypothetical protein
+FLJFNABI_01262	gene	159	nrdI			
+FLJFNABI_01262	CDS	159	nrdI			Protein NrdI
+FLJFNABI_01263	gene	1011	nrdF2_2			
+FLJFNABI_01263	CDS	1011	nrdF2_2	1.17.4.1		Ribonucleoside-diphosphate reductase subunit beta nrdF2
+FLJFNABI_01264	gene	822				
+FLJFNABI_01264	CDS	822				hypothetical protein
+FLJFNABI_01265	gene	371	ssrA			
+FLJFNABI_01265	tmRNA	371	ssrA			transfer-messenger RNA, SsrA
+FLJFNABI_01266	gene	525	smpB			
+FLJFNABI_01266	CDS	525	smpB			SsrA-binding protein
+FLJFNABI_01267	gene	948	ftsX			
+FLJFNABI_01267	CDS	948	ftsX			Cell division protein FtsX
+FLJFNABI_01268	gene	687	ftsE			
+FLJFNABI_01268	CDS	687	ftsE			Cell division ATP-binding protein FtsE
+FLJFNABI_01269	gene	498				
+FLJFNABI_01269	CDS	498				hypothetical protein
+FLJFNABI_01270	gene	939	ykuT			
+FLJFNABI_01270	CDS	939	ykuT			putative MscS family protein YkuT
+FLJFNABI_01271	gene	1128	prfB			
+FLJFNABI_01271	CDS	1128	prfB			Peptide chain release factor 2
+FLJFNABI_01272	gene	531	arsC			
+FLJFNABI_01272	CDS	531	arsC	3.1.3.48		Protein ArsC
+FLJFNABI_01273	gene	1155	bioF1			
+FLJFNABI_01273	CDS	1155	bioF1	2.3.1.47		8-amino-7-oxononanoate synthase 1
+FLJFNABI_01274	gene	1266	lcfB			
+FLJFNABI_01274	CDS	1266	lcfB	6.2.1.3		Long-chain-fatty-acid--CoA ligase
+FLJFNABI_01275	gene	858	suhB_2			
+FLJFNABI_01275	CDS	858	suhB_2	3.1.3.25		Inositol-1-monophosphatase
+FLJFNABI_01276	gene	849	hisN			
+FLJFNABI_01276	CDS	849	hisN	3.1.3.15		Histidinol-phosphatase
+FLJFNABI_01277	gene	2775	carA_2			
+FLJFNABI_01277	CDS	2775	carA_2	6.3.5.5		Carbamoyl-phosphate synthase small chain
+FLJFNABI_01278	gene	180				
+FLJFNABI_01278	CDS	180				hypothetical protein
+FLJFNABI_01279	gene	1098	lon			
+FLJFNABI_01279	CDS	1098	lon	3.4.21.53		Lon protease
+FLJFNABI_01280	gene	3033				
+FLJFNABI_01280	CDS	3033				hypothetical protein
+FLJFNABI_01281	gene	75				
+FLJFNABI_01281	tRNA	75				tRNA-Met(cat)
+FLJFNABI_01282	gene	219				
+FLJFNABI_01282	CDS	219				hypothetical protein
+FLJFNABI_01283	gene	1746	alsT_1			
+FLJFNABI_01283	CDS	1746	alsT_1			Amino-acid carrier protein AlsT
+FLJFNABI_01284	gene	1491				
+FLJFNABI_01284	CDS	1491				hypothetical protein
+FLJFNABI_01285	gene	513				
+FLJFNABI_01285	CDS	513				hypothetical protein
+FLJFNABI_01286	gene	591				
+FLJFNABI_01286	CDS	591				hypothetical protein
+FLJFNABI_01287	gene	789	pdxK			
+FLJFNABI_01287	CDS	789	pdxK	2.7.1.35		Pyridoxine kinase
+FLJFNABI_01288	gene	279				
+FLJFNABI_01288	CDS	279				hypothetical protein
+FLJFNABI_01289	gene	1098	rutD_2			
+FLJFNABI_01289	CDS	1098	rutD_2			Putative aminoacrylate hydrolase RutD
+FLJFNABI_01290	gene	732				
+FLJFNABI_01290	CDS	732				hypothetical protein
+FLJFNABI_01291	gene	1677	stp_2			
+FLJFNABI_01291	CDS	1677	stp_2			Multidrug resistance protein stp
+FLJFNABI_01292	gene	3096	leuS			
+FLJFNABI_01292	CDS	3096	leuS	6.1.1.4		Leucine--tRNA ligase
+FLJFNABI_01293	gene	1059				
+FLJFNABI_01293	CDS	1059				hypothetical protein
+FLJFNABI_01294	gene	495	bfrB			
+FLJFNABI_01294	CDS	495	bfrB	1.16.3.1		Ferritin BfrB
+FLJFNABI_01295	gene	801	hcaB			
+FLJFNABI_01295	CDS	801	hcaB	1.3.1.87		3-phenylpropionate-dihydrodiol/cinnamic acid-dihydrodiol dehydrogenase
+FLJFNABI_01296	gene	1125				
+FLJFNABI_01296	CDS	1125				hypothetical protein
+FLJFNABI_01297	gene	1593				
+FLJFNABI_01297	CDS	1593				hypothetical protein
+FLJFNABI_01298	gene	1119				
+FLJFNABI_01298	CDS	1119				hypothetical protein
+FLJFNABI_01299	gene	1632	gsiA			
+FLJFNABI_01299	CDS	1632	gsiA	3.6.3.-		Glutathione import ATP-binding protein GsiA
+FLJFNABI_01300	gene	969	oppC			
+FLJFNABI_01300	CDS	969	oppC			Oligopeptide transport system permease protein OppC
+FLJFNABI_01301	gene	927	dppB			
+FLJFNABI_01301	CDS	927	dppB			Dipeptide transport system permease protein DppB
+FLJFNABI_01302	gene	1677	oppA			
+FLJFNABI_01302	CDS	1677	oppA			Oligopeptide-binding protein OppA precursor
+FLJFNABI_01303	gene	978				
+FLJFNABI_01303	CDS	978		3.1.1.3		Lipase 2 precursor
+FLJFNABI_01304	gene	366				
+FLJFNABI_01304	CDS	366				hypothetical protein
+FLJFNABI_01305	gene	1860	dnaK			
+FLJFNABI_01305	CDS	1860	dnaK			Chaperone protein DnaK
+FLJFNABI_01306	gene	762	grpE			
+FLJFNABI_01306	CDS	762	grpE			Protein GrpE
+FLJFNABI_01307	gene	1236	dnaJ_2			
+FLJFNABI_01307	CDS	1236	dnaJ_2			Chaperone protein DnaJ
+FLJFNABI_01308	gene	390	hspR			
+FLJFNABI_01308	CDS	390	hspR			Putative heat shock protein HspR
+FLJFNABI_01309	gene	1242	hmp_2			
+FLJFNABI_01309	CDS	1242	hmp_2	1.14.12.17		Flavohemoprotein
+FLJFNABI_01310	gene	2586	clpB			
+FLJFNABI_01310	CDS	2586	clpB			Chaperone protein ClpB
+FLJFNABI_01311	gene	921				
+FLJFNABI_01311	CDS	921				hypothetical protein
+FLJFNABI_01312	gene	846	sseA_1			
+FLJFNABI_01312	CDS	846	sseA_1	2.8.1.2		3-mercaptopyruvate sulfurtransferase
+FLJFNABI_01313	gene	2700				
+FLJFNABI_01313	CDS	2700				hypothetical protein
+FLJFNABI_01314	gene	573	pyrE			
+FLJFNABI_01314	CDS	573	pyrE	2.4.2.10		Orotate phosphoribosyltransferase
+FLJFNABI_01315	gene	711				
+FLJFNABI_01315	CDS	711				hypothetical protein
+FLJFNABI_01316	gene	1245				
+FLJFNABI_01316	CDS	1245				hypothetical protein
+FLJFNABI_01317	gene	1440				
+FLJFNABI_01317	CDS	1440				hypothetical protein
+FLJFNABI_01318	gene	1437				
+FLJFNABI_01318	CDS	1437				hypothetical protein
+FLJFNABI_01319	gene	1035	fba			
+FLJFNABI_01319	CDS	1035	fba	4.1.2.13		Fructose-bisphosphate aldolase
+FLJFNABI_01320	gene	897				
+FLJFNABI_01320	CDS	897				hypothetical protein
+FLJFNABI_01321	gene	1140				
+FLJFNABI_01321	CDS	1140				hypothetical protein
+FLJFNABI_01322	gene	1299	purA			
+FLJFNABI_01322	CDS	1299	purA	6.3.4.4		Adenylosuccinate synthetase
+FLJFNABI_01323	gene	1428	alsT_2			
+FLJFNABI_01323	CDS	1428	alsT_2			Amino-acid carrier protein AlsT
+FLJFNABI_01324	gene	1476	alsT_3			
+FLJFNABI_01324	CDS	1476	alsT_3			Amino-acid carrier protein AlsT
+FLJFNABI_01325	gene	1218	purT			
+FLJFNABI_01325	CDS	1218	purT	2.1.2.-		Phosphoribosylglycinamide formyltransferase 2
+FLJFNABI_01326	gene	1098	pntAA			
+FLJFNABI_01326	CDS	1098	pntAA	1.6.1.2		NAD(P) transhydrogenase subunit alpha part 1
+FLJFNABI_01327	gene	339				
+FLJFNABI_01327	CDS	339				hypothetical protein
+FLJFNABI_01328	gene	1470	pntB			
+FLJFNABI_01328	CDS	1470	pntB	1.6.1.2		NAD(P) transhydrogenase subunit beta
+FLJFNABI_01329	gene	1041				
+FLJFNABI_01329	CDS	1041				hypothetical protein
+FLJFNABI_01330	gene	819	cobQ			
+FLJFNABI_01330	CDS	819	cobQ			Cobyric acid synthase
+FLJFNABI_01331	gene	1332	murD_2			
+FLJFNABI_01331	CDS	1332	murD_2	6.3.2.9		UDP-N-acetylmuramoylalanine--D-glutamate ligase
+FLJFNABI_01332	gene	1395	yidE_1			
+FLJFNABI_01332	CDS	1395	yidE_1			Putative transport protein YidE
+FLJFNABI_01333	gene	402	yidE_2			
+FLJFNABI_01333	CDS	402	yidE_2			Putative transport protein YidE
+FLJFNABI_01334	gene	693				
+FLJFNABI_01334	CDS	693				hypothetical protein
+FLJFNABI_01335	gene	1803	leuA			
+FLJFNABI_01335	CDS	1803	leuA	2.3.3.13		2-isopropylmalate synthase
+FLJFNABI_01336	gene	1095	fieF			
+FLJFNABI_01336	CDS	1095	fieF			Ferrous-iron efflux pump FieF
+FLJFNABI_01337	gene	861				
+FLJFNABI_01337	CDS	861				hypothetical protein
+FLJFNABI_01338	gene	1023				
+FLJFNABI_01338	CDS	1023				hypothetical protein
+FLJFNABI_01339	gene	1266	ask			
+FLJFNABI_01339	CDS	1266	ask	2.7.2.4		Aspartokinase
+FLJFNABI_01340	gene	1053	asd			
+FLJFNABI_01340	CDS	1053	asd	1.2.1.11		Aspartate-semialdehyde dehydrogenase
+FLJFNABI_01341	gene	1026				
+FLJFNABI_01341	CDS	1026				hypothetical protein
+FLJFNABI_01342	gene	351	katA			
+FLJFNABI_01342	CDS	351	katA	1.11.1.6		Catalase
+FLJFNABI_01343	gene	540				
+FLJFNABI_01343	CDS	540				hypothetical protein
+FLJFNABI_01344	gene	270				
+FLJFNABI_01344	CDS	270				hypothetical protein
+FLJFNABI_01345	gene	558				
+FLJFNABI_01345	CDS	558				hypothetical protein
+FLJFNABI_01346	gene	1536	mrpD			
+FLJFNABI_01346	CDS	1536	mrpD			Na(+)/H(+) antiporter subunit D
+FLJFNABI_01347	gene	336	mrpC			
+FLJFNABI_01347	CDS	336	mrpC			Na(+)/H(+) antiporter subunit C
+FLJFNABI_01348	gene	3189	ndhB			
+FLJFNABI_01348	CDS	3189	ndhB	1.6.99.5		NAD(P)H-quinone oxidoreductase subunit 2, chloroplastic
+FLJFNABI_01349	gene	2070				
+FLJFNABI_01349	CDS	2070				hypothetical protein
+FLJFNABI_01350	gene	77				
+FLJFNABI_01350	tRNA	77				tRNA-Pro(cgg)
+FLJFNABI_01351	gene	897				
+FLJFNABI_01351	CDS	897				hypothetical protein
+FLJFNABI_01352	gene	1233				
+FLJFNABI_01352	CDS	1233				hypothetical protein
+FLJFNABI_01353	gene	534				
+FLJFNABI_01353	CDS	534				hypothetical protein
+FLJFNABI_01354	gene	1566				
+FLJFNABI_01354	CDS	1566				hypothetical protein
+FLJFNABI_01355	gene	321				
+FLJFNABI_01355	CDS	321				hypothetical protein
+FLJFNABI_01356	gene	645	upp			
+FLJFNABI_01356	CDS	645	upp	2.4.2.9		Uracil phosphoribosyltransferase
+FLJFNABI_01357	gene	1971				
+FLJFNABI_01357	CDS	1971				hypothetical protein
+FLJFNABI_01358	gene	480				
+FLJFNABI_01358	CDS	480				hypothetical protein
+FLJFNABI_01359	gene	1521	glpK_2			
+FLJFNABI_01359	CDS	1521	glpK_2	2.7.1.30		Glycerol kinase
+FLJFNABI_01360	gene	1794	carB_2			
+FLJFNABI_01360	CDS	1794	carB_2			Carbamoyl-phosphate synthase large chain
+FLJFNABI_01361	gene	918	sseA_2			
+FLJFNABI_01361	CDS	918	sseA_2	2.8.1.1		Putative thiosulfate sulfurtransferase SseA
+FLJFNABI_01362	gene	1320	trpB			
+FLJFNABI_01362	CDS	1320	trpB	4.2.1.20		Tryptophan synthase beta chain
+FLJFNABI_01363	gene	219				
+FLJFNABI_01363	CDS	219				hypothetical protein
+FLJFNABI_01364	gene	657	yceF			
+FLJFNABI_01364	CDS	657	yceF			Maf-like protein YceF
+FLJFNABI_01365	gene	1638	accD5_2			
+FLJFNABI_01365	CDS	1638	accD5_2	6.4.1.3		putative propionyl-CoA carboxylase beta chain 5
+FLJFNABI_01366	gene	900	birA			
+FLJFNABI_01366	CDS	900	birA	6.3.4.15		Bifunctional ligase/repressor BirA
+FLJFNABI_01367	gene	744				
+FLJFNABI_01367	CDS	744				hypothetical protein
+FLJFNABI_01368	gene	636				
+FLJFNABI_01368	CDS	636				hypothetical protein
+FLJFNABI_01369	gene	1263	purK			
+FLJFNABI_01369	CDS	1263	purK	6.3.4.18		N5-carboxyaminoimidazole ribonucleotide synthase
+FLJFNABI_01370	gene	513	purE			
+FLJFNABI_01370	CDS	513	purE	5.4.99.18		N5-carboxyaminoimidazole ribonucleotide mutase
+FLJFNABI_01371	gene	1506	lytR_2			
+FLJFNABI_01371	CDS	1506	lytR_2			Transcriptional regulator LytR
+FLJFNABI_01372	gene	1014	strE			
+FLJFNABI_01372	CDS	1014	strE	4.2.1.46		dTDP-glucose 4,6-dehydratase
+FLJFNABI_01373	gene	1074	rmlD			
+FLJFNABI_01373	CDS	1074	rmlD	1.1.1.133		dTDP-4-dehydrorhamnose reductase
+FLJFNABI_01374	gene	897	wbbL			
+FLJFNABI_01374	CDS	897	wbbL	2.4.1.289		N-acetylglucosaminyl-diphospho-decaprenol L-rhamnosyltransferase
+FLJFNABI_01375	gene	1104	glgC			
+FLJFNABI_01375	CDS	1104	glgC	2.7.7.27		Glucose-1-phosphate adenylyltransferase
+FLJFNABI_01376	gene	291	whmD			
+FLJFNABI_01376	CDS	291	whmD			Transcriptional regulator WhiB2
+FLJFNABI_01377	gene	531				
+FLJFNABI_01377	CDS	531				hypothetical protein
+FLJFNABI_01378	gene	1401	algC			
+FLJFNABI_01378	CDS	1401	algC	5.4.2.2		Phosphomannomutase/phosphoglucomutase
+FLJFNABI_01379	gene	1269	fumI			
+FLJFNABI_01379	CDS	1269	fumI	2.6.1.-		Aminopentol aminotransferase
+FLJFNABI_01380	gene	765				
+FLJFNABI_01380	CDS	765				hypothetical protein
+FLJFNABI_01381	gene	1242	manA			
+FLJFNABI_01381	CDS	1242	manA	5.3.1.8		Mannose-6-phosphate isomerase
+FLJFNABI_01382	gene	738	tmk			
+FLJFNABI_01382	CDS	738	tmk	2.7.4.9		Thymidylate kinase
+FLJFNABI_01383	gene	699	mtrA			
+FLJFNABI_01383	CDS	699	mtrA			DNA-binding response regulator MtrA
+FLJFNABI_01384	gene	1992	sasA_2			
+FLJFNABI_01384	CDS	1992	sasA_2			Adaptive-response sensory-kinase SasA
+FLJFNABI_01385	gene	1752	lpqB			
+FLJFNABI_01385	CDS	1752	lpqB			Lipoprotein LpqB precursor
+FLJFNABI_01386	gene	882				
+FLJFNABI_01386	CDS	882				hypothetical protein
+FLJFNABI_01387	gene	741	lrtA			
+FLJFNABI_01387	CDS	741	lrtA			Light-repressed protein A
+FLJFNABI_01388	gene	2748	secA_2			
+FLJFNABI_01388	CDS	2748	secA_2			Protein translocase subunit SecA
+FLJFNABI_01389	gene	810				
+FLJFNABI_01389	CDS	810				hypothetical protein
+FLJFNABI_01390	gene	474	gph_2			
+FLJFNABI_01390	CDS	474	gph_2	3.1.3.18		Phosphoglycolate phosphatase
+FLJFNABI_01391	gene	531				
+FLJFNABI_01391	CDS	531				hypothetical protein
+FLJFNABI_01392	gene	1098	rsgA			
+FLJFNABI_01392	CDS	1098	rsgA			Putative ribosome biogenesis GTPase RsgA
+FLJFNABI_01393	gene	1386	aroA			
+FLJFNABI_01393	CDS	1386	aroA	2.5.1.19		3-phosphoshikimate 1-carboxyvinyltransferase
+FLJFNABI_01394	gene	1866				
+FLJFNABI_01394	CDS	1866				putative ABC transporter ATP-binding protein
+FLJFNABI_01395	gene	1734	msbA			
+FLJFNABI_01395	CDS	1734	msbA	3.6.3.-		Lipid A export ATP-binding/permease protein MsbA
+FLJFNABI_01396	gene	522	ybaK			
+FLJFNABI_01396	CDS	522	ybaK	4.2.-.-		Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+FLJFNABI_01397	gene	831				
+FLJFNABI_01397	CDS	831				hypothetical protein
+FLJFNABI_01398	gene	474				
+FLJFNABI_01398	CDS	474				hypothetical protein
+FLJFNABI_01399	gene	255	whiB1			
+FLJFNABI_01399	CDS	255	whiB1			Transcriptional regulator WhiB1
+FLJFNABI_01400	gene	1302				
+FLJFNABI_01400	CDS	1302				hypothetical protein
+FLJFNABI_01401	gene	1635	deaD_2			
+FLJFNABI_01401	CDS	1635	deaD_2	3.6.4.13		ATP-dependent RNA helicase DeaD
+FLJFNABI_01402	gene	228				
+FLJFNABI_01402	CDS	228				hypothetical protein
+FLJFNABI_01403	gene	621				
+FLJFNABI_01403	CDS	621				hypothetical protein
+FLJFNABI_01404	gene	1068				
+FLJFNABI_01404	CDS	1068				hypothetical protein
+FLJFNABI_01405	gene	861	moeZ			
+FLJFNABI_01405	CDS	861	moeZ			putative adenylyltransferase/sulfurtransferase MoeZ
+FLJFNABI_01406	gene	966				
+FLJFNABI_01406	CDS	966				hypothetical protein
+FLJFNABI_01407	gene	3477	addA			
+FLJFNABI_01407	CDS	3477	addA	3.6.4.12		ATP-dependent helicase/nuclease subunit A
+FLJFNABI_01408	gene	3522	recB			
+FLJFNABI_01408	CDS	3522	recB	3.1.11.5		RecBCD enzyme subunit RecB
+FLJFNABI_01409	gene	987				
+FLJFNABI_01409	CDS	987				hypothetical protein
+FLJFNABI_01410	gene	303				
+FLJFNABI_01410	CDS	303		1.-.-.-		Putative glutaredoxin.1/MT3292
+FLJFNABI_01411	gene	2100	uvrD2			
+FLJFNABI_01411	CDS	2100	uvrD2	3.6.4.12		ATP-dependent DNA helicase UvrD2
+FLJFNABI_01412	gene	819				
+FLJFNABI_01412	CDS	819				hypothetical protein
+FLJFNABI_01413	gene	660				
+FLJFNABI_01413	CDS	660				hypothetical protein
+FLJFNABI_01414	gene	1575				
+FLJFNABI_01414	CDS	1575				hypothetical protein
+FLJFNABI_01415	gene	699				
+FLJFNABI_01415	CDS	699				hypothetical protein

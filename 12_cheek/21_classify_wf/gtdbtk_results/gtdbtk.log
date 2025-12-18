@@ -1,0 +1,93 @@
+[2025-12-08 15:58:02] INFO: GTDB-Tk v2.4.0
+[2025-12-08 15:58:02] INFO: gtdbtk classify_wf --genome_dir ../20_Binning --out_dir ./gtdbtk_results --cpus 32 --prefix bin --extension fa --skip_ani_screen
+[2025-12-08 15:58:02] INFO: Using GTDB-Tk reference data version r220: /data/database/GTDBTK_release220/
+[2025-12-08 15:58:02] INFO: Identifying markers in 68 genomes with 32 threads.
+[2025-12-08 15:58:02] TASK: Running Prodigal V2.6.3 to identify genes.
+[2025-12-08 15:58:33] INFO: Completed 68 genomes in 30.32 seconds (2.24 genomes/second).
+[2025-12-08 15:58:33] TASK: Identifying TIGRFAM protein families.
+[2025-12-08 15:58:43] INFO: Completed 68 genomes in 10.48 seconds (6.49 genomes/second).
+[2025-12-08 15:58:43] TASK: Identifying Pfam protein families.
+[2025-12-08 15:58:44] INFO: Completed 68 genomes in 0.63 seconds (107.56 genomes/second).
+[2025-12-08 15:58:44] INFO: Annotations done using HMMER 3.4 (Aug 2023).
+[2025-12-08 15:58:44] TASK: Summarising identified marker genes.
+[2025-12-08 15:58:45] INFO: Completed 68 genomes in 0.82 seconds (82.62 genomes/second).
+[2025-12-08 15:58:45] INFO: Done.
+[2025-12-08 15:58:46] INFO: Aligning markers in 68 genomes with 32 CPUs.
+[2025-12-08 15:58:47] INFO: Processing 68 genomes identified as bacterial.
+[2025-12-08 15:58:59] INFO: Read concatenated alignment for 107,235 GTDB genomes.
+[2025-12-08 15:58:59] TASK: Generating concatenated alignment for each marker.
+[2025-12-08 15:59:01] INFO: Completed 68 genomes in 0.04 seconds (1,757.20 genomes/second).
+[2025-12-08 15:59:02] TASK: Aligning 120 identified markers using hmmalign 3.4 (Aug 2023).
+[2025-12-08 15:59:07] INFO: Completed 120 markers in 2.97 seconds (40.43 markers/second).
+[2025-12-08 15:59:08] TASK: Masking columns of bacterial multiple sequence alignment using canonical mask.
+[2025-12-08 16:02:17] INFO: Completed 107,303 sequences in 3.16 minutes (34,005.21 sequences/minute).
+[2025-12-08 16:02:18] INFO: Masked bacterial alignment from 41,084 to 5,035 AAs.
+[2025-12-08 16:02:18] INFO: 0 bacterial user genomes have amino acids in <10.0% of columns in filtered MSA.
+[2025-12-08 16:02:18] INFO: Creating concatenated alignment for 107,303 bacterial GTDB and user genomes.
+[2025-12-08 16:02:50] INFO: Creating concatenated alignment for 68 bacterial user genomes.
+[2025-12-08 16:02:50] INFO: Done.
+[2025-12-08 16:02:51] TASK: Placing 68 bacterial genomes into backbone reference tree with pplacer using 32 CPUs (be patient).
+[2025-12-08 16:02:51] INFO: pplacer version: v1.1.alpha19-0-g807f6f3
+[2025-12-08 16:06:20] INFO: Calculating RED values based on reference tree.
+[2025-12-08 16:06:21] INFO: 68 out of 68 have an class assignments. Those genomes will be reclassified.
+[2025-12-08 16:06:21] TASK: Placing 33 bacterial genomes into class-level reference tree 5 (1/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 16:15:07] INFO: Calculating RED values based on reference tree.
+[2025-12-08 16:15:10] TASK: Traversing tree to determine classification method.
+[2025-12-08 16:15:10] INFO: Completed 33 genomes in 0.09 seconds (382.62 genomes/second).
+[2025-12-08 16:15:10] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 16:15:16] INFO: Completed 1,478 comparisons in 5.84 seconds (252.98 comparisons/second).
+[2025-12-08 16:15:19] INFO: 33 genome(s) have been classified using skani and pplacer.
+[2025-12-08 16:15:19] TASK: Placing 13 bacterial genomes into class-level reference tree 1 (2/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 16:27:11] INFO: Calculating RED values based on reference tree.
+[2025-12-08 16:27:14] TASK: Traversing tree to determine classification method.
+[2025-12-08 16:27:14] INFO: Completed 13 genomes in 0.00 seconds (4,053.97 genomes/second).
+[2025-12-08 16:27:14] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 16:27:17] INFO: Completed 300 comparisons in 2.14 seconds (140.36 comparisons/second).
+[2025-12-08 16:27:18] INFO: 12 genome(s) have been classified using skani and pplacer.
+[2025-12-08 16:27:18] TASK: Placing 7 bacterial genomes into class-level reference tree 6 (3/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 16:38:09] INFO: Calculating RED values based on reference tree.
+[2025-12-08 16:38:12] TASK: Traversing tree to determine classification method.
+[2025-12-08 16:38:12] INFO: Completed 7 genomes in 0.02 seconds (420.25 genomes/second).
+[2025-12-08 16:38:12] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 16:38:14] INFO: Completed 418 comparisons in 2.02 seconds (206.66 comparisons/second).
+[2025-12-08 16:38:15] INFO: 2 genome(s) have been classified using skani and pplacer.
+[2025-12-08 16:38:15] TASK: Placing 6 bacterial genomes into class-level reference tree 3 (4/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 16:50:19] INFO: Calculating RED values based on reference tree.
+[2025-12-08 16:50:22] TASK: Traversing tree to determine classification method.
+[2025-12-08 16:50:22] INFO: Completed 6 genomes in 0.04 seconds (163.10 genomes/second).
+[2025-12-08 16:50:25] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 16:50:28] INFO: Completed 490 comparisons in 3.64 seconds (134.49 comparisons/second).
+[2025-12-08 16:50:29] INFO: 5 genome(s) have been classified using skani and pplacer.
+[2025-12-08 16:50:29] TASK: Placing 5 bacterial genomes into class-level reference tree 4 (5/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 17:00:19] INFO: Calculating RED values based on reference tree.
+[2025-12-08 17:00:23] TASK: Traversing tree to determine classification method.
+[2025-12-08 17:00:23] INFO: Completed 5 genomes in 0.01 seconds (650.42 genomes/second).
+[2025-12-08 17:00:23] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 17:00:25] INFO: Completed 218 comparisons in 1.85 seconds (117.93 comparisons/second).
+[2025-12-08 17:00:26] INFO: 3 genome(s) have been classified using skani and pplacer.
+[2025-12-08 17:00:26] TASK: Placing 2 bacterial genomes into class-level reference tree 2 (6/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 17:14:03] INFO: Calculating RED values based on reference tree.
+[2025-12-08 17:14:07] TASK: Traversing tree to determine classification method.
+[2025-12-08 17:14:07] INFO: Completed 2 genomes in 0.00 seconds (1,519.95 genomes/second).
+[2025-12-08 17:14:07] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 17:14:08] INFO: Completed 62 comparisons in 0.79 seconds (78.67 comparisons/second).
+[2025-12-08 17:14:08] INFO: 1 genome(s) have been classified using skani and pplacer.
+[2025-12-08 17:14:09] TASK: Placing 1 bacterial genomes into class-level reference tree 7 (7/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 17:15:50] INFO: Calculating RED values based on reference tree.
+[2025-12-08 17:15:51] TASK: Traversing tree to determine classification method.
+[2025-12-08 17:15:51] INFO: Completed 1 genome in 0.00 seconds (2,372.34 genomes/second).
+[2025-12-08 17:15:51] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 17:15:52] INFO: Completed 21 comparisons in 0.57 seconds (36.87 comparisons/second).
+[2025-12-08 17:15:52] INFO: 1 genome(s) have been classified using skani and pplacer.
+[2025-12-08 17:15:52] TASK: Placing 1 bacterial genomes into class-level reference tree 8 (8/8) with pplacer using 32 CPUs (be patient).
+[2025-12-08 17:22:11] INFO: Calculating RED values based on reference tree.
+[2025-12-08 17:22:14] TASK: Traversing tree to determine classification method.
+[2025-12-08 17:22:14] INFO: Completed 1 genome in 0.00 seconds (9,731.56 genomes/second).
+[2025-12-08 17:22:14] TASK: Calculating average nucleotide identity using skani (v0.2.1).
+[2025-12-08 17:22:15] INFO: Completed 1 comparison in 0.30 seconds (3.34 comparisons/second).
+[2025-12-08 17:22:15] INFO: 0 genome(s) have been classified using skani and pplacer.
+[2025-12-08 17:22:15] INFO: Note that Tk classification mode is insufficient for publication of new taxonomic designations. New designations should be based on one or more de novo trees, an example of which can be produced by Tk in de novo mode.
+[2025-12-08 17:22:15] INFO: Done.
+[2025-12-08 17:22:16] INFO: Removing intermediate files.
+[2025-12-08 17:22:16] INFO: Intermediate files removed.
+[2025-12-08 17:22:16] INFO: Done.

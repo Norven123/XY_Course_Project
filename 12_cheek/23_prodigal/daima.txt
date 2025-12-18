@@ -1,0 +1,1 @@
+数faa个数：ls -1 *.faa 2>/dev/null | wc -l

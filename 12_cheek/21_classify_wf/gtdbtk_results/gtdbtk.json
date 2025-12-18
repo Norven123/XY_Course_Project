@@ -1,0 +1,98 @@
+{
+    "version": "2.4.0",
+    "command_line": "gtdbtk classify_wf --genome_dir ../20_Binning --out_dir ./gtdbtk_results --cpus 32 --prefix bin --extension fa --skip_ani_screen",
+    "database_version": "r220",
+    "database_path": "/data/database/GTDBTK_release220/",
+    "steps": [
+        {
+            "name": "identify",
+            "output_dir": "./gtdbtk_results",
+            "starts_at": "2025-12-08T15:58:02.657426",
+            "ends_at": "2025-12-08T15:58:45.293549",
+            "duration": "0:00:42",
+            "status": "completed",
+            "genes": false,
+            "extension": "fa",
+            "write_single_copy_genes": false,
+            "genome_dir": "../20_Binning",
+            "batchfile": null,
+            "output_files": {
+                "all": [
+                    "./gtdbtk_results/identify/bin.failed_genomes.tsv",
+                    "./gtdbtk_results/identify/bin.translation_table_summary.tsv"
+                ],
+                "ar53": [
+                    "./gtdbtk_results/identify/bin.ar53.markers_summary.tsv"
+                ],
+                "bac120": [
+                    "./gtdbtk_results/identify/bin.bac120.markers_summary.tsv"
+                ]
+            }
+        },
+        {
+            "name": "align",
+            "output_dir": "./gtdbtk_results",
+            "starts_at": "2025-12-08T15:58:45.293718",
+            "ends_at": "2025-12-08T16:02:50.992368",
+            "duration": "0:04:05",
+            "status": "completed",
+            "identify_dir": "./gtdbtk_results",
+            "skip_gtdb_refs": false,
+            "taxa_filter": null,
+            "min_perc_aa": 10,
+            "custom_msa_filters": false,
+            "skip_trimming": false,
+            "rnd_seed": null,
+            "cols_per_gene": null,
+            "min_consensus": null,
+            "max_consensus": null,
+            "min_perc_taxa": null,
+            "outgroup_taxon": null,
+            "output_files": {
+                "bac120": [
+                    "./gtdbtk_results/align/bin.bac120.filtered.tsv",
+                    "./gtdbtk_results/align/bin.bac120.msa.fasta",
+                    "./gtdbtk_results/align/bin.bac120.user_msa.fasta"
+                ]
+            }
+        },
+        {
+            "name": "classify",
+            "output_dir": "./gtdbtk_results",
+            "starts_at": "2025-12-08T16:02:50.992875",
+            "ends_at": "2025-12-08T17:22:15.923694",
+            "duration": "1:19:24",
+            "status": "completed",
+            "align_dir": "./gtdbtk_results",
+            "genome_dir": "../20_Binning",
+            "batchfile": null,
+            "scratch_dir": null,
+            "debug_option": false,
+            "full_tree": false,
+            "skip_ani_screen": true,
+            "no_mash": false,
+            "mash_k": 16,
+            "mash_v": 1.0,
+            "mash_s": 5000,
+            "mash_db": null,
+            "mash_max_dist": 0.15,
+            "output_files": {
+                "bac120": [
+                    "./gtdbtk_results/classify/bin.backbone.bac120.classify.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.5.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.1.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.6.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.3.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.4.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.2.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.7.tree",
+                    "./gtdbtk_results/classify/bin.bac120.classify.tree.8.tree",
+                    "./gtdbtk_results/classify/bin.bac120.tree.mapping.tsv",
+                    "./gtdbtk_results/classify/bin.bac120.summary.tsv"
+                ]
+            }
+        }
+    ],
+    "output_dir": "./gtdbtk_results",
+    "path": "./gtdbtk_results/gtdbtk.json"
+}
